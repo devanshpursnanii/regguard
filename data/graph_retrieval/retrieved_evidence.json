@@ -1,0 +1,819 @@
+{
+  "database": "regguardgraph",
+  "retrieval_method": "Neo4j MATCHES relationship traversal",
+  "requirements_retrieved": 14,
+  "results": [
+    {
+      "requirement_id": "GDPR13-01",
+      "article_number": 13,
+      "requirement": "Identity and contact details of the data controller",
+      "evidence_count": 5,
+      "evidence": [
+        {
+          "rank": 1,
+          "chunk_id": "POLICY-CHUNK-0049",
+          "similarity": 0.3906,
+          "section_id": "section_010",
+          "section_title": "RELATED PRIVACY PRACTICES",
+          "page_number": 23,
+          "chunk_index": 5,
+          "text": "You may access some of our services by signing up for a Google Account and providing\nus with some personal information (typically your name, email address, and a password).\nThis account information is used to authenticate you when you access Google services\nand protect your account from unauthorized access by others. You can edit or delete\nyour account at any time through your Google Account settings.\nIP address\nEvery device connected to the Internet is assigned a number known as an Internet\nprotocol (IP) address. These numbers are usually assigned in geographic blocks. An IP\naddress can often be used to identify the location from which a device is connecting to\nthe Internet. Learn more about how we use location information.\nNon-personally identifiable information\nThis is information that is recorded about users so that it no longer reflects or references\nan individually-identifiable user.\nPersonal information"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "POLICY-CHUNK-0012",
+          "similarity": 0.3543,
+          "section_id": "section_001",
+          "section_title": "INFORMATION GOOGLE COLLECTS",
+          "page_number": 5,
+          "chunk_index": 9,
+          "text": "name. We may also collect information about you from trusted partners, such as\ndirectory services who provide us with business information to be displayed on Google’s\nservices, marketing partners who provide us with information about potential customers\nof our business services, and security partners who provide us with information to\nprotect against abuse. We also receive information from partners to provide advertising\nand research services on their behalf.\nWe use various technologies to collect and store information, including cookies, pixel\ntags, local storage, such as browser web storage or application data caches, databases,"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "POLICY-CHUNK-0054",
+          "similarity": 0.3521,
+          "section_id": "section_010",
+          "section_title": "RELATED PRIVACY PRACTICES",
+          "page_number": 25,
+          "chunk_index": 10,
+          "text": "device or app on that device. For example, a unique identifier such as the Advertising ID\nis used to provide relevant advertising on Android devices, and can be managed in your\ndevice’s settings. Unique identifiers may also be incorporated into a device by its\nmanufacturer (sometimes called a universally unique ID or UUID), such as the IMEI-\nnumber of a mobile phone. For example, a device’s unique identifier can be used to\ncustomize our service to your device or analyze device issues related to our services.\nAdditional Context\nActivity on Google Services\nFor example, if you’re signed in to your Google Account and have Search Services History\nor Web & App Activity turned on, your activity data on Google sites, apps, and services\nthat use those settings may be saved as history in your Google Account. Some activity\nmay include information about the general area you were in when using the Google\nservice. When you search for something using a general area, your search will use an"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "POLICY-CHUNK-0021",
+          "similarity": 0.3514,
+          "section_id": "section_002",
+          "section_title": "WHY GOOGLE COLLECTS DATA",
+          "page_number": 9,
+          "chunk_index": 7,
+          "text": "sites and apps may be associated with your personal information in order to improve\nGoogle’s services and the ads delivered by Google.\nIf other users already have your email address or other information that identifies you, we\nmay show them your publicly visible Google Account information, such as your name\nand photo. This helps people identify an email coming from you, for example.\nWe’ll ask for your consent before using your information for a purpose that isn’t covered\nin this Privacy Policy."
+        },
+        {
+          "rank": 5,
+          "chunk_id": "POLICY-CHUNK-0060",
+          "similarity": 0.3216,
+          "section_id": "section_010",
+          "section_title": "RELATED PRIVACY PRACTICES",
+          "page_number": 27,
+          "chunk_index": 16,
+          "text": "information like your shipping address or delivery instructions. We use this\ninformation for things like processing, fulfilling, and delivering your order, and to\nprovide support in connection with the product or service you purchase.\ndetect abuse\nWhen we detect spam, malware, illegal content (including child sexual abuse and\nexploitation material), and other forms of abuse on our systems in violation of our\npolicies, we may disable your account or take other appropriate action. In certain\ncircumstances, we may also report the violation to appropriate authorities.\ndevices\nFor example, we can use information from your devices to help you decide which device\nyou’d like to use to install an app or view a movie you buy from Google Play. We also use\nthis information to help protect your account."
+        }
+      ]
+    },
+    {
+      "requirement_id": "GDPR13-02",
+      "article_number": 13,
+      "requirement": "Contact details of the data protection officer, where applicable",
+      "evidence_count": 5,
+      "evidence": [
+        {
+          "rank": 1,
+          "chunk_id": "POLICY-CHUNK-0041",
+          "similarity": 0.5766,
+          "section_id": "section_008",
+          "section_title": "COMPLIANCE & COOPERATION WITH REGULATORS",
+          "page_number": null,
+          "chunk_index": 0,
+          "text": "We regularly review this Privacy Policy and make sure that we process your information\nin ways that comply with it.\nData transfers\nWe maintain servers around the world and your information may be processed on\nservers located outside of the country where you live. Data protection laws vary among\ncountries, with some providing more protection than others. Regardless of where your\ninformation is processed, we apply the same protections described in this policy. We\nalso comply with certain legal frameworks relating to the transfer of data.\n\n\n\n\nWhen we receive formal written complaints, we respond by contacting the person who\nmade the complaint. We work with the appropriate regulatory authorities, including local\ndata protection authorities, to resolve any complaints regarding the transfer of your data\nthat we cannot resolve with you directly."
+        },
+        {
+          "rank": 2,
+          "chunk_id": "POLICY-CHUNK-0037",
+          "similarity": 0.4205,
+          "section_id": "section_005",
+          "section_title": "KEEPING YOUR INFORMATION SECURE",
+          "page_number": 16,
+          "chunk_index": 1,
+          "text": "We review our information collection, storage, and processing practices, including\nphysical security measures, to prevent unauthorized access to our systems\nWe restrict access to personal information to Google employees, contractors, and\nagents who need that information in order to process it. Anyone with this access is\nsubject to strict contractual confidentiality obligations and may be disciplined or\nterminated if they fail to meet these obligations."
+        },
+        {
+          "rank": 3,
+          "chunk_id": "POLICY-CHUNK-0033",
+          "similarity": 0.3562,
+          "section_id": "section_004",
+          "section_title": "SHARING YOUR INFORMATION",
+          "page_number": 15,
+          "chunk_index": 3,
+          "text": "We provide personal information to our affiliates and other trusted businesses or\npersons to process it for us, based on our instructions and in compliance with our\nPrivacy Policy and any other appropriate confidentiality and security measures. For\nexample, we use service providers to help operate our data centers, deliver our products\nand services, improve our internal business processes, and offer additional support to\ncustomers and users. We also use service providers to help review YouTube video\ncontent for public safety and analyze and listen to samples of saved user audio to help\nimprove Google’s audio recognition technologies.\nFor legal reasons\nWe will share personal information outside of Google if we have a good-faith belief that\ndisclosure of the information is reasonably necessary to:\nRespond to any applicable law, regulation,legal process, or enforceable\ngovernmental request. We share information about the number and type of"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "POLICY-CHUNK-0060",
+          "similarity": 0.3537,
+          "section_id": "section_010",
+          "section_title": "RELATED PRIVACY PRACTICES",
+          "page_number": 27,
+          "chunk_index": 16,
+          "text": "information like your shipping address or delivery instructions. We use this\ninformation for things like processing, fulfilling, and delivering your order, and to\nprovide support in connection with the product or service you purchase.\ndetect abuse\nWhen we detect spam, malware, illegal content (including child sexual abuse and\nexploitation material), and other forms of abuse on our systems in violation of our\npolicies, we may disable your account or take other appropriate action. In certain\ncircumstances, we may also report the violation to appropriate authorities.\ndevices\nFor example, we can use information from your devices to help you decide which device\nyou’d like to use to install an app or view a movie you buy from Google Play. We also use\nthis information to help protect your account."
+        },
+        {
+          "rank": 5,
+          "chunk_id": "POLICY-CHUNK-0019",
+          "similarity": 0.3307,
+          "section_id": "section_002",
+          "section_title": "WHY GOOGLE COLLECTS DATA",
+          "page_number": 8,
+          "chunk_index": 5,
+          "text": "example, we may send you a notification if we detect suspicious activity, like an attempt\nto sign in to your Google Account from an unusual location. Or we may let you know\nabout upcoming changes or improvements to our services. And if you contact Google,\nwe’ll keep a record of your request in order to help solve any issues you might be facing.\nProtect Google, our users, and the public\nWe use information to help improve the safety and reliability of our services. This\nincludes detecting, preventing, and responding to fraud, abuse, security risks, and\ntechnical issues that could harm Google, our users, or the public.\nWe use different technologies to process your information for these purposes. We use\nautomated systems that analyze your content to provide you with things like tailored\nsearch results, personalized ads, or other features tailored to how you use our services.\nAnd we analyze your content to help us detect abuse such as spam, malware, and illegal"
+        }
+      ]
+    },
+    {
+      "requirement_id": "GDPR13-03",
+      "article_number": 13,
+      "requirement": "Purposes of processing and legal basis for each purpose",
+      "evidence_count": 5,
+      "evidence": [
+        {
+          "rank": 1,
+          "chunk_id": "POLICY-CHUNK-0075",
+          "similarity": 0.4166,
+          "section_id": "section_010",
+          "section_title": "RELATED PRIVACY PRACTICES",
+          "page_number": 34,
+          "chunk_index": 31,
+          "text": "practices.\nthird parties\nFor example, we process your information to report use statistics to rights holders about\nhow their content was used in our services. We may also process your information if\npeople search for your name and we display search results for sites containing publicly\navailable information about you.\nuse the information we collect across our services\nDepending on your available settings, some examples of how we use the information we\ncollect across our services include:"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "POLICY-CHUNK-0074",
+          "similarity": 0.3369,
+          "section_id": "section_010",
+          "section_title": "RELATED PRIVACY PRACTICES",
+          "page_number": 34,
+          "chunk_index": 30,
+          "text": "similar technologies. Another example is merchants on our shopping pages, who use\ncookies to understand how many different people see their product listings. Learn more\nabout these partners and how they use your information.\nsynced with your Google Account\nYour Chrome browsing history is only saved to your account if you’ve enabled Chrome\nsynchronization with your Google Account. Learn more\nthe people who matter most to you online\nFor example, when you type an address in the To, Cc, or Bcc field of an email you're\ncomposing, Gmail will suggest addresses based on the people you contact most\nfrequently.\nthe public\nFor example, we process information about requests to remove content from our\nservices under Google's content removal policies or applicable law to assess the request,\nand to ensure transparency, improve accountability and prevent abuse and fraud in these\npractices.\nthird parties\nFor example, we process your information to report use statistics to rights holders about"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "POLICY-CHUNK-0060",
+          "similarity": 0.327,
+          "section_id": "section_010",
+          "section_title": "RELATED PRIVACY PRACTICES",
+          "page_number": 27,
+          "chunk_index": 16,
+          "text": "information like your shipping address or delivery instructions. We use this\ninformation for things like processing, fulfilling, and delivering your order, and to\nprovide support in connection with the product or service you purchase.\ndetect abuse\nWhen we detect spam, malware, illegal content (including child sexual abuse and\nexploitation material), and other forms of abuse on our systems in violation of our\npolicies, we may disable your account or take other appropriate action. In certain\ncircumstances, we may also report the violation to appropriate authorities.\ndevices\nFor example, we can use information from your devices to help you decide which device\nyou’d like to use to install an app or view a movie you buy from Google Play. We also use\nthis information to help protect your account."
+        },
+        {
+          "rank": 4,
+          "chunk_id": "POLICY-CHUNK-0014",
+          "similarity": 0.323,
+          "section_id": "section_002",
+          "section_title": "WHY GOOGLE COLLECTS DATA",
+          "page_number": 6,
+          "chunk_index": 0,
+          "text": "We use data to build better services\nWe use the information we collect from all our services for the following purposes:\nProvide our services\nWe use your information to deliver our services, like processing the terms you search for\nin order to return results or helping you share content by suggesting recipients from your\ncontacts.\nMaintain & improve our services\nWe also use your information to ensure our services are working as intended, such as\ntracking outages or troubleshooting issues that you report to us. And we use your\ninformation to make improvements to our services — for example, understanding which\nsearch terms are most frequently misspelled helps us improve spell-check features used\nacross our services.\nDevelop new services\nWe use the information we collect in existing services to help us develop new ones. For\nexample, understanding how people organized their photos in Picasa, Google’s first\nphotos app, helped us design and launch Google Photos."
+        },
+        {
+          "rank": 5,
+          "chunk_id": "POLICY-CHUNK-0033",
+          "similarity": 0.3224,
+          "section_id": "section_004",
+          "section_title": "SHARING YOUR INFORMATION",
+          "page_number": 15,
+          "chunk_index": 3,
+          "text": "We provide personal information to our affiliates and other trusted businesses or\npersons to process it for us, based on our instructions and in compliance with our\nPrivacy Policy and any other appropriate confidentiality and security measures. For\nexample, we use service providers to help operate our data centers, deliver our products\nand services, improve our internal business processes, and offer additional support to\ncustomers and users. We also use service providers to help review YouTube video\ncontent for public safety and analyze and listen to samples of saved user audio to help\nimprove Google’s audio recognition technologies.\nFor legal reasons\nWe will share personal information outside of Google if we have a good-faith belief that\ndisclosure of the information is reasonably necessary to:\nRespond to any applicable law, regulation,legal process, or enforceable\ngovernmental request. We share information about the number and type of"
+        }
+      ]
+    },
+    {
+      "requirement_id": "GDPR13-04",
+      "article_number": 13,
+      "requirement": "Legitimate interests pursued by the controller or a third party, where applicable",
+      "evidence_count": 5,
+      "evidence": [
+        {
+          "rank": 1,
+          "chunk_id": "POLICY-CHUNK-0075",
+          "similarity": 0.3292,
+          "section_id": "section_010",
+          "section_title": "RELATED PRIVACY PRACTICES",
+          "page_number": 34,
+          "chunk_index": 31,
+          "text": "practices.\nthird parties\nFor example, we process your information to report use statistics to rights holders about\nhow their content was used in our services. We may also process your information if\npeople search for your name and we display search results for sites containing publicly\navailable information about you.\nuse the information we collect across our services\nDepending on your available settings, some examples of how we use the information we\ncollect across our services include:"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "POLICY-CHUNK-0034",
+          "similarity": 0.3073,
+          "section_id": "section_004",
+          "section_title": "SHARING YOUR INFORMATION",
+          "page_number": 15,
+          "chunk_index": 4,
+          "text": "Respond to any applicable law, regulation,legal process, or enforceable\ngovernmental request. We share information about the number and type of\nrequests we receive from governments in our Transparency Report.\nEnforce applicable Terms of Service, including investigation of potential violations.\nDetect, prevent, or otherwise address fraud, security, or technical issues.\nProtect against harm to the rights, property or safety of Google, our users, or the\npublic.\nWe may share non-personally identifiable information publicly and with our partners —\nlike publishers, advertisers, developers, or rights holders. For example, we share\ninformation publicly to show trends about the general use of our services. We also allow\nspecific partners to collect information from your browser or device for advertising and\nmeasurement purposes using their own cookies or similar technologies.\nIf Google is involved in a merger, acquisition, or sale of assets, we’ll continue to ensure"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "POLICY-CHUNK-0033",
+          "similarity": 0.2886,
+          "section_id": "section_004",
+          "section_title": "SHARING YOUR INFORMATION",
+          "page_number": 15,
+          "chunk_index": 3,
+          "text": "We provide personal information to our affiliates and other trusted businesses or\npersons to process it for us, based on our instructions and in compliance with our\nPrivacy Policy and any other appropriate confidentiality and security measures. For\nexample, we use service providers to help operate our data centers, deliver our products\nand services, improve our internal business processes, and offer additional support to\ncustomers and users. We also use service providers to help review YouTube video\ncontent for public safety and analyze and listen to samples of saved user audio to help\nimprove Google’s audio recognition technologies.\nFor legal reasons\nWe will share personal information outside of Google if we have a good-faith belief that\ndisclosure of the information is reasonably necessary to:\nRespond to any applicable law, regulation,legal process, or enforceable\ngovernmental request. We share information about the number and type of"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "POLICY-CHUNK-0074",
+          "similarity": 0.2879,
+          "section_id": "section_010",
+          "section_title": "RELATED PRIVACY PRACTICES",
+          "page_number": 34,
+          "chunk_index": 30,
+          "text": "similar technologies. Another example is merchants on our shopping pages, who use\ncookies to understand how many different people see their product listings. Learn more\nabout these partners and how they use your information.\nsynced with your Google Account\nYour Chrome browsing history is only saved to your account if you’ve enabled Chrome\nsynchronization with your Google Account. Learn more\nthe people who matter most to you online\nFor example, when you type an address in the To, Cc, or Bcc field of an email you're\ncomposing, Gmail will suggest addresses based on the people you contact most\nfrequently.\nthe public\nFor example, we process information about requests to remove content from our\nservices under Google's content removal policies or applicable law to assess the request,\nand to ensure transparency, improve accountability and prevent abuse and fraud in these\npractices.\nthird parties\nFor example, we process your information to report use statistics to rights holders about"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "POLICY-CHUNK-0065",
+          "similarity": 0.2782,
+          "section_id": "section_010",
+          "section_title": "RELATED PRIVACY PRACTICES",
+          "page_number": 29,
+          "chunk_index": 21,
+          "text": "our users\nFor example, to prevent abuse and increase transparency and accountability over our\nonline content moderation practices, Google shares data about requests for removal of\ncontent from our services with Lumen, which collects and analyzes these requests to\nfacilitate research to help Internet users understand their rights. Learn more.\npartner with Google\nThere are over 2 million non-Google websites and apps that partner with Google to show\nads. Learn more\npayment information\nFor example, if you add a credit card or other payment method to your Google Account,\nyou can use it to buy things across our services, like apps in the Play Store. We may also\nask for other information, like a business tax ID, to help process your payment. In some\ncases, we may also need to verify your identity and may ask you for information to do\nthis."
+        }
+      ]
+    },
+    {
+      "requirement_id": "GDPR13-05",
+      "article_number": 13,
+      "requirement": "Recipients or categories of recipients of personal data",
+      "evidence_count": 5,
+      "evidence": [
+        {
+          "rank": 1,
+          "chunk_id": "POLICY-CHUNK-0074",
+          "similarity": 0.3902,
+          "section_id": "section_010",
+          "section_title": "RELATED PRIVACY PRACTICES",
+          "page_number": 34,
+          "chunk_index": 30,
+          "text": "similar technologies. Another example is merchants on our shopping pages, who use\ncookies to understand how many different people see their product listings. Learn more\nabout these partners and how they use your information.\nsynced with your Google Account\nYour Chrome browsing history is only saved to your account if you’ve enabled Chrome\nsynchronization with your Google Account. Learn more\nthe people who matter most to you online\nFor example, when you type an address in the To, Cc, or Bcc field of an email you're\ncomposing, Gmail will suggest addresses based on the people you contact most\nfrequently.\nthe public\nFor example, we process information about requests to remove content from our\nservices under Google's content removal policies or applicable law to assess the request,\nand to ensure transparency, improve accountability and prevent abuse and fraud in these\npractices.\nthird parties\nFor example, we process your information to report use statistics to rights holders about"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "POLICY-CHUNK-0033",
+          "similarity": 0.3832,
+          "section_id": "section_004",
+          "section_title": "SHARING YOUR INFORMATION",
+          "page_number": 15,
+          "chunk_index": 3,
+          "text": "We provide personal information to our affiliates and other trusted businesses or\npersons to process it for us, based on our instructions and in compliance with our\nPrivacy Policy and any other appropriate confidentiality and security measures. For\nexample, we use service providers to help operate our data centers, deliver our products\nand services, improve our internal business processes, and offer additional support to\ncustomers and users. We also use service providers to help review YouTube video\ncontent for public safety and analyze and listen to samples of saved user audio to help\nimprove Google’s audio recognition technologies.\nFor legal reasons\nWe will share personal information outside of Google if we have a good-faith belief that\ndisclosure of the information is reasonably necessary to:\nRespond to any applicable law, regulation,legal process, or enforceable\ngovernmental request. We share information about the number and type of"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "POLICY-CHUNK-0012",
+          "similarity": 0.3776,
+          "section_id": "section_001",
+          "section_title": "INFORMATION GOOGLE COLLECTS",
+          "page_number": 5,
+          "chunk_index": 9,
+          "text": "name. We may also collect information about you from trusted partners, such as\ndirectory services who provide us with business information to be displayed on Google’s\nservices, marketing partners who provide us with information about potential customers\nof our business services, and security partners who provide us with information to\nprotect against abuse. We also receive information from partners to provide advertising\nand research services on their behalf.\nWe use various technologies to collect and store information, including cookies, pixel\ntags, local storage, such as browser web storage or application data caches, databases,"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "POLICY-CHUNK-0070",
+          "similarity": 0.3551,
+          "section_id": "section_010",
+          "section_title": "RELATED PRIVACY PRACTICES",
+          "page_number": 32,
+          "chunk_index": 26,
+          "text": "search results\nFor example, when you’re signed in to your Google Account and have the Personalized\nRecommendations in Search services control enabled, you can get more relevant search\nresults that are based on your previous searches and activity from other Google services.\nLearn more about Personalized Recommendations in Search services. You may also get\ncustomized search results even when you’re signed out. If you don’t want this level of\nsearch customization, you can search and browse privately or turn off signed-out search\ncustomization.\nsensitive categories\nWhen showing you personalized ads, we use topics that we think might be of interest to\nyou based on your activity. For example, you may see ads for things like \"Cooking and\nRecipes\" or \"Air Travel.” We don’t use topics or show personalized ads based on sensitive\ncategories like race, religion, sexual orientation, or health. And we require the same from\nadvertisers that use our services.\nSensor data from your device"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "POLICY-CHUNK-0037",
+          "similarity": 0.355,
+          "section_id": "section_005",
+          "section_title": "KEEPING YOUR INFORMATION SECURE",
+          "page_number": 16,
+          "chunk_index": 1,
+          "text": "We review our information collection, storage, and processing practices, including\nphysical security measures, to prevent unauthorized access to our systems\nWe restrict access to personal information to Google employees, contractors, and\nagents who need that information in order to process it. Anyone with this access is\nsubject to strict contractual confidentiality obligations and may be disciplined or\nterminated if they fail to meet these obligations."
+        }
+      ]
+    },
+    {
+      "requirement_id": "GDPR13-06",
+      "article_number": 13,
+      "requirement": "Transfers of personal data outside the EU and relevant safeguards",
+      "evidence_count": 5,
+      "evidence": [
+        {
+          "rank": 1,
+          "chunk_id": "POLICY-CHUNK-0041",
+          "similarity": 0.6736,
+          "section_id": "section_008",
+          "section_title": "COMPLIANCE & COOPERATION WITH REGULATORS",
+          "page_number": null,
+          "chunk_index": 0,
+          "text": "We regularly review this Privacy Policy and make sure that we process your information\nin ways that comply with it.\nData transfers\nWe maintain servers around the world and your information may be processed on\nservers located outside of the country where you live. Data protection laws vary among\ncountries, with some providing more protection than others. Regardless of where your\ninformation is processed, we apply the same protections described in this policy. We\nalso comply with certain legal frameworks relating to the transfer of data.\n\n\n\n\nWhen we receive formal written complaints, we respond by contacting the person who\nmade the complaint. We work with the appropriate regulatory authorities, including local\ndata protection authorities, to resolve any complaints regarding the transfer of your data\nthat we cannot resolve with you directly."
+        },
+        {
+          "rank": 2,
+          "chunk_id": "POLICY-CHUNK-0045",
+          "similarity": 0.4237,
+          "section_id": "section_010",
+          "section_title": "RELATED PRIVACY PRACTICES",
+          "page_number": 21,
+          "chunk_index": 1,
+          "text": "Your Google Account is home to many of the settings you can use to manage your\naccount\nPrivacy Checkup guides you through key privacy settings for your Google Account\nGoogle’s safety center helps you learn more about our built-in security, privacy\ncontrols, and tools to help set digital ground rules for your family online\nGoogle’s Teen Privacy Guide provides answers to some of the top questions we get\nasked about privacy\nPrivacy & Terms provides more context regarding this Privacy Policy and our Terms\nof Service\nTechnologies includes more information about:\nHow Google uses cookies\nTechnologies used for Advertising\nHow Google uses information from sites or apps that use our services\nKey terms\nAffiliates\nAn affiliate is an entity that belongs to the Google group of companies, including the\nfollowing companies that provide consumer services in the EU: Google Ireland Limited,\nGoogle Commerce Ltd, Google Payment Corp, and Google Dialer Inc. Learn more about"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "POLICY-CHUNK-0033",
+          "similarity": 0.393,
+          "section_id": "section_004",
+          "section_title": "SHARING YOUR INFORMATION",
+          "page_number": 15,
+          "chunk_index": 3,
+          "text": "We provide personal information to our affiliates and other trusted businesses or\npersons to process it for us, based on our instructions and in compliance with our\nPrivacy Policy and any other appropriate confidentiality and security measures. For\nexample, we use service providers to help operate our data centers, deliver our products\nand services, improve our internal business processes, and offer additional support to\ncustomers and users. We also use service providers to help review YouTube video\ncontent for public safety and analyze and listen to samples of saved user audio to help\nimprove Google’s audio recognition technologies.\nFor legal reasons\nWe will share personal information outside of Google if we have a good-faith belief that\ndisclosure of the information is reasonably necessary to:\nRespond to any applicable law, regulation,legal process, or enforceable\ngovernmental request. We share information about the number and type of"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "POLICY-CHUNK-0037",
+          "similarity": 0.3867,
+          "section_id": "section_005",
+          "section_title": "KEEPING YOUR INFORMATION SECURE",
+          "page_number": 16,
+          "chunk_index": 1,
+          "text": "We review our information collection, storage, and processing practices, including\nphysical security measures, to prevent unauthorized access to our systems\nWe restrict access to personal information to Google employees, contractors, and\nagents who need that information in order to process it. Anyone with this access is\nsubject to strict contractual confidentiality obligations and may be disciplined or\nterminated if they fail to meet these obligations."
+        },
+        {
+          "rank": 5,
+          "chunk_id": "POLICY-CHUNK-0046",
+          "similarity": 0.3802,
+          "section_id": "section_010",
+          "section_title": "RELATED PRIVACY PRACTICES",
+          "page_number": 21,
+          "chunk_index": 2,
+          "text": "following companies that provide consumer services in the EU: Google Ireland Limited,\nGoogle Commerce Ltd, Google Payment Corp, and Google Dialer Inc. Learn more about\nthe companies providing business services in the EU.\nAlgorithm"
+        }
+      ]
+    },
+    {
+      "requirement_id": "GDPR13-07",
+      "article_number": 13,
+      "requirement": "Retention period or criteria used to determine it",
+      "evidence_count": 5,
+      "evidence": [
+        {
+          "rank": 1,
+          "chunk_id": "POLICY-CHUNK-0039",
+          "similarity": 0.3842,
+          "section_id": "section_007",
+          "section_title": "RETAINING YOUR INFORMATION",
+          "page_number": 17,
+          "chunk_index": 0,
+          "text": "We retain the data we collect for different periods of time depending on what it is, how\nwe use it, and how you configure your settings:\nSome data you can delete whenever you like, such as your personal info or the\ncontent you create or upload, like photos and documents. You can also delete\nactivity information saved in your account, or choose to have it deleted\nautomatically after a set period of time. We’ll keep this data in your Google Account\nuntil you remove it or choose to have it removed."
+        },
+        {
+          "rank": 2,
+          "chunk_id": "POLICY-CHUNK-0040",
+          "similarity": 0.3176,
+          "section_id": "section_007",
+          "section_title": "RETAINING YOUR INFORMATION",
+          "page_number": 18,
+          "chunk_index": 1,
+          "text": "Other data is deleted or anonymized automatically after a set period of time, such\nas advertising data in server logs.\nWe keep some data until you delete your Google Account, such as information\nabout how often you use our services.\nAnd some data we retain for longer periods of time when necessary for legitimate\nbusiness or legal purposes, such as security, fraud and abuse prevention, or\nfinancial record-keeping.\nWhen you delete data, we follow a deletion process to make sure that your data is safely\nand completely removed from our servers or retained only in anonymized form. We try to\nensure that our services protect information from accidental or malicious deletion.\nBecause of this, there may be delays between when you delete something and when\ncopies are deleted from our active and backup systems.\nYou can read more about Google’s data retention periods, including how long it takes us\nto delete your information."
+        },
+        {
+          "rank": 3,
+          "chunk_id": "POLICY-CHUNK-0072",
+          "similarity": 0.267,
+          "section_id": "section_010",
+          "section_title": "RELATED PRIVACY PRACTICES",
+          "page_number": 33,
+          "chunk_index": 28,
+          "text": "Google Voice, for making and receiving calls, sending text messages, and managing\nvoicemail\nGoogle Meet, for making and receiving video calls\nGmail, for sending and receiving emails\nGoogle Chat, for sending and receiving messages\nGoogle Duo, for making and receiving video calls and sending and receiving\nmessages\nGoogle Fi, for a phone plan\nshow trends\nWhen lots of people start searching for something, it can provide useful information\nabout particular trends at that time. Google Trends samples Google web searches to\nestimate the popularity of searches over a certain period of time and shares those\nresults publicly in aggregated terms.\nsimilar information related to your physical or mental health\nIf you use fitness products and apps we offer, such as Fitbit, Pixel Watch, Nest or Google\nFit, we collect data you provide, like your height and weight. We also collect information\nfrom these apps and devices, such as your sleep patterns, heart rate, skin temperature,"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "POLICY-CHUNK-0073",
+          "similarity": 0.2618,
+          "section_id": "section_010",
+          "section_title": "RELATED PRIVACY PRACTICES",
+          "page_number": 33,
+          "chunk_index": 29,
+          "text": "Fit, we collect data you provide, like your height and weight. We also collect information\nfrom these apps and devices, such as your sleep patterns, heart rate, skin temperature,\ncalories burned, and steps taken.\nspecific Google services\nFor example, you can delete your blog from Blogger or a Google Site you own from\nGoogle Sites. You can also delete reviews you’ve left on apps, games, and other content\nin the Play Store.\nspecific partners\nFor example, we allow YouTube creators and advertisers to work with measurement\ncompanies to learn about the audience of their YouTube videos or ads, using cookies or"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "POLICY-CHUNK-0009",
+          "similarity": 0.2551,
+          "section_id": "section_001",
+          "section_title": "INFORMATION GOOGLE COLLECTS",
+          "page_number": 4,
+          "chunk_index": 6,
+          "text": "and date of calls and messages, duration of calls, routing information, and types and\nvolumes of calls and messages.\nYou can visit your Google Account to find and manage activity information that’s saved in\nyour history.\nGo to Google Account\nYour location information"
+        }
+      ]
+    },
+    {
+      "requirement_id": "GDPR13-08",
+      "article_number": 13,
+      "requirement": "Data subject rights, including access, rectification, erasure, restriction, objection, and portability where applicable",
+      "evidence_count": 5,
+      "evidence": [
+        {
+          "rank": 1,
+          "chunk_id": "POLICY-CHUNK-0037",
+          "similarity": 0.4687,
+          "section_id": "section_005",
+          "section_title": "KEEPING YOUR INFORMATION SECURE",
+          "page_number": 16,
+          "chunk_index": 1,
+          "text": "We review our information collection, storage, and processing practices, including\nphysical security measures, to prevent unauthorized access to our systems\nWe restrict access to personal information to Google employees, contractors, and\nagents who need that information in order to process it. Anyone with this access is\nsubject to strict contractual confidentiality obligations and may be disciplined or\nterminated if they fail to meet these obligations."
+        },
+        {
+          "rank": 2,
+          "chunk_id": "POLICY-CHUNK-0041",
+          "similarity": 0.415,
+          "section_id": "section_008",
+          "section_title": "COMPLIANCE & COOPERATION WITH REGULATORS",
+          "page_number": null,
+          "chunk_index": 0,
+          "text": "We regularly review this Privacy Policy and make sure that we process your information\nin ways that comply with it.\nData transfers\nWe maintain servers around the world and your information may be processed on\nservers located outside of the country where you live. Data protection laws vary among\ncountries, with some providing more protection than others. Regardless of where your\ninformation is processed, we apply the same protections described in this policy. We\nalso comply with certain legal frameworks relating to the transfer of data.\n\n\n\n\nWhen we receive formal written complaints, we respond by contacting the person who\nmade the complaint. We work with the appropriate regulatory authorities, including local\ndata protection authorities, to resolve any complaints regarding the transfer of your data\nthat we cannot resolve with you directly."
+        },
+        {
+          "rank": 3,
+          "chunk_id": "POLICY-CHUNK-0033",
+          "similarity": 0.3771,
+          "section_id": "section_004",
+          "section_title": "SHARING YOUR INFORMATION",
+          "page_number": 15,
+          "chunk_index": 3,
+          "text": "We provide personal information to our affiliates and other trusted businesses or\npersons to process it for us, based on our instructions and in compliance with our\nPrivacy Policy and any other appropriate confidentiality and security measures. For\nexample, we use service providers to help operate our data centers, deliver our products\nand services, improve our internal business processes, and offer additional support to\ncustomers and users. We also use service providers to help review YouTube video\ncontent for public safety and analyze and listen to samples of saved user audio to help\nimprove Google’s audio recognition technologies.\nFor legal reasons\nWe will share personal information outside of Google if we have a good-faith belief that\ndisclosure of the information is reasonably necessary to:\nRespond to any applicable law, regulation,legal process, or enforceable\ngovernmental request. We share information about the number and type of"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "POLICY-CHUNK-0022",
+          "similarity": 0.3691,
+          "section_id": "section_003",
+          "section_title": "YOUR PRIVACY CONTROLS",
+          "page_number": 9,
+          "chunk_index": 0,
+          "text": "You have choices regarding the information we\ncollect and how it's used\nThis section describes key controls for managing your privacy across our services. You\ncan also visit the Privacy Checkup, which provides an opportunity to review and adjust\nimportant privacy settings. In addition to these tools, we also offer specific privacy\nsettings in our products — you can learn more in our Product Privacy Guide.\nGo to Privacy Checkup\nManaging, reviewing, and updating your\ninformation\nWhen you’re signed in, you can always review and update information by visiting the\nservices you use. For example, Google Photos and Drive are both designed to help you\nmanage specific types of content you’ve saved with Google."
+        },
+        {
+          "rank": 5,
+          "chunk_id": "POLICY-CHUNK-0043",
+          "similarity": 0.359,
+          "section_id": "section_009",
+          "section_title": "ABOUT THIS POLICY",
+          "page_number": 19,
+          "chunk_index": 1,
+          "text": "Privacy Policy without your explicit consent. We always indicate the date the last\nchanges were published and we offer access to archived versions for your review. If\nchanges are significant, we’ll provide a more prominent notice (including, for certain\nservices, email notification of Privacy Policy changes)."
+        }
+      ]
+    },
+    {
+      "requirement_id": "GDPR13-09",
+      "article_number": 13,
+      "requirement": "Right to withdraw consent where processing is based on consent",
+      "evidence_count": 5,
+      "evidence": [
+        {
+          "rank": 1,
+          "chunk_id": "POLICY-CHUNK-0041",
+          "similarity": 0.298,
+          "section_id": "section_008",
+          "section_title": "COMPLIANCE & COOPERATION WITH REGULATORS",
+          "page_number": null,
+          "chunk_index": 0,
+          "text": "We regularly review this Privacy Policy and make sure that we process your information\nin ways that comply with it.\nData transfers\nWe maintain servers around the world and your information may be processed on\nservers located outside of the country where you live. Data protection laws vary among\ncountries, with some providing more protection than others. Regardless of where your\ninformation is processed, we apply the same protections described in this policy. We\nalso comply with certain legal frameworks relating to the transfer of data.\n\n\n\n\nWhen we receive formal written complaints, we respond by contacting the person who\nmade the complaint. We work with the appropriate regulatory authorities, including local\ndata protection authorities, to resolve any complaints regarding the transfer of your data\nthat we cannot resolve with you directly."
+        },
+        {
+          "rank": 2,
+          "chunk_id": "POLICY-CHUNK-0043",
+          "similarity": 0.2734,
+          "section_id": "section_009",
+          "section_title": "ABOUT THIS POLICY",
+          "page_number": 19,
+          "chunk_index": 1,
+          "text": "Privacy Policy without your explicit consent. We always indicate the date the last\nchanges were published and we offer access to archived versions for your review. If\nchanges are significant, we’ll provide a more prominent notice (including, for certain\nservices, email notification of Privacy Policy changes)."
+        },
+        {
+          "rank": 3,
+          "chunk_id": "POLICY-CHUNK-0037",
+          "similarity": 0.2574,
+          "section_id": "section_005",
+          "section_title": "KEEPING YOUR INFORMATION SECURE",
+          "page_number": 16,
+          "chunk_index": 1,
+          "text": "We review our information collection, storage, and processing practices, including\nphysical security measures, to prevent unauthorized access to our systems\nWe restrict access to personal information to Google employees, contractors, and\nagents who need that information in order to process it. Anyone with this access is\nsubject to strict contractual confidentiality obligations and may be disciplined or\nterminated if they fail to meet these obligations."
+        },
+        {
+          "rank": 4,
+          "chunk_id": "POLICY-CHUNK-0032",
+          "similarity": 0.2304,
+          "section_id": "section_004",
+          "section_title": "SHARING YOUR INFORMATION",
+          "page_number": 14,
+          "chunk_index": 2,
+          "text": "administrator and resellers who manage your account will have access to your Google\nAccount. They may be able to:\nAccess and retain information stored in your account, like your email\nView statistics regarding your account, like how many apps you install\nChange your account password\nSuspend or terminate your account access\nReceive your account information in order to satisfy applicable law, regulation, legal\nprocess, or enforceable governmental request\nRestrict your ability to delete or edit your information or your privacy settings\nFor external processing"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "POLICY-CHUNK-0042",
+          "similarity": 0.1989,
+          "section_id": "section_009",
+          "section_title": "ABOUT THIS POLICY",
+          "page_number": 19,
+          "chunk_index": 0,
+          "text": "When this policy applies\nThis Privacy Policy applies to all of the services offered by Google LLC and its affiliates,\nincluding YouTube, Android, and services offered on third-party sites, such as advertising\nservices. This Privacy Policy doesn’t apply to services that have separate privacy policies\nthat do not incorporate this Privacy Policy.\nThis Privacy Policy doesn’t apply to:\nThe information practices of other companies and organizations that advertise our\nservices\nServices offered by other companies or individuals, including products or sites they\noffer that may include Google services to which the policy applies, or products or\nsites displayed to you in search results, or linked from our services\nChanges to this policy\nWe change this Privacy Policy from time to time. We will not reduce your rights under this\nPrivacy Policy without your explicit consent. We always indicate the date the last\nchanges were published and we offer access to archived versions for your review. If"
+        }
+      ]
+    },
+    {
+      "requirement_id": "GDPR13-10",
+      "article_number": 13,
+      "requirement": "Right to lodge a complaint with a supervisory authority",
+      "evidence_count": 5,
+      "evidence": [
+        {
+          "rank": 1,
+          "chunk_id": "POLICY-CHUNK-0041",
+          "similarity": 0.3362,
+          "section_id": "section_008",
+          "section_title": "COMPLIANCE & COOPERATION WITH REGULATORS",
+          "page_number": null,
+          "chunk_index": 0,
+          "text": "We regularly review this Privacy Policy and make sure that we process your information\nin ways that comply with it.\nData transfers\nWe maintain servers around the world and your information may be processed on\nservers located outside of the country where you live. Data protection laws vary among\ncountries, with some providing more protection than others. Regardless of where your\ninformation is processed, we apply the same protections described in this policy. We\nalso comply with certain legal frameworks relating to the transfer of data.\n\n\n\n\nWhen we receive formal written complaints, we respond by contacting the person who\nmade the complaint. We work with the appropriate regulatory authorities, including local\ndata protection authorities, to resolve any complaints regarding the transfer of your data\nthat we cannot resolve with you directly."
+        },
+        {
+          "rank": 2,
+          "chunk_id": "POLICY-CHUNK-0037",
+          "similarity": 0.256,
+          "section_id": "section_005",
+          "section_title": "KEEPING YOUR INFORMATION SECURE",
+          "page_number": 16,
+          "chunk_index": 1,
+          "text": "We review our information collection, storage, and processing practices, including\nphysical security measures, to prevent unauthorized access to our systems\nWe restrict access to personal information to Google employees, contractors, and\nagents who need that information in order to process it. Anyone with this access is\nsubject to strict contractual confidentiality obligations and may be disciplined or\nterminated if they fail to meet these obligations."
+        },
+        {
+          "rank": 3,
+          "chunk_id": "POLICY-CHUNK-0075",
+          "similarity": 0.25,
+          "section_id": "section_010",
+          "section_title": "RELATED PRIVACY PRACTICES",
+          "page_number": 34,
+          "chunk_index": 31,
+          "text": "practices.\nthird parties\nFor example, we process your information to report use statistics to rights holders about\nhow their content was used in our services. We may also process your information if\npeople search for your name and we display search results for sites containing publicly\navailable information about you.\nuse the information we collect across our services\nDepending on your available settings, some examples of how we use the information we\ncollect across our services include:"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "POLICY-CHUNK-0043",
+          "similarity": 0.2208,
+          "section_id": "section_009",
+          "section_title": "ABOUT THIS POLICY",
+          "page_number": 19,
+          "chunk_index": 1,
+          "text": "Privacy Policy without your explicit consent. We always indicate the date the last\nchanges were published and we offer access to archived versions for your review. If\nchanges are significant, we’ll provide a more prominent notice (including, for certain\nservices, email notification of Privacy Policy changes)."
+        },
+        {
+          "rank": 5,
+          "chunk_id": "POLICY-CHUNK-0033",
+          "similarity": 0.211,
+          "section_id": "section_004",
+          "section_title": "SHARING YOUR INFORMATION",
+          "page_number": 15,
+          "chunk_index": 3,
+          "text": "We provide personal information to our affiliates and other trusted businesses or\npersons to process it for us, based on our instructions and in compliance with our\nPrivacy Policy and any other appropriate confidentiality and security measures. For\nexample, we use service providers to help operate our data centers, deliver our products\nand services, improve our internal business processes, and offer additional support to\ncustomers and users. We also use service providers to help review YouTube video\ncontent for public safety and analyze and listen to samples of saved user audio to help\nimprove Google’s audio recognition technologies.\nFor legal reasons\nWe will share personal information outside of Google if we have a good-faith belief that\ndisclosure of the information is reasonably necessary to:\nRespond to any applicable law, regulation,legal process, or enforceable\ngovernmental request. We share information about the number and type of"
+        }
+      ]
+    },
+    {
+      "requirement_id": "GDPR13-11",
+      "article_number": 13,
+      "requirement": "Whether providing personal data is a statutory or contractual requirement and the consequences of not providing it, where applicable",
+      "evidence_count": 5,
+      "evidence": [
+        {
+          "rank": 1,
+          "chunk_id": "POLICY-CHUNK-0033",
+          "similarity": 0.5587,
+          "section_id": "section_004",
+          "section_title": "SHARING YOUR INFORMATION",
+          "page_number": 15,
+          "chunk_index": 3,
+          "text": "We provide personal information to our affiliates and other trusted businesses or\npersons to process it for us, based on our instructions and in compliance with our\nPrivacy Policy and any other appropriate confidentiality and security measures. For\nexample, we use service providers to help operate our data centers, deliver our products\nand services, improve our internal business processes, and offer additional support to\ncustomers and users. We also use service providers to help review YouTube video\ncontent for public safety and analyze and listen to samples of saved user audio to help\nimprove Google’s audio recognition technologies.\nFor legal reasons\nWe will share personal information outside of Google if we have a good-faith belief that\ndisclosure of the information is reasonably necessary to:\nRespond to any applicable law, regulation,legal process, or enforceable\ngovernmental request. We share information about the number and type of"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "POLICY-CHUNK-0037",
+          "similarity": 0.5023,
+          "section_id": "section_005",
+          "section_title": "KEEPING YOUR INFORMATION SECURE",
+          "page_number": 16,
+          "chunk_index": 1,
+          "text": "We review our information collection, storage, and processing practices, including\nphysical security measures, to prevent unauthorized access to our systems\nWe restrict access to personal information to Google employees, contractors, and\nagents who need that information in order to process it. Anyone with this access is\nsubject to strict contractual confidentiality obligations and may be disciplined or\nterminated if they fail to meet these obligations."
+        },
+        {
+          "rank": 3,
+          "chunk_id": "POLICY-CHUNK-0041",
+          "similarity": 0.5006,
+          "section_id": "section_008",
+          "section_title": "COMPLIANCE & COOPERATION WITH REGULATORS",
+          "page_number": null,
+          "chunk_index": 0,
+          "text": "We regularly review this Privacy Policy and make sure that we process your information\nin ways that comply with it.\nData transfers\nWe maintain servers around the world and your information may be processed on\nservers located outside of the country where you live. Data protection laws vary among\ncountries, with some providing more protection than others. Regardless of where your\ninformation is processed, we apply the same protections described in this policy. We\nalso comply with certain legal frameworks relating to the transfer of data.\n\n\n\n\nWhen we receive formal written complaints, we respond by contacting the person who\nmade the complaint. We work with the appropriate regulatory authorities, including local\ndata protection authorities, to resolve any complaints regarding the transfer of your data\nthat we cannot resolve with you directly."
+        },
+        {
+          "rank": 4,
+          "chunk_id": "POLICY-CHUNK-0039",
+          "similarity": 0.4597,
+          "section_id": "section_007",
+          "section_title": "RETAINING YOUR INFORMATION",
+          "page_number": 17,
+          "chunk_index": 0,
+          "text": "We retain the data we collect for different periods of time depending on what it is, how\nwe use it, and how you configure your settings:\nSome data you can delete whenever you like, such as your personal info or the\ncontent you create or upload, like photos and documents. You can also delete\nactivity information saved in your account, or choose to have it deleted\nautomatically after a set period of time. We’ll keep this data in your Google Account\nuntil you remove it or choose to have it removed."
+        },
+        {
+          "rank": 5,
+          "chunk_id": "POLICY-CHUNK-0075",
+          "similarity": 0.4585,
+          "section_id": "section_010",
+          "section_title": "RELATED PRIVACY PRACTICES",
+          "page_number": 34,
+          "chunk_index": 31,
+          "text": "practices.\nthird parties\nFor example, we process your information to report use statistics to rights holders about\nhow their content was used in our services. We may also process your information if\npeople search for your name and we display search results for sites containing publicly\navailable information about you.\nuse the information we collect across our services\nDepending on your available settings, some examples of how we use the information we\ncollect across our services include:"
+        }
+      ]
+    },
+    {
+      "requirement_id": "GDPR13-12",
+      "article_number": 13,
+      "requirement": "Meaningful information about relevant automated decision-making, including profiling",
+      "evidence_count": 5,
+      "evidence": [
+        {
+          "rank": 1,
+          "chunk_id": "POLICY-CHUNK-0072",
+          "similarity": 0.3839,
+          "section_id": "section_010",
+          "section_title": "RELATED PRIVACY PRACTICES",
+          "page_number": 33,
+          "chunk_index": 28,
+          "text": "Google Voice, for making and receiving calls, sending text messages, and managing\nvoicemail\nGoogle Meet, for making and receiving video calls\nGmail, for sending and receiving emails\nGoogle Chat, for sending and receiving messages\nGoogle Duo, for making and receiving video calls and sending and receiving\nmessages\nGoogle Fi, for a phone plan\nshow trends\nWhen lots of people start searching for something, it can provide useful information\nabout particular trends at that time. Google Trends samples Google web searches to\nestimate the popularity of searches over a certain period of time and shares those\nresults publicly in aggregated terms.\nsimilar information related to your physical or mental health\nIf you use fitness products and apps we offer, such as Fitbit, Pixel Watch, Nest or Google\nFit, we collect data you provide, like your height and weight. We also collect information\nfrom these apps and devices, such as your sleep patterns, heart rate, skin temperature,"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "POLICY-CHUNK-0063",
+          "similarity": 0.3481,
+          "section_id": "section_010",
+          "section_title": "RELATED PRIVACY PRACTICES",
+          "page_number": 28,
+          "chunk_index": 19,
+          "text": "analysis can help us build better products. For example, it may help us discover that it’s\ntaking people too long to complete a certain task or that they have trouble finishing steps\nat all. We can then redesign that feature and improve the product for everyone."
+        },
+        {
+          "rank": 3,
+          "chunk_id": "POLICY-CHUNK-0062",
+          "similarity": 0.3361,
+          "section_id": "section_010",
+          "section_title": "RELATED PRIVACY PRACTICES",
+          "page_number": 28,
+          "chunk_index": 18,
+          "text": "All these things help to determine your location. You can use your device settings to\nenable Google Location services. Learn more\nlegal process, or enforceable governmental request\nLike other technology and communications companies, Google regularly receives\nrequests from governments and courts around the world to disclose user data. Respect\nfor the privacy and security of data you store with Google underpins our approach to\ncomplying with these legal requests. Our legal team reviews each and every request,\nregardless of type, and we frequently push back when a request appears to be overly\nbroad or doesn’t follow the correct process. Learn more in our Transparency Report.\nmake improvements\nFor example, we use cookies to analyze how people interact with our services. And that\nanalysis can help us build better products. For example, it may help us discover that it’s\ntaking people too long to complete a certain task or that they have trouble finishing steps"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "POLICY-CHUNK-0073",
+          "similarity": 0.3318,
+          "section_id": "section_010",
+          "section_title": "RELATED PRIVACY PRACTICES",
+          "page_number": 33,
+          "chunk_index": 29,
+          "text": "Fit, we collect data you provide, like your height and weight. We also collect information\nfrom these apps and devices, such as your sleep patterns, heart rate, skin temperature,\ncalories burned, and steps taken.\nspecific Google services\nFor example, you can delete your blog from Blogger or a Google Site you own from\nGoogle Sites. You can also delete reviews you’ve left on apps, games, and other content\nin the Play Store.\nspecific partners\nFor example, we allow YouTube creators and advertisers to work with measurement\ncompanies to learn about the audience of their YouTube videos or ads, using cookies or"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "POLICY-CHUNK-0023",
+          "similarity": 0.3297,
+          "section_id": "section_003",
+          "section_title": "YOUR PRIVACY CONTROLS",
+          "page_number": 10,
+          "chunk_index": 1,
+          "text": "We also built a place for you to review and control information saved in your Google\nAccount. Your Google Account includes:\nPrivacy controls\nPersonalization and Activity Controls\nAcross many of our services, you can adjust history and personalization\ncontrols to make choices about whether we save some types of data in your\nGoogle Account and how we use it to personalize your experience. For\nexample, if you have YouTube History turned on, the videos you watch and\nthe things you search for are saved in your account so you can get better\nrecommendations and remember where you left off. Saving activity from\nservices like Search, Maps, and Shopping to your Search Services History\nlets you do things like resume an AI Mode interaction where you left off or\nsee past searches as Autocomplete suggestions. When Personalized\nRecommendations in Search services is on, these services can provide\nresults, curated feeds, and AI responses that are personalized to you based"
+        }
+      ]
+    },
+    {
+      "requirement_id": "GDPR14-01",
+      "article_number": 14,
+      "requirement": "Categories of personal data obtained from sources other than the data subject",
+      "evidence_count": 5,
+      "evidence": [
+        {
+          "rank": 1,
+          "chunk_id": "POLICY-CHUNK-0075",
+          "similarity": 0.4446,
+          "section_id": "section_010",
+          "section_title": "RELATED PRIVACY PRACTICES",
+          "page_number": 34,
+          "chunk_index": 31,
+          "text": "practices.\nthird parties\nFor example, we process your information to report use statistics to rights holders about\nhow their content was used in our services. We may also process your information if\npeople search for your name and we display search results for sites containing publicly\navailable information about you.\nuse the information we collect across our services\nDepending on your available settings, some examples of how we use the information we\ncollect across our services include:"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "POLICY-CHUNK-0074",
+          "similarity": 0.4398,
+          "section_id": "section_010",
+          "section_title": "RELATED PRIVACY PRACTICES",
+          "page_number": 34,
+          "chunk_index": 30,
+          "text": "similar technologies. Another example is merchants on our shopping pages, who use\ncookies to understand how many different people see their product listings. Learn more\nabout these partners and how they use your information.\nsynced with your Google Account\nYour Chrome browsing history is only saved to your account if you’ve enabled Chrome\nsynchronization with your Google Account. Learn more\nthe people who matter most to you online\nFor example, when you type an address in the To, Cc, or Bcc field of an email you're\ncomposing, Gmail will suggest addresses based on the people you contact most\nfrequently.\nthe public\nFor example, we process information about requests to remove content from our\nservices under Google's content removal policies or applicable law to assess the request,\nand to ensure transparency, improve accountability and prevent abuse and fraud in these\npractices.\nthird parties\nFor example, we process your information to report use statistics to rights holders about"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "POLICY-CHUNK-0003",
+          "similarity": 0.4385,
+          "section_id": "section_001",
+          "section_title": "INFORMATION GOOGLE COLLECTS",
+          "page_number": 2,
+          "chunk_index": 0,
+          "text": "We want you to understand the types of\ninformation we collect as you use our services\nWe collect information to provide better services to all our users — from figuring out\nbasic stuff like which language you speak, to more complex things like which ads you’ll\nfind most useful, the people who matter most to you online, or which YouTube videos you\nmight like. The information Google collects, and how that information is used, depends\non how you use our services and how you manage your privacy controls.\nGoogle also collects and uses data that is not associated with your account. For\nexample, when you’re not signed in to a Google Account, we store the information we\ncollect with unique identifiers tied to the browser, application, or device you’re using. This\nallows us to do things like maintain your preferences across browsing sessions, such as\nyour preferred language or whether to show you more relevant search results or ads\nbased on your activity across devices."
+        },
+        {
+          "rank": 4,
+          "chunk_id": "POLICY-CHUNK-0014",
+          "similarity": 0.4357,
+          "section_id": "section_002",
+          "section_title": "WHY GOOGLE COLLECTS DATA",
+          "page_number": 6,
+          "chunk_index": 0,
+          "text": "We use data to build better services\nWe use the information we collect from all our services for the following purposes:\nProvide our services\nWe use your information to deliver our services, like processing the terms you search for\nin order to return results or helping you share content by suggesting recipients from your\ncontacts.\nMaintain & improve our services\nWe also use your information to ensure our services are working as intended, such as\ntracking outages or troubleshooting issues that you report to us. And we use your\ninformation to make improvements to our services — for example, understanding which\nsearch terms are most frequently misspelled helps us improve spell-check features used\nacross our services.\nDevelop new services\nWe use the information we collect in existing services to help us develop new ones. For\nexample, understanding how people organized their photos in Picasa, Google’s first\nphotos app, helped us design and launch Google Photos."
+        },
+        {
+          "rank": 5,
+          "chunk_id": "POLICY-CHUNK-0073",
+          "similarity": 0.4321,
+          "section_id": "section_010",
+          "section_title": "RELATED PRIVACY PRACTICES",
+          "page_number": 33,
+          "chunk_index": 29,
+          "text": "Fit, we collect data you provide, like your height and weight. We also collect information\nfrom these apps and devices, such as your sleep patterns, heart rate, skin temperature,\ncalories burned, and steps taken.\nspecific Google services\nFor example, you can delete your blog from Blogger or a Google Site you own from\nGoogle Sites. You can also delete reviews you’ve left on apps, games, and other content\nin the Play Store.\nspecific partners\nFor example, we allow YouTube creators and advertisers to work with measurement\ncompanies to learn about the audience of their YouTube videos or ads, using cookies or"
+        }
+      ]
+    },
+    {
+      "requirement_id": "GDPR14-02",
+      "article_number": 14,
+      "requirement": "Source from which indirectly collected personal data originate, including whether the source is publicly accessible, where applicable",
+      "evidence_count": 5,
+      "evidence": [
+        {
+          "rank": 1,
+          "chunk_id": "POLICY-CHUNK-0075",
+          "similarity": 0.5292,
+          "section_id": "section_010",
+          "section_title": "RELATED PRIVACY PRACTICES",
+          "page_number": 34,
+          "chunk_index": 31,
+          "text": "practices.\nthird parties\nFor example, we process your information to report use statistics to rights holders about\nhow their content was used in our services. We may also process your information if\npeople search for your name and we display search results for sites containing publicly\navailable information about you.\nuse the information we collect across our services\nDepending on your available settings, some examples of how we use the information we\ncollect across our services include:"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "POLICY-CHUNK-0033",
+          "similarity": 0.4782,
+          "section_id": "section_004",
+          "section_title": "SHARING YOUR INFORMATION",
+          "page_number": 15,
+          "chunk_index": 3,
+          "text": "We provide personal information to our affiliates and other trusted businesses or\npersons to process it for us, based on our instructions and in compliance with our\nPrivacy Policy and any other appropriate confidentiality and security measures. For\nexample, we use service providers to help operate our data centers, deliver our products\nand services, improve our internal business processes, and offer additional support to\ncustomers and users. We also use service providers to help review YouTube video\ncontent for public safety and analyze and listen to samples of saved user audio to help\nimprove Google’s audio recognition technologies.\nFor legal reasons\nWe will share personal information outside of Google if we have a good-faith belief that\ndisclosure of the information is reasonably necessary to:\nRespond to any applicable law, regulation,legal process, or enforceable\ngovernmental request. We share information about the number and type of"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "POLICY-CHUNK-0074",
+          "similarity": 0.4714,
+          "section_id": "section_010",
+          "section_title": "RELATED PRIVACY PRACTICES",
+          "page_number": 34,
+          "chunk_index": 30,
+          "text": "similar technologies. Another example is merchants on our shopping pages, who use\ncookies to understand how many different people see their product listings. Learn more\nabout these partners and how they use your information.\nsynced with your Google Account\nYour Chrome browsing history is only saved to your account if you’ve enabled Chrome\nsynchronization with your Google Account. Learn more\nthe people who matter most to you online\nFor example, when you type an address in the To, Cc, or Bcc field of an email you're\ncomposing, Gmail will suggest addresses based on the people you contact most\nfrequently.\nthe public\nFor example, we process information about requests to remove content from our\nservices under Google's content removal policies or applicable law to assess the request,\nand to ensure transparency, improve accountability and prevent abuse and fraud in these\npractices.\nthird parties\nFor example, we process your information to report use statistics to rights holders about"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "POLICY-CHUNK-0073",
+          "similarity": 0.4211,
+          "section_id": "section_010",
+          "section_title": "RELATED PRIVACY PRACTICES",
+          "page_number": 33,
+          "chunk_index": 29,
+          "text": "Fit, we collect data you provide, like your height and weight. We also collect information\nfrom these apps and devices, such as your sleep patterns, heart rate, skin temperature,\ncalories burned, and steps taken.\nspecific Google services\nFor example, you can delete your blog from Blogger or a Google Site you own from\nGoogle Sites. You can also delete reviews you’ve left on apps, games, and other content\nin the Play Store.\nspecific partners\nFor example, we allow YouTube creators and advertisers to work with measurement\ncompanies to learn about the audience of their YouTube videos or ads, using cookies or"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "POLICY-CHUNK-0011",
+          "similarity": 0.4075,
+          "section_id": "section_001",
+          "section_title": "INFORMATION GOOGLE COLLECTS",
+          "page_number": 5,
+          "chunk_index": 8,
+          "text": "or off using the device’s settings app. You can also turn on Timeline if you want to create\na private map of where you go with your signed-in devices. Depending on your settings,\nyour searches and other activity from Google services, which may also include location\ninformation, are saved as history to your Google Account. For example, activity from\nservices like Search, Maps, and Shopping is saved to Search Services History, and your\nactivity on some other Google sites and apps is saved to Web & App Activity. Learn more\nabout how we use location information.\nIn some circumstances, Google also collects information about you from publicly\naccessible sources. For example, if your name appears in your local newspaper, Google’s\nSearch engine may index that article and display it to other people if they search for your\nname. We may also collect information about you from trusted partners, such as\ndirectory services who provide us with business information to be displayed on Google’s"
+        }
+      ]
+    }
+  ]
+}

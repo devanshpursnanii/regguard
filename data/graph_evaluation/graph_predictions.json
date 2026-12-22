@@ -1,0 +1,188 @@
+{
+  "pipeline": "GraphRAG",
+  "model": "openai/gpt-oss-120b",
+  "retrieval": "Top-3 semantic MATCHES relationships per requirement",
+  "evaluated": 14,
+  "predictions": [
+    {
+      "requirement_id": "GDPR13-01",
+      "gold_label": "Partial",
+      "predicted_label": "Absent",
+      "reasoning": "None of the supplied policy chunks contain the name, address, or contact details (e.g., email, phone, DPO) of Google as the data controller. The excerpts only describe data collection, account usage, and related practices, which do not satisfy the requirement to disclose the controller's identity and contact information.",
+      "supporting_chunk_ids": [],
+      "missing_elements": [
+        "Name of the data controller",
+        "Physical address of the data controller",
+        "Contact email or phone number for the data controller",
+        "Contact details for the Data Protection Officer (if applicable)"
+      ]
+    },
+    {
+      "requirement_id": "GDPR13-02",
+      "gold_label": "Absent",
+      "predicted_label": "Absent",
+      "reasoning": "None of the supplied policy chunks contain any mention of a Data Protection Officer (DPO) or provide contact details such as name, email, phone number, or address. The excerpts focus on compliance statements, security practices, data sharing, and general privacy practices, but do not address the requirement to disclose DPO contact information.",
+      "supporting_chunk_ids": [],
+      "missing_elements": [
+        "Name of the Data Protection Officer",
+        "Contact email address for the DPO",
+        "Postal address or phone number for the DPO",
+        "Any statement indicating that DPO contact details are provided as required by GDPR Article 13"
+      ]
+    },
+    {
+      "requirement_id": "GDPR13-03",
+      "gold_label": "Partial",
+      "predicted_label": "Partial",
+      "reasoning": "The supplied policy excerpts describe several processing purposes (e.g., providing services, improving services, developing new services, order fulfillment, abuse detection, reporting statistics to rights holders) but they do not state the legal basis (such as consent, contract performance, legitimate interests, or legal obligation) for each of those purposes. GDPR Article 13 requires both the purposes and the corresponding legal grounds to be communicated, which is only partially satisfied by the evidence.",
+      "supporting_chunk_ids": [
+        "POLICY-CHUNK-0014",
+        "POLICY-CHUNK-0060",
+        "POLICY-CHUNK-0075"
+      ],
+      "missing_elements": [
+        "Explicit legal basis for each listed processing purpose (e.g., consent, contract, legitimate interest, legal obligation)",
+        "Mapping of each purpose to its specific legal justification"
+      ]
+    },
+    {
+      "requirement_id": "GDPR13-04",
+      "gold_label": "Absent",
+      "predicted_label": "Absent",
+      "reasoning": "None of the supplied policy chunks explicitly state that personal data is processed on the basis of legitimate interests, nor do they describe the specific legitimate interests of the controller or any third parties. The excerpts focus on sharing for legal compliance, fraud prevention, reporting statistics, and other purposes, but they do not mention legitimate interests as a lawful basis, which is required by Article 13.",
+      "supporting_chunk_ids": [],
+      "missing_elements": [
+        "Explicit statement that processing is based on legitimate interests",
+        "Description of the specific legitimate interests pursued by the controller",
+        "Information about any third‑party legitimate interests, where applicable"
+      ]
+    },
+    {
+      "requirement_id": "GDPR13-05",
+      "gold_label": "Covered",
+      "predicted_label": "Covered",
+      "reasoning": "Chunk POL​ICY-CHUNK-0033 explicitly lists categories of recipients such as affiliates, trusted businesses, service providers, and legal authorities, describing that personal information is shared with them for processing, compliance, and legal reasons. This directly satisfies the GDPR requirement to inform data subjects about recipients or categories of recipients of their personal data. Additional mention of partners and third parties in POL​ICY-CHUNK-0074 reinforces the coverage.",
+      "supporting_chunk_ids": [
+        "POLICY-CHUNK-0033",
+        "POLICY-CHUNK-0074"
+      ],
+      "missing_elements": []
+    },
+    {
+      "requirement_id": "GDPR13-06",
+      "gold_label": "Partial",
+      "predicted_label": "Partial",
+      "reasoning": "Chunk 0041 mentions that data may be processed on servers outside the user's country and that Google complies with \"certain legal frameworks relating to the transfer of data,\" indicating awareness of international transfers. However, it does not specify the concrete safeguards (e.g., adequacy decisions, Standard Contractual Clauses, Binding Corporate Rules) required by GDPR Article 13. The other chunks do not address international transfers or safeguards. Therefore, the evidence only partially satisfies the requirement.",
+      "supporting_chunk_ids": [
+        "POLICY-CHUNK-0041"
+      ],
+      "missing_elements": [
+        "Explicit description of the legal mechanisms used for transfers (e.g., adequacy decisions, SCCs, BCRs)",
+        "Details on how the safeguards are applied in practice",
+        "Information on data subject rights related to international transfers"
+      ]
+    },
+    {
+      "requirement_id": "GDPR13-07",
+      "gold_label": "Covered",
+      "predicted_label": "Covered",
+      "reasoning": "The policy explicitly states the criteria used to determine how long data is retained: retention varies based on the type of data, its use, user-configured settings, automatic deletion after a set period, retention until account deletion, and longer retention for legitimate business or legal purposes. These statements satisfy the GDPR requirement to inform data subjects of the retention period or the criteria used to determine it.",
+      "supporting_chunk_ids": [
+        "POLICY-CHUNK-0039",
+        "POLICY-CHUNK-0040"
+      ],
+      "missing_elements": []
+    },
+    {
+      "requirement_id": "GDPR13-08",
+      "gold_label": "Partial",
+      "predicted_label": "Partial",
+      "reasoning": "The only evidence that touches data subject rights is POLICY-CHUNK-0022, which mentions that users can review and update their information, implying access and rectification. It does not explicitly address the full set of rights required (erasure, restriction, objection, portability) nor describe how to exercise them, timelines, or contact mechanisms. Therefore the requirement is only partially covered.",
+      "supporting_chunk_ids": [
+        "POLICY-CHUNK-0022"
+      ],
+      "missing_elements": [
+        "Explicit right to erasure (right to be forgotten)",
+        "Right to restriction of processing",
+        "Right to object to processing",
+        "Right to data portability",
+        "Procedures for exercising each right",
+        "Contact details or mechanisms for submitting requests",
+        "Information on timelines for responding to requests"
+      ]
+    },
+    {
+      "requirement_id": "GDPR13-09",
+      "gold_label": "Partial",
+      "predicted_label": "Absent",
+      "reasoning": "None of the supplied policy chunks describe a mechanism for users to withdraw consent, nor do they explain the process, timing, or consequences of withdrawal. The excerpts focus on compliance, data transfers, policy changes, security, and data sharing, but lack any explicit statement about how a data subject can revoke consent for processing based on consent.",
+      "supporting_chunk_ids": [],
+      "missing_elements": [
+        "Explicit instructions for users to withdraw consent",
+        "Contact method or interface for withdrawal",
+        "Information on the effect of withdrawal on ongoing processing",
+        "Timeframe for processing the withdrawal request",
+        "Confirmation that withdrawal will be honored without detriment"
+      ]
+    },
+    {
+      "requirement_id": "GDPR13-10",
+      "gold_label": "Partial",
+      "predicted_label": "Partial",
+      "reasoning": "Chunk 0041 mentions that the company works with regulatory authorities, including local data protection authorities, to resolve complaints, indicating some cooperation with supervisory authorities. However, it does not explicitly state that the data subject has the right to lodge a complaint with a supervisory authority, nor does it provide guidance or contact information for doing so, which are required elements of the GDPR right.",
+      "supporting_chunk_ids": [
+        "POLICY-CHUNK-0041"
+      ],
+      "missing_elements": [
+        "Explicit statement that the user has the right to lodge a complaint with a supervisory authority",
+        "Information on how to lodge such a complaint (e.g., contact details or procedures)"
+      ]
+    },
+    {
+      "requirement_id": "GDPR13-11",
+      "gold_label": "Absent",
+      "predicted_label": "Absent",
+      "reasoning": "None of the supplied policy chunks mention that providing personal data is a statutory or contractual requirement, nor do they describe the consequences for users who do not provide such data. The evidence only covers data sharing, security, compliance, retention, and usage, which do not satisfy the requirement.",
+      "supporting_chunk_ids": [],
+      "missing_elements": [
+        "Explicit statement that providing personal data is required by law or contract",
+        "Explanation of consequences for users who do not provide the required personal data (e.g., service denial or limited functionality)"
+      ]
+    },
+    {
+      "requirement_id": "GDPR13-12",
+      "gold_label": "Partial",
+      "predicted_label": "Absent",
+      "reasoning": "The provided policy chunks describe services, data collection, and general analysis for product improvement, but they do not mention any automated decision‑making processes, profiling activities, or provide the required details about the logic, significance, or consequences of such decisions. Consequently, the policy does not give meaningful information required by GDPR Article 13 on automated decision‑making.",
+      "supporting_chunk_ids": [],
+      "missing_elements": [
+        "explicit mention of automated decision‑making or profiling",
+        "description of the logic or criteria used in automated decisions",
+        "information on the significance or potential impact of those decisions on the data subject",
+        "details of the data subject's rights regarding such decisions (e.g., right to obtain human intervention, to contest, etc.)"
+      ]
+    },
+    {
+      "requirement_id": "GDPR14-01",
+      "gold_label": "Partial",
+      "predicted_label": "Absent",
+      "reasoning": "None of the supplied policy chunks explicitly list the categories of personal data that Google obtains from sources other than the data subject. The excerpts mention processing information from third parties, publicly available information, and cookies, but they do not enumerate the specific data categories (e.g., contact details, demographic data, usage statistics) that are obtained from those external sources, which is required by Article 14.",
+      "supporting_chunk_ids": [],
+      "missing_elements": [
+        "Explicit enumeration of personal data categories obtained from non‑subject sources",
+        "Clear statement that these categories are sourced from third parties or publicly available data"
+      ]
+    },
+    {
+      "requirement_id": "GDPR14-02",
+      "gold_label": "Covered",
+      "predicted_label": "Covered",
+      "reasoning": "The policy explicitly states that Google collects personal data from publicly accessible sources (e.g., newspaper articles indexed by Search) and from trusted partners such as directory services. This directly addresses the source of indirectly collected data and notes when the source is publicly accessible.",
+      "supporting_chunk_ids": [
+        "POLICY-CHUNK-0011",
+        "POLICY-CHUNK-0075"
+      ],
+      "missing_elements": []
+    }
+  ]
+}

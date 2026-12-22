@@ -1,0 +1,595 @@
+{
+  "method": "Flat RAG",
+  "llm_model": "openai/gpt-oss-120b",
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "top_k": 5,
+  "total_requirements": 14,
+  "successful_predictions": 14,
+  "failed_predictions": 0,
+  "correct_predictions": 9,
+  "accuracy": 0.6428571428571429,
+  "confusion_matrix": {
+    "Absent": {
+      "Absent": 3,
+      "Covered": 0,
+      "Partial": 0
+    },
+    "Covered": {
+      "Absent": 0,
+      "Covered": 2,
+      "Partial": 1
+    },
+    "Partial": {
+      "Absent": 4,
+      "Covered": 0,
+      "Partial": 4
+    }
+  },
+  "results": [
+    {
+      "requirement_id": "GDPR13-01",
+      "requirement": "Identity and contact details of the data controller",
+      "gold_label": "Partial",
+      "predicted_label": "Absent",
+      "correct": false,
+      "reasoning": "The provided excerpts do not contain any statement identifying the data controller (e.g., name, address, or contact details) required by GDPR.",
+      "supporting_evidence": [],
+      "retrieved_chunks": [
+        {
+          "section_title": "COMPLIANCE & COOPERATION WITH REGULATORS",
+          "text": "We regularly review this Privacy Policy and make sure that we process your information\nin ways that comply with it.\nData transfers\nWe maintain servers around the world and your information may be processed on\nservers located outside of the country where you live. Data protection laws vary among\ncountries, with some providing more protection than others. Regardless of where your\ninformation is processed, we apply the same protections described in this policy. We\nalso comply with certain legal frameworks relating to the transfer of data.\n\n\n\n\nWhen we receive formal written complaints, we respond by contacting the person who\nmade the complaint. We work with the appropriate regulatory authorities, including local\ndata protection authorities, to resolve any complaints regarding the transfer of your data\nthat we cannot resolve with you directly.",
+          "distance": 1.2989574670791626
+        },
+        {
+          "section_title": "RELATED PRIVACY PRACTICES",
+          "text": "Your Google Account is home to many of the settings you can use to manage your\naccount\nPrivacy Checkup guides you through key privacy settings for your Google Account\nGoogle’s safety center helps you learn more about our built-in security, privacy\ncontrols, and tools to help set digital ground rules for your family online\nGoogle’s Teen Privacy Guide provides answers to some of the top questions we get\nasked about privacy\nPrivacy & Terms provides more context regarding this Privacy Policy and our Terms\nof Service\nTechnologies includes more information about:\nHow Google uses cookies\nTechnologies used for Advertising\nHow Google uses information from sites or apps that use our services\nKey terms\nAffiliates\nAn affiliate is an entity that belongs to the Google group of companies, including the\nfollowing companies that provide consumer services in the EU: Google Ireland Limited,\nGoogle Commerce Ltd, Google Payment Corp, and Google Dialer Inc. Learn more about",
+          "distance": 1.4268162250518799
+        },
+        {
+          "section_title": "ABOUT THIS POLICY",
+          "text": "Privacy Policy without your explicit consent. We always indicate the date the last\nchanges were published and we offer access to archived versions for your review. If\nchanges are significant, we’ll provide a more prominent notice (including, for certain\nservices, email notification of Privacy Policy changes).",
+          "distance": 1.4378440380096436
+        },
+        {
+          "section_title": "RELATED PRIVACY PRACTICES",
+          "text": "You may access some of our services by signing up for a Google Account and providing\nus with some personal information (typically your name, email address, and a password).\nThis account information is used to authenticate you when you access Google services\nand protect your account from unauthorized access by others. You can edit or delete\nyour account at any time through your Google Account settings.\nIP address\nEvery device connected to the Internet is assigned a number known as an Internet\nprotocol (IP) address. These numbers are usually assigned in geographic blocks. An IP\naddress can often be used to identify the location from which a device is connecting to\nthe Internet. Learn more about how we use location information.\nNon-personally identifiable information\nThis is information that is recorded about users so that it no longer reflects or references\nan individually-identifiable user.\nPersonal information",
+          "distance": 1.44356369972229
+        },
+        {
+          "section_title": "WHY GOOGLE COLLECTS DATA",
+          "text": "sites and apps may be associated with your personal information in order to improve\nGoogle’s services and the ads delivered by Google.\nIf other users already have your email address or other information that identifies you, we\nmay show them your publicly visible Google Account information, such as your name\nand photo. This helps people identify an email coming from you, for example.\nWe’ll ask for your consent before using your information for a purpose that isn’t covered\nin this Privacy Policy.",
+          "distance": 1.4570198059082031
+        }
+      ]
+    },
+    {
+      "requirement_id": "GDPR13-02",
+      "requirement": "Contact details of the data protection officer, where applicable",
+      "gold_label": "Absent",
+      "predicted_label": "Absent",
+      "correct": true,
+      "reasoning": "The provided excerpts contain no mention of a Data Protection Officer or their contact details, so the requirement is not demonstrated.",
+      "supporting_evidence": [],
+      "retrieved_chunks": [
+        {
+          "section_title": "COMPLIANCE & COOPERATION WITH REGULATORS",
+          "text": "We regularly review this Privacy Policy and make sure that we process your information\nin ways that comply with it.\nData transfers\nWe maintain servers around the world and your information may be processed on\nservers located outside of the country where you live. Data protection laws vary among\ncountries, with some providing more protection than others. Regardless of where your\ninformation is processed, we apply the same protections described in this policy. We\nalso comply with certain legal frameworks relating to the transfer of data.\n\n\n\n\nWhen we receive formal written complaints, we respond by contacting the person who\nmade the complaint. We work with the appropriate regulatory authorities, including local\ndata protection authorities, to resolve any complaints regarding the transfer of your data\nthat we cannot resolve with you directly.",
+          "distance": 1.3347506523132324
+        },
+        {
+          "section_title": "INFORMATION GOOGLE COLLECTS",
+          "text": "periodically contacts Google servers to provide information about your device and\nconnection to our services. This information includes things like your device type and\ncarrier name, crash reports, which apps you've installed, and, depending on your device\nsettings, other information about how you’re using your Android device.",
+          "distance": 1.4606349468231201
+        },
+        {
+          "section_title": "ABOUT THIS POLICY",
+          "text": "Privacy Policy without your explicit consent. We always indicate the date the last\nchanges were published and we offer access to archived versions for your review. If\nchanges are significant, we’ll provide a more prominent notice (including, for certain\nservices, email notification of Privacy Policy changes).",
+          "distance": 1.4664568901062012
+        },
+        {
+          "section_title": "RELATED PRIVACY PRACTICES",
+          "text": "You may access some of our services by signing up for a Google Account and providing\nus with some personal information (typically your name, email address, and a password).\nThis account information is used to authenticate you when you access Google services\nand protect your account from unauthorized access by others. You can edit or delete\nyour account at any time through your Google Account settings.\nIP address\nEvery device connected to the Internet is assigned a number known as an Internet\nprotocol (IP) address. These numbers are usually assigned in geographic blocks. An IP\naddress can often be used to identify the location from which a device is connecting to\nthe Internet. Learn more about how we use location information.\nNon-personally identifiable information\nThis is information that is recorded about users so that it no longer reflects or references\nan individually-identifiable user.\nPersonal information",
+          "distance": 1.4732979536056519
+        },
+        {
+          "section_title": "RELATED PRIVACY PRACTICES",
+          "text": "Your Google Account is home to many of the settings you can use to manage your\naccount\nPrivacy Checkup guides you through key privacy settings for your Google Account\nGoogle’s safety center helps you learn more about our built-in security, privacy\ncontrols, and tools to help set digital ground rules for your family online\nGoogle’s Teen Privacy Guide provides answers to some of the top questions we get\nasked about privacy\nPrivacy & Terms provides more context regarding this Privacy Policy and our Terms\nof Service\nTechnologies includes more information about:\nHow Google uses cookies\nTechnologies used for Advertising\nHow Google uses information from sites or apps that use our services\nKey terms\nAffiliates\nAn affiliate is an entity that belongs to the Google group of companies, including the\nfollowing companies that provide consumer services in the EU: Google Ireland Limited,\nGoogle Commerce Ltd, Google Payment Corp, and Google Dialer Inc. Learn more about",
+          "distance": 1.5106168985366821
+        }
+      ]
+    },
+    {
+      "requirement_id": "GDPR13-03",
+      "requirement": "Purposes of processing and legal basis for each purpose",
+      "gold_label": "Partial",
+      "predicted_label": "Absent",
+      "correct": false,
+      "reasoning": "The excerpts describe various processing purposes (e.g., reporting statistics, analytics, content removal) but do not state the legal basis (e.g., consent, legitimate interests, contract) for each purpose, which is required by GDPR.",
+      "supporting_evidence": [],
+      "retrieved_chunks": [
+        {
+          "section_title": "RELATED PRIVACY PRACTICES",
+          "text": "practices.\nthird parties\nFor example, we process your information to report use statistics to rights holders about\nhow their content was used in our services. We may also process your information if\npeople search for your name and we display search results for sites containing publicly\navailable information about you.\nuse the information we collect across our services\nDepending on your available settings, some examples of how we use the information we\ncollect across our services include:",
+          "distance": 1.3022211790084839
+        },
+        {
+          "section_title": "RELATED PRIVACY PRACTICES",
+          "text": "All these things help to determine your location. You can use your device settings to\nenable Google Location services. Learn more\nlegal process, or enforceable governmental request\nLike other technology and communications companies, Google regularly receives\nrequests from governments and courts around the world to disclose user data. Respect\nfor the privacy and security of data you store with Google underpins our approach to\ncomplying with these legal requests. Our legal team reviews each and every request,\nregardless of type, and we frequently push back when a request appears to be overly\nbroad or doesn’t follow the correct process. Learn more in our Transparency Report.\nmake improvements\nFor example, we use cookies to analyze how people interact with our services. And that\nanalysis can help us build better products. For example, it may help us discover that it’s\ntaking people too long to complete a certain task or that they have trouble finishing steps",
+          "distance": 1.3156020641326904
+        },
+        {
+          "section_title": "INFORMATION GOOGLE COLLECTS",
+          "text": "We want you to understand the types of\ninformation we collect as you use our services\nWe collect information to provide better services to all our users — from figuring out\nbasic stuff like which language you speak, to more complex things like which ads you’ll\nfind most useful, the people who matter most to you online, or which YouTube videos you\nmight like. The information Google collects, and how that information is used, depends\non how you use our services and how you manage your privacy controls.\nGoogle also collects and uses data that is not associated with your account. For\nexample, when you’re not signed in to a Google Account, we store the information we\ncollect with unique identifiers tied to the browser, application, or device you’re using. This\nallows us to do things like maintain your preferences across browsing sessions, such as\nyour preferred language or whether to show you more relevant search results or ads\nbased on your activity across devices.",
+          "distance": 1.3161399364471436
+        },
+        {
+          "section_title": "RELATED PRIVACY PRACTICES",
+          "text": "similar technologies. Another example is merchants on our shopping pages, who use\ncookies to understand how many different people see their product listings. Learn more\nabout these partners and how they use your information.\nsynced with your Google Account\nYour Chrome browsing history is only saved to your account if you’ve enabled Chrome\nsynchronization with your Google Account. Learn more\nthe people who matter most to you online\nFor example, when you type an address in the To, Cc, or Bcc field of an email you're\ncomposing, Gmail will suggest addresses based on the people you contact most\nfrequently.\nthe public\nFor example, we process information about requests to remove content from our\nservices under Google's content removal policies or applicable law to assess the request,\nand to ensure transparency, improve accountability and prevent abuse and fraud in these\npractices.\nthird parties\nFor example, we process your information to report use statistics to rights holders about",
+          "distance": 1.3252835273742676
+        },
+        {
+          "section_title": "SHARING YOUR INFORMATION",
+          "text": "We provide personal information to our affiliates and other trusted businesses or\npersons to process it for us, based on our instructions and in compliance with our\nPrivacy Policy and any other appropriate confidentiality and security measures. For\nexample, we use service providers to help operate our data centers, deliver our products\nand services, improve our internal business processes, and offer additional support to\ncustomers and users. We also use service providers to help review YouTube video\ncontent for public safety and analyze and listen to samples of saved user audio to help\nimprove Google’s audio recognition technologies.\nFor legal reasons\nWe will share personal information outside of Google if we have a good-faith belief that\ndisclosure of the information is reasonably necessary to:\nRespond to any applicable law, regulation,legal process, or enforceable\ngovernmental request. We share information about the number and type of",
+          "distance": 1.3471806049346924
+        }
+      ]
+    },
+    {
+      "requirement_id": "GDPR13-04",
+      "requirement": "Legitimate interests pursued by the controller or a third party, where applicable",
+      "gold_label": "Absent",
+      "predicted_label": "Absent",
+      "correct": true,
+      "reasoning": "The provided excerpts discuss sharing information for legal compliance, fraud prevention, safety, and service operations, but they do not mention using 'legitimate interests' as a legal basis nor identify any specific legitimate interests, so the requirement is not met.",
+      "supporting_evidence": [
+        {
+          "section_title": "SHARING YOUR INFORMATION",
+          "text": "Respond to any applicable law, regulation,legal process, or enforceable\ngovernmental request. We share information about the number and type of\nrequests we receive from governments in our Transparency Report.\nEnforce applicable Terms of Service, including investigation of potential violations.\nDetect, prevent, or otherwise address fraud, security, or technical issues.\nProtect against harm to the rights, property or safety of Google, our users, or the\npublic.\nWe may share non-personally identifiable information publicly and with our partners —\nlike publishers, advertisers, developers, or rights holders. For example, we share\ninformation publicly to show trends about the general use of our services. We also allow\nspecific partners to collect information from your browser or device for advertising and\nmeasurement purposes using their own cookies or similar technologies.\nIf Google is involved in a merger, acquisition, or sale of assets, we’ll continue to ensure"
+        },
+        {
+          "section_title": "SHARING YOUR INFORMATION",
+          "text": "We provide personal information to our affiliates and other trusted businesses or\npersons to process it for us, based on our instructions and in compliance with our\nPrivacy Policy and any other appropriate confidentiality and security measures. For\nexample, we use service providers to help operate our data centers, deliver our products\nand services, improve our internal business processes, and offer additional support to\ncustomers and users. We also use service providers to help review YouTube video\ncontent for public safety and analyze and listen to samples of saved user audio to help\nimprove Google’s audio recognition technologies.\nFor legal reasons\nWe will share personal information outside of Google if we have a good-faith belief that\ndisclosure of the information is reasonably necessary to:\nRespond to any applicable law, regulation,legal process, or enforceable\ngovernmental request. We share information about the number and type of"
+        }
+      ],
+      "retrieved_chunks": [
+        {
+          "section_title": "SHARING YOUR INFORMATION",
+          "text": "Respond to any applicable law, regulation,legal process, or enforceable\ngovernmental request. We share information about the number and type of\nrequests we receive from governments in our Transparency Report.\nEnforce applicable Terms of Service, including investigation of potential violations.\nDetect, prevent, or otherwise address fraud, security, or technical issues.\nProtect against harm to the rights, property or safety of Google, our users, or the\npublic.\nWe may share non-personally identifiable information publicly and with our partners —\nlike publishers, advertisers, developers, or rights holders. For example, we share\ninformation publicly to show trends about the general use of our services. We also allow\nspecific partners to collect information from your browser or device for advertising and\nmeasurement purposes using their own cookies or similar technologies.\nIf Google is involved in a merger, acquisition, or sale of assets, we’ll continue to ensure",
+          "distance": 1.3728677034378052
+        },
+        {
+          "section_title": "SHARING YOUR INFORMATION",
+          "text": "We provide personal information to our affiliates and other trusted businesses or\npersons to process it for us, based on our instructions and in compliance with our\nPrivacy Policy and any other appropriate confidentiality and security measures. For\nexample, we use service providers to help operate our data centers, deliver our products\nand services, improve our internal business processes, and offer additional support to\ncustomers and users. We also use service providers to help review YouTube video\ncontent for public safety and analyze and listen to samples of saved user audio to help\nimprove Google’s audio recognition technologies.\nFor legal reasons\nWe will share personal information outside of Google if we have a good-faith belief that\ndisclosure of the information is reasonably necessary to:\nRespond to any applicable law, regulation,legal process, or enforceable\ngovernmental request. We share information about the number and type of",
+          "distance": 1.417683720588684
+        },
+        {
+          "section_title": "RELATED PRIVACY PRACTICES",
+          "text": "Your Google Account is home to many of the settings you can use to manage your\naccount\nPrivacy Checkup guides you through key privacy settings for your Google Account\nGoogle’s safety center helps you learn more about our built-in security, privacy\ncontrols, and tools to help set digital ground rules for your family online\nGoogle’s Teen Privacy Guide provides answers to some of the top questions we get\nasked about privacy\nPrivacy & Terms provides more context regarding this Privacy Policy and our Terms\nof Service\nTechnologies includes more information about:\nHow Google uses cookies\nTechnologies used for Advertising\nHow Google uses information from sites or apps that use our services\nKey terms\nAffiliates\nAn affiliate is an entity that belongs to the Google group of companies, including the\nfollowing companies that provide consumer services in the EU: Google Ireland Limited,\nGoogle Commerce Ltd, Google Payment Corp, and Google Dialer Inc. Learn more about",
+          "distance": 1.4301084280014038
+        },
+        {
+          "section_title": "RELATED PRIVACY PRACTICES",
+          "text": "practices.\nthird parties\nFor example, we process your information to report use statistics to rights holders about\nhow their content was used in our services. We may also process your information if\npeople search for your name and we display search results for sites containing publicly\navailable information about you.\nuse the information we collect across our services\nDepending on your available settings, some examples of how we use the information we\ncollect across our services include:",
+          "distance": 1.4402323961257935
+        },
+        {
+          "section_title": "INTRODUCTION",
+          "text": "GOOGLE PRIVACY POLICY\nWhen you use our services, you’re trusting us\nwith your information. We understand this is a big\nresponsibility and work hard to protect your\ninformation and put you in control.\nThis Privacy Policy is meant to help you understand what information we collect, why we\ncollect it, and how you can update, manage, export, and delete your information.\nPrivacy Checkup\nLooking to change your privacy settings?\nTake the Privacy Checkup\nEffective October 16, 2026\nArchived versions\nWe build a range of services that help millions of people daily to explore and interact with\nthe world in new ways. Our services include:\nGoogle apps, sites, and devices, like Search, YouTube, and Google Home\nPlatforms like the Chrome browser and Android operating system\nProducts that are integrated into third-party apps and sites, like ads, analytics, and\nembedded Google Maps",
+          "distance": 1.441501498222351
+        }
+      ]
+    },
+    {
+      "requirement_id": "GDPR13-05",
+      "requirement": "Recipients or categories of recipients of personal data",
+      "gold_label": "Covered",
+      "predicted_label": "Covered",
+      "correct": true,
+      "reasoning": "The evidence lists affiliates, service providers, trusted businesses, and legal authorities as recipients or categories of recipients of personal data.",
+      "supporting_evidence": [
+        {
+          "section_title": "RELATED PRIVACY PRACTICES",
+          "text": "Your Google Account is home to many of the settings you can use to manage your\naccount\nPrivacy Checkup guides you through key privacy settings for your Google Account\nGoogle’s safety center helps you learn more about our built-in security, privacy\ncontrols, and tools to help set digital ground rules for your family online\nGoogle’s Teen Privacy Guide provides answers to some of the top questions we get\nasked about privacy\nPrivacy & Terms provides more context regarding this Privacy Policy and our Terms\nof Service\nTechnologies includes more information about:\nHow Google uses cookies\nTechnologies used for Advertising\nHow Google uses information from sites or apps that use our services\nKey terms\nAffiliates\nAn affiliate is an entity that belongs to the Google group of companies, including the\nfollowing companies that provide consumer services in the EU: Google Ireland Limited,\nGoogle Commerce Ltd, Google Payment Corp, and Google Dialer Inc. Learn more about"
+        },
+        {
+          "section_title": "SHARING YOUR INFORMATION",
+          "text": "We provide personal information to our affiliates and other trusted businesses or\npersons to process it for us, based on our instructions and in compliance with our\nPrivacy Policy and any other appropriate confidentiality and security measures. For\nexample, we use service providers to help operate our data centers, deliver our products\nand services, improve our internal business processes, and offer additional support to\ncustomers and users. We also use service providers to help review YouTube video\ncontent for public safety and analyze and listen to samples of saved user audio to help\nimprove Google’s audio recognition technologies.\nFor legal reasons\nWe will share personal information outside of Google if we have a good-faith belief that\ndisclosure of the information is reasonably necessary to:\nRespond to any applicable law, regulation,legal process, or enforceable\ngovernmental request. We share information about the number and type of"
+        }
+      ],
+      "retrieved_chunks": [
+        {
+          "section_title": "RELATED PRIVACY PRACTICES",
+          "text": "Your Google Account is home to many of the settings you can use to manage your\naccount\nPrivacy Checkup guides you through key privacy settings for your Google Account\nGoogle’s safety center helps you learn more about our built-in security, privacy\ncontrols, and tools to help set digital ground rules for your family online\nGoogle’s Teen Privacy Guide provides answers to some of the top questions we get\nasked about privacy\nPrivacy & Terms provides more context regarding this Privacy Policy and our Terms\nof Service\nTechnologies includes more information about:\nHow Google uses cookies\nTechnologies used for Advertising\nHow Google uses information from sites or apps that use our services\nKey terms\nAffiliates\nAn affiliate is an entity that belongs to the Google group of companies, including the\nfollowing companies that provide consumer services in the EU: Google Ireland Limited,\nGoogle Commerce Ltd, Google Payment Corp, and Google Dialer Inc. Learn more about",
+          "distance": 1.5145530700683594
+        },
+        {
+          "section_title": "SHARING YOUR INFORMATION",
+          "text": "We provide personal information to our affiliates and other trusted businesses or\npersons to process it for us, based on our instructions and in compliance with our\nPrivacy Policy and any other appropriate confidentiality and security measures. For\nexample, we use service providers to help operate our data centers, deliver our products\nand services, improve our internal business processes, and offer additional support to\ncustomers and users. We also use service providers to help review YouTube video\ncontent for public safety and analyze and listen to samples of saved user audio to help\nimprove Google’s audio recognition technologies.\nFor legal reasons\nWe will share personal information outside of Google if we have a good-faith belief that\ndisclosure of the information is reasonably necessary to:\nRespond to any applicable law, regulation,legal process, or enforceable\ngovernmental request. We share information about the number and type of",
+          "distance": 1.5192334651947021
+        },
+        {
+          "section_title": "RELATED PRIVACY PRACTICES",
+          "text": "Specific Google services\nThe following privacy notices provide additional information about some Google\nservices:\nPayments\nFiber\nGemini Apps\nGoogle Fi\nGoogle Workspace for Education\nRead Along\nYouTube Kids\nGoogle Accounts Managed with Family Link, for Children under 13 (or applicable\nage in your country)\nFamily Link privacy guide for children & teens\nVoice and Audio Collection from Children’s Features on the Google Assistant\nIf you’re a member of an organization that uses Google Workspace or Google Cloud\nPlatform, learn how these services collect and use your personal information in the\nGoogle Cloud Privacy Notice.\nOther useful resources\nThe following links highlight useful resources for you to learn more about our practices\nand privacy settings.",
+          "distance": 1.5244247913360596
+        },
+        {
+          "section_title": "COMPLIANCE & COOPERATION WITH REGULATORS",
+          "text": "We regularly review this Privacy Policy and make sure that we process your information\nin ways that comply with it.\nData transfers\nWe maintain servers around the world and your information may be processed on\nservers located outside of the country where you live. Data protection laws vary among\ncountries, with some providing more protection than others. Regardless of where your\ninformation is processed, we apply the same protections described in this policy. We\nalso comply with certain legal frameworks relating to the transfer of data.\n\n\n\n\nWhen we receive formal written complaints, we respond by contacting the person who\nmade the complaint. We work with the appropriate regulatory authorities, including local\ndata protection authorities, to resolve any complaints regarding the transfer of your data\nthat we cannot resolve with you directly.",
+          "distance": 1.5423442125320435
+        },
+        {
+          "section_title": "ABOUT THIS POLICY",
+          "text": "Privacy Policy without your explicit consent. We always indicate the date the last\nchanges were published and we offer access to archived versions for your review. If\nchanges are significant, we’ll provide a more prominent notice (including, for certain\nservices, email notification of Privacy Policy changes).",
+          "distance": 1.544799566268921
+        }
+      ]
+    },
+    {
+      "requirement_id": "GDPR13-06",
+      "requirement": "Transfers of personal data outside the EU and relevant safeguards",
+      "gold_label": "Partial",
+      "predicted_label": "Partial",
+      "correct": true,
+      "reasoning": "Evidence 1 acknowledges that personal data may be processed on servers outside the user’s country and mentions compliance with legal frameworks for data transfers, indicating awareness of international transfers. However, it does not specify any adequacy decisions or concrete safeguards (e.g., Standard Contractual Clauses) required by GDPR, so the requirement is only partially satisfied.",
+      "supporting_evidence": [
+        {
+          "section_title": "COMPLIANCE & COOPERATION WITH REGULATORS",
+          "text": "We regularly review this Privacy Policy and make sure that we process your information\nin ways that comply with it.\nData transfers\nWe maintain servers around the world and your information may be processed on\nservers located outside of the country where you live. Data protection laws vary among\ncountries, with some providing more protection than others. Regardless of where your\ninformation is processed, we apply the same protections described in this policy. We\nalso comply with certain legal frameworks relating to the transfer of data.\n\n\n\n\nWhen we receive formal written complaints, we respond by contacting the person who\nmade the complaint. We work with the appropriate regulatory authorities, including local\ndata protection authorities, to resolve any complaints regarding the transfer of your data\nthat we cannot resolve with you directly."
+        }
+      ],
+      "retrieved_chunks": [
+        {
+          "section_title": "COMPLIANCE & COOPERATION WITH REGULATORS",
+          "text": "We regularly review this Privacy Policy and make sure that we process your information\nin ways that comply with it.\nData transfers\nWe maintain servers around the world and your information may be processed on\nservers located outside of the country where you live. Data protection laws vary among\ncountries, with some providing more protection than others. Regardless of where your\ninformation is processed, we apply the same protections described in this policy. We\nalso comply with certain legal frameworks relating to the transfer of data.\n\n\n\n\nWhen we receive formal written complaints, we respond by contacting the person who\nmade the complaint. We work with the appropriate regulatory authorities, including local\ndata protection authorities, to resolve any complaints regarding the transfer of your data\nthat we cannot resolve with you directly.",
+          "distance": 0.8526803851127625
+        },
+        {
+          "section_title": "RELATED PRIVACY PRACTICES",
+          "text": "Your Google Account is home to many of the settings you can use to manage your\naccount\nPrivacy Checkup guides you through key privacy settings for your Google Account\nGoogle’s safety center helps you learn more about our built-in security, privacy\ncontrols, and tools to help set digital ground rules for your family online\nGoogle’s Teen Privacy Guide provides answers to some of the top questions we get\nasked about privacy\nPrivacy & Terms provides more context regarding this Privacy Policy and our Terms\nof Service\nTechnologies includes more information about:\nHow Google uses cookies\nTechnologies used for Advertising\nHow Google uses information from sites or apps that use our services\nKey terms\nAffiliates\nAn affiliate is an entity that belongs to the Google group of companies, including the\nfollowing companies that provide consumer services in the EU: Google Ireland Limited,\nGoogle Commerce Ltd, Google Payment Corp, and Google Dialer Inc. Learn more about",
+          "distance": 1.1728392839431763
+        },
+        {
+          "section_title": "SHARING YOUR INFORMATION",
+          "text": "measurement purposes using their own cookies or similar technologies.\nIf Google is involved in a merger, acquisition, or sale of assets, we’ll continue to ensure\nthe confidentiality of your personal information and give affected users notice before\npersonal information is transferred or becomes subject to a different privacy policy.",
+          "distance": 1.336321473121643
+        },
+        {
+          "section_title": "RELATED PRIVACY PRACTICES",
+          "text": "following companies that provide consumer services in the EU: Google Ireland Limited,\nGoogle Commerce Ltd, Google Payment Corp, and Google Dialer Inc. Learn more about\nthe companies providing business services in the EU.\nAlgorithm",
+          "distance": 1.338942289352417
+        },
+        {
+          "section_title": "SHARING YOUR INFORMATION",
+          "text": "We provide personal information to our affiliates and other trusted businesses or\npersons to process it for us, based on our instructions and in compliance with our\nPrivacy Policy and any other appropriate confidentiality and security measures. For\nexample, we use service providers to help operate our data centers, deliver our products\nand services, improve our internal business processes, and offer additional support to\ncustomers and users. We also use service providers to help review YouTube video\ncontent for public safety and analyze and listen to samples of saved user audio to help\nimprove Google’s audio recognition technologies.\nFor legal reasons\nWe will share personal information outside of Google if we have a good-faith belief that\ndisclosure of the information is reasonably necessary to:\nRespond to any applicable law, regulation,legal process, or enforceable\ngovernmental request. We share information about the number and type of",
+          "distance": 1.364601731300354
+        }
+      ]
+    },
+    {
+      "requirement_id": "GDPR13-07",
+      "requirement": "Retention period or criteria used to determine it",
+      "gold_label": "Covered",
+      "predicted_label": "Covered",
+      "correct": true,
+      "reasoning": "The evidence explicitly states that retention depends on the type of data, how it is used, user settings, and legitimate business or legal purposes, thereby providing the criteria used to determine retention periods.",
+      "supporting_evidence": [
+        {
+          "section_title": "RETAINING YOUR INFORMATION",
+          "text": "We retain the data we collect for different periods of time depending on what it is, how\nwe use it, and how you configure your settings:\nSome data you can delete whenever you like, such as your personal info or the\ncontent you create or upload, like photos and documents. You can also delete\nactivity information saved in your account, or choose to have it deleted\nautomatically after a set period of time. We’ll keep this data in your Google Account\nuntil you remove it or choose to have it removed."
+        },
+        {
+          "section_title": "RETAINING YOUR INFORMATION",
+          "text": "Other data is deleted or anonymized automatically after a set period of time, such\nas advertising data in server logs.\nWe keep some data until you delete your Google Account, such as information\nabout how often you use our services.\nAnd some data we retain for longer periods of time when necessary for legitimate\nbusiness or legal purposes, such as security, fraud and abuse prevention, or\nfinancial record-keeping.\nWhen you delete data, we follow a deletion process to make sure that your data is safely\nand completely removed from our servers or retained only in anonymized form. We try to\nensure that our services protect information from accidental or malicious deletion.\nBecause of this, there may be delays between when you delete something and when\ncopies are deleted from our active and backup systems.\nYou can read more about Google’s data retention periods, including how long it takes us\nto delete your information."
+        }
+      ],
+      "retrieved_chunks": [
+        {
+          "section_title": "RETAINING YOUR INFORMATION",
+          "text": "We retain the data we collect for different periods of time depending on what it is, how\nwe use it, and how you configure your settings:\nSome data you can delete whenever you like, such as your personal info or the\ncontent you create or upload, like photos and documents. You can also delete\nactivity information saved in your account, or choose to have it deleted\nautomatically after a set period of time. We’ll keep this data in your Google Account\nuntil you remove it or choose to have it removed.",
+          "distance": 1.2020293474197388
+        },
+        {
+          "section_title": "RETAINING YOUR INFORMATION",
+          "text": "Other data is deleted or anonymized automatically after a set period of time, such\nas advertising data in server logs.\nWe keep some data until you delete your Google Account, such as information\nabout how often you use our services.\nAnd some data we retain for longer periods of time when necessary for legitimate\nbusiness or legal purposes, such as security, fraud and abuse prevention, or\nfinancial record-keeping.\nWhen you delete data, we follow a deletion process to make sure that your data is safely\nand completely removed from our servers or retained only in anonymized form. We try to\nensure that our services protect information from accidental or malicious deletion.\nBecause of this, there may be delays between when you delete something and when\ncopies are deleted from our active and backup systems.\nYou can read more about Google’s data retention periods, including how long it takes us\nto delete your information.",
+          "distance": 1.3348472118377686
+        },
+        {
+          "section_title": "INFORMATION GOOGLE COLLECTS",
+          "text": "and date of calls and messages, duration of calls, routing information, and types and\nvolumes of calls and messages.\nYou can visit your Google Account to find and manage activity information that’s saved in\nyour history.\nGo to Google Account\nYour location information",
+          "distance": 1.448782205581665
+        },
+        {
+          "section_title": "INFORMATION GOOGLE COLLECTS",
+          "text": "We want you to understand the types of\ninformation we collect as you use our services\nWe collect information to provide better services to all our users — from figuring out\nbasic stuff like which language you speak, to more complex things like which ads you’ll\nfind most useful, the people who matter most to you online, or which YouTube videos you\nmight like. The information Google collects, and how that information is used, depends\non how you use our services and how you manage your privacy controls.\nGoogle also collects and uses data that is not associated with your account. For\nexample, when you’re not signed in to a Google Account, we store the information we\ncollect with unique identifiers tied to the browser, application, or device you’re using. This\nallows us to do things like maintain your preferences across browsing sessions, such as\nyour preferred language or whether to show you more relevant search results or ads\nbased on your activity across devices.",
+          "distance": 1.4963253736495972
+        },
+        {
+          "section_title": "RELATED PRIVACY PRACTICES",
+          "text": "Fit, we collect data you provide, like your height and weight. We also collect information\nfrom these apps and devices, such as your sleep patterns, heart rate, skin temperature,\ncalories burned, and steps taken.\nspecific Google services\nFor example, you can delete your blog from Blogger or a Google Site you own from\nGoogle Sites. You can also delete reviews you’ve left on apps, games, and other content\nin the Play Store.\nspecific partners\nFor example, we allow YouTube creators and advertisers to work with measurement\ncompanies to learn about the audience of their YouTube videos or ads, using cookies or",
+          "distance": 1.5059105157852173
+        }
+      ]
+    },
+    {
+      "requirement_id": "GDPR13-08",
+      "requirement": "Data subject rights, including access, rectification, erasure, restriction, objection, and portability where applicable",
+      "gold_label": "Partial",
+      "predicted_label": "Partial",
+      "correct": true,
+      "reasoning": "The evidence mentions that users can \"update, manage, export, and delete\" their information (Evidence 3), indicating some data subject rights such as rectification, erasure, and portability. However, it does not describe the full set of rights required (access, restriction, objection, etc.), so the requirement is only partially satisfied.",
+      "supporting_evidence": [
+        {
+          "section_title": "INTRODUCTION",
+          "text": "GOOGLE PRIVACY POLICY\nWhen you use our services, you’re trusting us\nwith your information. We understand this is a big\nresponsibility and work hard to protect your\ninformation and put you in control.\nThis Privacy Policy is meant to help you understand what information we collect, why we\ncollect it, and how you can update, manage, export, and delete your information.\nPrivacy Checkup\nLooking to change your privacy settings?\nTake the Privacy Checkup\nEffective October 16, 2026\nArchived versions\nWe build a range of services that help millions of people daily to explore and interact with\nthe world in new ways. Our services include:\nGoogle apps, sites, and devices, like Search, YouTube, and Google Home\nPlatforms like the Chrome browser and Android operating system\nProducts that are integrated into third-party apps and sites, like ads, analytics, and\nembedded Google Maps"
+        }
+      ],
+      "retrieved_chunks": [
+        {
+          "section_title": "COMPLIANCE & COOPERATION WITH REGULATORS",
+          "text": "We regularly review this Privacy Policy and make sure that we process your information\nin ways that comply with it.\nData transfers\nWe maintain servers around the world and your information may be processed on\nservers located outside of the country where you live. Data protection laws vary among\ncountries, with some providing more protection than others. Regardless of where your\ninformation is processed, we apply the same protections described in this policy. We\nalso comply with certain legal frameworks relating to the transfer of data.\n\n\n\n\nWhen we receive formal written complaints, we respond by contacting the person who\nmade the complaint. We work with the appropriate regulatory authorities, including local\ndata protection authorities, to resolve any complaints regarding the transfer of your data\nthat we cannot resolve with you directly.",
+          "distance": 1.196664810180664
+        },
+        {
+          "section_title": "ABOUT THIS POLICY",
+          "text": "Privacy Policy without your explicit consent. We always indicate the date the last\nchanges were published and we offer access to archived versions for your review. If\nchanges are significant, we’ll provide a more prominent notice (including, for certain\nservices, email notification of Privacy Policy changes).",
+          "distance": 1.2483811378479004
+        },
+        {
+          "section_title": "INTRODUCTION",
+          "text": "GOOGLE PRIVACY POLICY\nWhen you use our services, you’re trusting us\nwith your information. We understand this is a big\nresponsibility and work hard to protect your\ninformation and put you in control.\nThis Privacy Policy is meant to help you understand what information we collect, why we\ncollect it, and how you can update, manage, export, and delete your information.\nPrivacy Checkup\nLooking to change your privacy settings?\nTake the Privacy Checkup\nEffective October 16, 2026\nArchived versions\nWe build a range of services that help millions of people daily to explore and interact with\nthe world in new ways. Our services include:\nGoogle apps, sites, and devices, like Search, YouTube, and Google Home\nPlatforms like the Chrome browser and Android operating system\nProducts that are integrated into third-party apps and sites, like ads, analytics, and\nembedded Google Maps",
+          "distance": 1.305936336517334
+        },
+        {
+          "section_title": "KEEPING YOUR INFORMATION SECURE",
+          "text": "We review our information collection, storage, and processing practices, including\nphysical security measures, to prevent unauthorized access to our systems\nWe restrict access to personal information to Google employees, contractors, and\nagents who need that information in order to process it. Anyone with this access is\nsubject to strict contractual confidentiality obligations and may be disciplined or\nterminated if they fail to meet these obligations.",
+          "distance": 1.3085548877716064
+        },
+        {
+          "section_title": "ABOUT THIS POLICY",
+          "text": "When this policy applies\nThis Privacy Policy applies to all of the services offered by Google LLC and its affiliates,\nincluding YouTube, Android, and services offered on third-party sites, such as advertising\nservices. This Privacy Policy doesn’t apply to services that have separate privacy policies\nthat do not incorporate this Privacy Policy.\nThis Privacy Policy doesn’t apply to:\nThe information practices of other companies and organizations that advertise our\nservices\nServices offered by other companies or individuals, including products or sites they\noffer that may include Google services to which the policy applies, or products or\nsites displayed to you in search results, or linked from our services\nChanges to this policy\nWe change this Privacy Policy from time to time. We will not reduce your rights under this\nPrivacy Policy without your explicit consent. We always indicate the date the last\nchanges were published and we offer access to archived versions for your review. If",
+          "distance": 1.3487576246261597
+        }
+      ]
+    },
+    {
+      "requirement_id": "GDPR13-09",
+      "requirement": "Right to withdraw consent where processing is based on consent",
+      "gold_label": "Partial",
+      "predicted_label": "Absent",
+      "correct": false,
+      "reasoning": "None of the provided evidence mentions a right to withdraw consent or that such withdrawal does not affect prior lawful processing; the excerpts focus on compliance, policy changes, and privacy controls without addressing consent withdrawal.",
+      "supporting_evidence": [],
+      "retrieved_chunks": [
+        {
+          "section_title": "COMPLIANCE & COOPERATION WITH REGULATORS",
+          "text": "We regularly review this Privacy Policy and make sure that we process your information\nin ways that comply with it.\nData transfers\nWe maintain servers around the world and your information may be processed on\nservers located outside of the country where you live. Data protection laws vary among\ncountries, with some providing more protection than others. Regardless of where your\ninformation is processed, we apply the same protections described in this policy. We\nalso comply with certain legal frameworks relating to the transfer of data.\n\n\n\n\nWhen we receive formal written complaints, we respond by contacting the person who\nmade the complaint. We work with the appropriate regulatory authorities, including local\ndata protection authorities, to resolve any complaints regarding the transfer of your data\nthat we cannot resolve with you directly.",
+          "distance": 1.394783616065979
+        },
+        {
+          "section_title": "ABOUT THIS POLICY",
+          "text": "Privacy Policy without your explicit consent. We always indicate the date the last\nchanges were published and we offer access to archived versions for your review. If\nchanges are significant, we’ll provide a more prominent notice (including, for certain\nservices, email notification of Privacy Policy changes).",
+          "distance": 1.4384088516235352
+        },
+        {
+          "section_title": "RELATED PRIVACY PRACTICES",
+          "text": "Your Google Account is home to many of the settings you can use to manage your\naccount\nPrivacy Checkup guides you through key privacy settings for your Google Account\nGoogle’s safety center helps you learn more about our built-in security, privacy\ncontrols, and tools to help set digital ground rules for your family online\nGoogle’s Teen Privacy Guide provides answers to some of the top questions we get\nasked about privacy\nPrivacy & Terms provides more context regarding this Privacy Policy and our Terms\nof Service\nTechnologies includes more information about:\nHow Google uses cookies\nTechnologies used for Advertising\nHow Google uses information from sites or apps that use our services\nKey terms\nAffiliates\nAn affiliate is an entity that belongs to the Google group of companies, including the\nfollowing companies that provide consumer services in the EU: Google Ireland Limited,\nGoogle Commerce Ltd, Google Payment Corp, and Google Dialer Inc. Learn more about",
+          "distance": 1.4722152948379517
+        },
+        {
+          "section_title": "YOUR PRIVACY CONTROLS",
+          "text": "Inactive Account Manager allows you to give someone else access to parts of your\nGoogle Account in case you’re unexpectedly unable to use your account.\nAnd finally, you can also request to remove content from specific Google services based\non applicable law and our policies.\nThere are other ways to control the information Google collects whether or not you’re\nsigned in to a Google Account, including:\nBrowser settings: For example, you can configure your browser to indicate when\nGoogle has set a cookie in your browser. You can also configure your browser to\nblock all cookies from a specific domain or all domains. But remember that our\nservices rely on cookies to function properly, for things like remembering your\nlanguage preferences.\nDevice-level settings: Your device may have controls that determine what\ninformation we collect. For example, you can modify location settings on your\nAndroid device.",
+          "distance": 1.5109758377075195
+        },
+        {
+          "section_title": "ABOUT THIS POLICY",
+          "text": "When this policy applies\nThis Privacy Policy applies to all of the services offered by Google LLC and its affiliates,\nincluding YouTube, Android, and services offered on third-party sites, such as advertising\nservices. This Privacy Policy doesn’t apply to services that have separate privacy policies\nthat do not incorporate this Privacy Policy.\nThis Privacy Policy doesn’t apply to:\nThe information practices of other companies and organizations that advertise our\nservices\nServices offered by other companies or individuals, including products or sites they\noffer that may include Google services to which the policy applies, or products or\nsites displayed to you in search results, or linked from our services\nChanges to this policy\nWe change this Privacy Policy from time to time. We will not reduce your rights under this\nPrivacy Policy without your explicit consent. We always indicate the date the last\nchanges were published and we offer access to archived versions for your review. If",
+          "distance": 1.523688793182373
+        }
+      ]
+    },
+    {
+      "requirement_id": "GDPR13-10",
+      "requirement": "Right to lodge a complaint with a supervisory authority",
+      "gold_label": "Partial",
+      "predicted_label": "Partial",
+      "correct": true,
+      "reasoning": "Evidence 1 mentions that formal written complaints are handled and that Google works with local data protection authorities, indicating interaction with supervisory authorities, but it does not explicitly state that individuals have a right to lodge a complaint with such authorities, making the coverage incomplete.",
+      "supporting_evidence": [
+        {
+          "section_title": "COMPLIANCE & COOPERATION WITH REGULATORS",
+          "text": "We regularly review this Privacy Policy and make sure that we process your information\nin ways that comply with it.\nData transfers\nWe maintain servers around the world and your information may be processed on\nservers located outside of the country where you live. Data protection laws vary among\ncountries, with some providing more protection than others. Regardless of where your\ninformation is processed, we apply the same protections described in this policy. We\nalso comply with certain legal frameworks relating to the transfer of data.\n\n\n\n\nWhen we receive formal written complaints, we respond by contacting the person who\nmade the complaint. We work with the appropriate regulatory authorities, including local\ndata protection authorities, to resolve any complaints regarding the transfer of your data\nthat we cannot resolve with you directly."
+        }
+      ],
+      "retrieved_chunks": [
+        {
+          "section_title": "COMPLIANCE & COOPERATION WITH REGULATORS",
+          "text": "We regularly review this Privacy Policy and make sure that we process your information\nin ways that comply with it.\nData transfers\nWe maintain servers around the world and your information may be processed on\nservers located outside of the country where you live. Data protection laws vary among\ncountries, with some providing more protection than others. Regardless of where your\ninformation is processed, we apply the same protections described in this policy. We\nalso comply with certain legal frameworks relating to the transfer of data.\n\n\n\n\nWhen we receive formal written complaints, we respond by contacting the person who\nmade the complaint. We work with the appropriate regulatory authorities, including local\ndata protection authorities, to resolve any complaints regarding the transfer of your data\nthat we cannot resolve with you directly.",
+          "distance": 1.2210681438446045
+        },
+        {
+          "section_title": "ABOUT THIS POLICY",
+          "text": "Privacy Policy without your explicit consent. We always indicate the date the last\nchanges were published and we offer access to archived versions for your review. If\nchanges are significant, we’ll provide a more prominent notice (including, for certain\nservices, email notification of Privacy Policy changes).",
+          "distance": 1.3643864393234253
+        },
+        {
+          "section_title": "RELATED PRIVACY PRACTICES",
+          "text": "Your Google Account is home to many of the settings you can use to manage your\naccount\nPrivacy Checkup guides you through key privacy settings for your Google Account\nGoogle’s safety center helps you learn more about our built-in security, privacy\ncontrols, and tools to help set digital ground rules for your family online\nGoogle’s Teen Privacy Guide provides answers to some of the top questions we get\nasked about privacy\nPrivacy & Terms provides more context regarding this Privacy Policy and our Terms\nof Service\nTechnologies includes more information about:\nHow Google uses cookies\nTechnologies used for Advertising\nHow Google uses information from sites or apps that use our services\nKey terms\nAffiliates\nAn affiliate is an entity that belongs to the Google group of companies, including the\nfollowing companies that provide consumer services in the EU: Google Ireland Limited,\nGoogle Commerce Ltd, Google Payment Corp, and Google Dialer Inc. Learn more about",
+          "distance": 1.4738584756851196
+        },
+        {
+          "section_title": "KEEPING YOUR INFORMATION SECURE",
+          "text": "We review our information collection, storage, and processing practices, including\nphysical security measures, to prevent unauthorized access to our systems\nWe restrict access to personal information to Google employees, contractors, and\nagents who need that information in order to process it. Anyone with this access is\nsubject to strict contractual confidentiality obligations and may be disciplined or\nterminated if they fail to meet these obligations.",
+          "distance": 1.4745402336120605
+        },
+        {
+          "section_title": "RELATED PRIVACY PRACTICES",
+          "text": "practices.\nthird parties\nFor example, we process your information to report use statistics to rights holders about\nhow their content was used in our services. We may also process your information if\npeople search for your name and we display search results for sites containing publicly\navailable information about you.\nuse the information we collect across our services\nDepending on your available settings, some examples of how we use the information we\ncollect across our services include:",
+          "distance": 1.4843217134475708
+        }
+      ]
+    },
+    {
+      "requirement_id": "GDPR13-11",
+      "requirement": "Whether providing personal data is a statutory or contractual requirement and the consequences of not providing it, where applicable",
+      "gold_label": "Absent",
+      "predicted_label": "Absent",
+      "correct": true,
+      "reasoning": "The provided excerpts describe what data is collected, how it is shared, and retention practices, but they do not state that providing personal data is required by law or contract, nor do they explain the consequences of refusing to provide such data.",
+      "supporting_evidence": [],
+      "retrieved_chunks": [
+        {
+          "section_title": "SHARING YOUR INFORMATION",
+          "text": "We provide personal information to our affiliates and other trusted businesses or\npersons to process it for us, based on our instructions and in compliance with our\nPrivacy Policy and any other appropriate confidentiality and security measures. For\nexample, we use service providers to help operate our data centers, deliver our products\nand services, improve our internal business processes, and offer additional support to\ncustomers and users. We also use service providers to help review YouTube video\ncontent for public safety and analyze and listen to samples of saved user audio to help\nimprove Google’s audio recognition technologies.\nFor legal reasons\nWe will share personal information outside of Google if we have a good-faith belief that\ndisclosure of the information is reasonably necessary to:\nRespond to any applicable law, regulation,legal process, or enforceable\ngovernmental request. We share information about the number and type of",
+          "distance": 1.1494145393371582
+        },
+        {
+          "section_title": "COMPLIANCE & COOPERATION WITH REGULATORS",
+          "text": "We regularly review this Privacy Policy and make sure that we process your information\nin ways that comply with it.\nData transfers\nWe maintain servers around the world and your information may be processed on\nservers located outside of the country where you live. Data protection laws vary among\ncountries, with some providing more protection than others. Regardless of where your\ninformation is processed, we apply the same protections described in this policy. We\nalso comply with certain legal frameworks relating to the transfer of data.\n\n\n\n\nWhen we receive formal written complaints, we respond by contacting the person who\nmade the complaint. We work with the appropriate regulatory authorities, including local\ndata protection authorities, to resolve any complaints regarding the transfer of your data\nthat we cannot resolve with you directly.",
+          "distance": 1.164302110671997
+        },
+        {
+          "section_title": "RETAINING YOUR INFORMATION",
+          "text": "We retain the data we collect for different periods of time depending on what it is, how\nwe use it, and how you configure your settings:\nSome data you can delete whenever you like, such as your personal info or the\ncontent you create or upload, like photos and documents. You can also delete\nactivity information saved in your account, or choose to have it deleted\nautomatically after a set period of time. We’ll keep this data in your Google Account\nuntil you remove it or choose to have it removed.",
+          "distance": 1.1736762523651123
+        },
+        {
+          "section_title": "INFORMATION GOOGLE COLLECTS",
+          "text": "Things you create or provide to us\nWhen you create a Google Account, you provide us with personal information that\nincludes your name and a password. You can also choose to add a phone number or\npayment information to your account. Even if you aren’t signed in to a Google Account,\nyou might choose to provide us with information — like an email address to\ncommunicate with Google or receive updates about our services.\nWe also collect the content you create, upload, or receive from others when using our\nservices. This includes things like email you write and receive, photos and videos you\nsave, docs and spreadsheets you create, and comments you make on YouTube videos.\nInformation we collect as you use our services\nYour apps, browsers & devices\nWe collect information about the apps, browsers, and devices you use to access Google\nservices, which helps us provide features like automatic product updates and dimming\nyour screen if your battery runs low.",
+          "distance": 1.216935157775879
+        },
+        {
+          "section_title": "INFORMATION GOOGLE COLLECTS",
+          "text": "We want you to understand the types of\ninformation we collect as you use our services\nWe collect information to provide better services to all our users — from figuring out\nbasic stuff like which language you speak, to more complex things like which ads you’ll\nfind most useful, the people who matter most to you online, or which YouTube videos you\nmight like. The information Google collects, and how that information is used, depends\non how you use our services and how you manage your privacy controls.\nGoogle also collects and uses data that is not associated with your account. For\nexample, when you’re not signed in to a Google Account, we store the information we\ncollect with unique identifiers tied to the browser, application, or device you’re using. This\nallows us to do things like maintain your preferences across browsing sessions, such as\nyour preferred language or whether to show you more relevant search results or ads\nbased on your activity across devices.",
+          "distance": 1.2205357551574707
+        }
+      ]
+    },
+    {
+      "requirement_id": "GDPR13-12",
+      "requirement": "Meaningful information about relevant automated decision-making, including profiling",
+      "gold_label": "Partial",
+      "predicted_label": "Partial",
+      "correct": true,
+      "reasoning": "The excerpts mention automated processing such as age verification, personalized content and ads, and analysis of user interactions, indicating some disclosure of profiling. However, they lack detailed information about the underlying logic, significance, or potential consequences of these automated decisions, which is required for full compliance.",
+      "supporting_evidence": [
+        {
+          "section_title": "RELATED PRIVACY PRACTICES",
+          "text": "We may also use payment information to verify that you meet age requirements, if, for\nexample, you enter an incorrect birthday indicating you’re not old enough to have a\nGoogle Account. Learn more\nPerformance of their ad campaigns.\nLearn more about the technologies used for advertising.\npersonalize content\nIf you choose to allow certain services to process data from other services, including for\nfeatures such as Personal Intelligence, the same data may be used to personalize your\nexperience. For example, if you ask Search a question about a recent hotel booking,\nSearch may use information about booking details from an email to help suggest things\nto do near your hotel. Learn more about Personal Intelligence.\npersonalized ads\nYou may also see personalized ads based on information from the advertiser. If you\nshopped on an advertiser's website, for example, they can use that visit information to\nshow you ads. Learn more\nphone number"
+        },
+        {
+          "section_title": "RELATED PRIVACY PRACTICES",
+          "text": "All these things help to determine your location. You can use your device settings to\nenable Google Location services. Learn more\nlegal process, or enforceable governmental request\nLike other technology and communications companies, Google regularly receives\nrequests from governments and courts around the world to disclose user data. Respect\nfor the privacy and security of data you store with Google underpins our approach to\ncomplying with these legal requests. Our legal team reviews each and every request,\nregardless of type, and we frequently push back when a request appears to be overly\nbroad or doesn’t follow the correct process. Learn more in our Transparency Report.\nmake improvements\nFor example, we use cookies to analyze how people interact with our services. And that\nanalysis can help us build better products. For example, it may help us discover that it’s\ntaking people too long to complete a certain task or that they have trouble finishing steps"
+        }
+      ],
+      "retrieved_chunks": [
+        {
+          "section_title": "RELATED PRIVACY PRACTICES",
+          "text": "We may also use payment information to verify that you meet age requirements, if, for\nexample, you enter an incorrect birthday indicating you’re not old enough to have a\nGoogle Account. Learn more\nPerformance of their ad campaigns.\nLearn more about the technologies used for advertising.\npersonalize content\nIf you choose to allow certain services to process data from other services, including for\nfeatures such as Personal Intelligence, the same data may be used to personalize your\nexperience. For example, if you ask Search a question about a recent hotel booking,\nSearch may use information about booking details from an email to help suggest things\nto do near your hotel. Learn more about Personal Intelligence.\npersonalized ads\nYou may also see personalized ads based on information from the advertiser. If you\nshopped on an advertiser's website, for example, they can use that visit information to\nshow you ads. Learn more\nphone number",
+          "distance": 1.2043523788452148
+        },
+        {
+          "section_title": "RELATED PRIVACY PRACTICES",
+          "text": "All these things help to determine your location. You can use your device settings to\nenable Google Location services. Learn more\nlegal process, or enforceable governmental request\nLike other technology and communications companies, Google regularly receives\nrequests from governments and courts around the world to disclose user data. Respect\nfor the privacy and security of data you store with Google underpins our approach to\ncomplying with these legal requests. Our legal team reviews each and every request,\nregardless of type, and we frequently push back when a request appears to be overly\nbroad or doesn’t follow the correct process. Learn more in our Transparency Report.\nmake improvements\nFor example, we use cookies to analyze how people interact with our services. And that\nanalysis can help us build better products. For example, it may help us discover that it’s\ntaking people too long to complete a certain task or that they have trouble finishing steps",
+          "distance": 1.227900505065918
+        },
+        {
+          "section_title": "RELATED PRIVACY PRACTICES",
+          "text": "Fit, we collect data you provide, like your height and weight. We also collect information\nfrom these apps and devices, such as your sleep patterns, heart rate, skin temperature,\ncalories burned, and steps taken.\nspecific Google services\nFor example, you can delete your blog from Blogger or a Google Site you own from\nGoogle Sites. You can also delete reviews you’ve left on apps, games, and other content\nin the Play Store.\nspecific partners\nFor example, we allow YouTube creators and advertisers to work with measurement\ncompanies to learn about the audience of their YouTube videos or ads, using cookies or",
+          "distance": 1.2295894622802734
+        },
+        {
+          "section_title": "RELATED PRIVACY PRACTICES",
+          "text": "Google Voice, for making and receiving calls, sending text messages, and managing\nvoicemail\nGoogle Meet, for making and receiving video calls\nGmail, for sending and receiving emails\nGoogle Chat, for sending and receiving messages\nGoogle Duo, for making and receiving video calls and sending and receiving\nmessages\nGoogle Fi, for a phone plan\nshow trends\nWhen lots of people start searching for something, it can provide useful information\nabout particular trends at that time. Google Trends samples Google web searches to\nestimate the popularity of searches over a certain period of time and shares those\nresults publicly in aggregated terms.\nsimilar information related to your physical or mental health\nIf you use fitness products and apps we offer, such as Fitbit, Pixel Watch, Nest or Google\nFit, we collect data you provide, like your height and weight. We also collect information\nfrom these apps and devices, such as your sleep patterns, heart rate, skin temperature,",
+          "distance": 1.2339718341827393
+        },
+        {
+          "section_title": "INFORMATION GOOGLE COLLECTS",
+          "text": "services, which helps us provide features like automatic product updates and dimming\nyour screen if your battery runs low.\nThe information we collect includes unique identifiers, browser type and settings, device\ntype and settings, operating system, mobile network information including carrier name\nand phone number, and application version number. We also collect information about\nthe interaction of your apps, browsers, and devices with our services, including IP\naddress, crash reports, system activity, and the date, time, and referrer URL of your\nrequest.\nWe collect this information when a Google service on your device contacts our servers —\nfor example, when you install an app from the Play Store or when a service checks for\nautomatic updates. If you’re using an Android device with Google apps, your device\nperiodically contacts Google servers to provide information about your device and\nconnection to our services. This information includes things like your device type and",
+          "distance": 1.2442388534545898
+        }
+      ]
+    },
+    {
+      "requirement_id": "GDPR14-01",
+      "requirement": "Categories of personal data obtained from sources other than the data subject",
+      "gold_label": "Partial",
+      "predicted_label": "Absent",
+      "correct": false,
+      "reasoning": "The excerpts do not identify any categories of personal data that Google receives from sources other than the data subject (e.g., third‑party or public sources). The sections describe data collected directly through service use or device identifiers, but no indirect data categories are listed.",
+      "supporting_evidence": [
+        {
+          "section_title": "INFORMATION GOOGLE COLLECTS",
+          "text": "We want you to understand the types of\ninformation we collect as you use our services\nWe collect information to provide better services to all our users — from figuring out\nbasic stuff like which language you speak, to more complex things like which ads you’ll\nfind most useful, the people who matter most to you online, or which YouTube videos you\nmight like. The information Google collects, and how that information is used, depends\non how you use our services and how you manage your privacy controls.\nGoogle also collects and uses data that is not associated with your account. For\nexample, when you’re not signed in to a Google Account, we store the information we\ncollect with unique identifiers tied to the browser, application, or device you’re using. This\nallows us to do things like maintain your preferences across browsing sessions, such as\nyour preferred language or whether to show you more relevant search results or ads\nbased on your activity across devices."
+        }
+      ],
+      "retrieved_chunks": [
+        {
+          "section_title": "RELATED PRIVACY PRACTICES",
+          "text": "Your Google Account is home to many of the settings you can use to manage your\naccount\nPrivacy Checkup guides you through key privacy settings for your Google Account\nGoogle’s safety center helps you learn more about our built-in security, privacy\ncontrols, and tools to help set digital ground rules for your family online\nGoogle’s Teen Privacy Guide provides answers to some of the top questions we get\nasked about privacy\nPrivacy & Terms provides more context regarding this Privacy Policy and our Terms\nof Service\nTechnologies includes more information about:\nHow Google uses cookies\nTechnologies used for Advertising\nHow Google uses information from sites or apps that use our services\nKey terms\nAffiliates\nAn affiliate is an entity that belongs to the Google group of companies, including the\nfollowing companies that provide consumer services in the EU: Google Ireland Limited,\nGoogle Commerce Ltd, Google Payment Corp, and Google Dialer Inc. Learn more about",
+          "distance": 1.236664056777954
+        },
+        {
+          "section_title": "COMPLIANCE & COOPERATION WITH REGULATORS",
+          "text": "We regularly review this Privacy Policy and make sure that we process your information\nin ways that comply with it.\nData transfers\nWe maintain servers around the world and your information may be processed on\nservers located outside of the country where you live. Data protection laws vary among\ncountries, with some providing more protection than others. Regardless of where your\ninformation is processed, we apply the same protections described in this policy. We\nalso comply with certain legal frameworks relating to the transfer of data.\n\n\n\n\nWhen we receive formal written complaints, we respond by contacting the person who\nmade the complaint. We work with the appropriate regulatory authorities, including local\ndata protection authorities, to resolve any complaints regarding the transfer of your data\nthat we cannot resolve with you directly.",
+          "distance": 1.2534823417663574
+        },
+        {
+          "section_title": "INTRODUCTION",
+          "text": "GOOGLE PRIVACY POLICY\nWhen you use our services, you’re trusting us\nwith your information. We understand this is a big\nresponsibility and work hard to protect your\ninformation and put you in control.\nThis Privacy Policy is meant to help you understand what information we collect, why we\ncollect it, and how you can update, manage, export, and delete your information.\nPrivacy Checkup\nLooking to change your privacy settings?\nTake the Privacy Checkup\nEffective October 16, 2026\nArchived versions\nWe build a range of services that help millions of people daily to explore and interact with\nthe world in new ways. Our services include:\nGoogle apps, sites, and devices, like Search, YouTube, and Google Home\nPlatforms like the Chrome browser and Android operating system\nProducts that are integrated into third-party apps and sites, like ads, analytics, and\nembedded Google Maps",
+          "distance": 1.2722790241241455
+        },
+        {
+          "section_title": "INFORMATION GOOGLE COLLECTS",
+          "text": "We want you to understand the types of\ninformation we collect as you use our services\nWe collect information to provide better services to all our users — from figuring out\nbasic stuff like which language you speak, to more complex things like which ads you’ll\nfind most useful, the people who matter most to you online, or which YouTube videos you\nmight like. The information Google collects, and how that information is used, depends\non how you use our services and how you manage your privacy controls.\nGoogle also collects and uses data that is not associated with your account. For\nexample, when you’re not signed in to a Google Account, we store the information we\ncollect with unique identifiers tied to the browser, application, or device you’re using. This\nallows us to do things like maintain your preferences across browsing sessions, such as\nyour preferred language or whether to show you more relevant search results or ads\nbased on your activity across devices.",
+          "distance": 1.2913094758987427
+        },
+        {
+          "section_title": "RETAINING YOUR INFORMATION",
+          "text": "We retain the data we collect for different periods of time depending on what it is, how\nwe use it, and how you configure your settings:\nSome data you can delete whenever you like, such as your personal info or the\ncontent you create or upload, like photos and documents. You can also delete\nactivity information saved in your account, or choose to have it deleted\nautomatically after a set period of time. We’ll keep this data in your Google Account\nuntil you remove it or choose to have it removed.",
+          "distance": 1.3212229013442993
+        }
+      ]
+    },
+    {
+      "requirement_id": "GDPR14-02",
+      "requirement": "Source from which indirectly collected personal data originate, including whether the source is publicly accessible, where applicable",
+      "gold_label": "Covered",
+      "predicted_label": "Partial",
+      "correct": false,
+      "reasoning": "The evidence mentions that Google may process information from publicly available sites when people search for a name, indicating a source of indirectly collected personal data and noting its public accessibility. However, it does not provide a comprehensive list of all such sources, so the requirement is only partially satisfied.",
+      "supporting_evidence": [
+        {
+          "section_title": "RELATED PRIVACY PRACTICES",
+          "text": "practices.\nthird parties\nFor example, we process your information to report use statistics to rights holders about\nhow their content was used in our services. We may also process your information if\npeople search for your name and we display search results for sites containing publicly\navailable information about you.\nuse the information we collect across our services\nDepending on your available settings, some examples of how we use the information we\ncollect across our services include:"
+        }
+      ],
+      "retrieved_chunks": [
+        {
+          "section_title": "COMPLIANCE & COOPERATION WITH REGULATORS",
+          "text": "We regularly review this Privacy Policy and make sure that we process your information\nin ways that comply with it.\nData transfers\nWe maintain servers around the world and your information may be processed on\nservers located outside of the country where you live. Data protection laws vary among\ncountries, with some providing more protection than others. Regardless of where your\ninformation is processed, we apply the same protections described in this policy. We\nalso comply with certain legal frameworks relating to the transfer of data.\n\n\n\n\nWhen we receive formal written complaints, we respond by contacting the person who\nmade the complaint. We work with the appropriate regulatory authorities, including local\ndata protection authorities, to resolve any complaints regarding the transfer of your data\nthat we cannot resolve with you directly.",
+          "distance": 1.1840367317199707
+        },
+        {
+          "section_title": "INTRODUCTION",
+          "text": "GOOGLE PRIVACY POLICY\nWhen you use our services, you’re trusting us\nwith your information. We understand this is a big\nresponsibility and work hard to protect your\ninformation and put you in control.\nThis Privacy Policy is meant to help you understand what information we collect, why we\ncollect it, and how you can update, manage, export, and delete your information.\nPrivacy Checkup\nLooking to change your privacy settings?\nTake the Privacy Checkup\nEffective October 16, 2026\nArchived versions\nWe build a range of services that help millions of people daily to explore and interact with\nthe world in new ways. Our services include:\nGoogle apps, sites, and devices, like Search, YouTube, and Google Home\nPlatforms like the Chrome browser and Android operating system\nProducts that are integrated into third-party apps and sites, like ads, analytics, and\nembedded Google Maps",
+          "distance": 1.1881380081176758
+        },
+        {
+          "section_title": "ABOUT THIS POLICY",
+          "text": "Privacy Policy without your explicit consent. We always indicate the date the last\nchanges were published and we offer access to archived versions for your review. If\nchanges are significant, we’ll provide a more prominent notice (including, for certain\nservices, email notification of Privacy Policy changes).",
+          "distance": 1.2023234367370605
+        },
+        {
+          "section_title": "RELATED PRIVACY PRACTICES",
+          "text": "Your Google Account is home to many of the settings you can use to manage your\naccount\nPrivacy Checkup guides you through key privacy settings for your Google Account\nGoogle’s safety center helps you learn more about our built-in security, privacy\ncontrols, and tools to help set digital ground rules for your family online\nGoogle’s Teen Privacy Guide provides answers to some of the top questions we get\nasked about privacy\nPrivacy & Terms provides more context regarding this Privacy Policy and our Terms\nof Service\nTechnologies includes more information about:\nHow Google uses cookies\nTechnologies used for Advertising\nHow Google uses information from sites or apps that use our services\nKey terms\nAffiliates\nAn affiliate is an entity that belongs to the Google group of companies, including the\nfollowing companies that provide consumer services in the EU: Google Ireland Limited,\nGoogle Commerce Ltd, Google Payment Corp, and Google Dialer Inc. Learn more about",
+          "distance": 1.2228496074676514
+        },
+        {
+          "section_title": "RELATED PRIVACY PRACTICES",
+          "text": "practices.\nthird parties\nFor example, we process your information to report use statistics to rights holders about\nhow their content was used in our services. We may also process your information if\npeople search for your name and we display search results for sites containing publicly\navailable information about you.\nuse the information we collect across our services\nDepending on your available settings, some examples of how we use the information we\ncollect across our services include:",
+          "distance": 1.2334604263305664
+        }
+      ]
+    }
+  ]
+}

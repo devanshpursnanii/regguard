@@ -1,0 +1,51 @@
+/* streamlit/style.css */
+
+/* Light background – white with a soft bluish tint */
+body {
+    background-color: #f7fbff; /* very light blue-white */
+    color: #2c3e50;          /* dark slate for text */
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* Sidebar */
+.stSidebar {
+    background-color: #e8f1fa; /* light bluish sidebar */
+    border-right: 1px solid #cbd8e6;
+    padding-top: 1rem;
+}
+
+.stSidebar .section {
+    margin-bottom: 1rem;
+}
+
+/* Card / glass‑morphism style */
+.card {
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 12px;
+    padding: 1.5rem;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    margin-bottom: 1rem;
+}
+
+/* Hover effects for buttons/links */
+button:hover, .stButton button:hover {
+    transform: scale(1.03);
+    transition: transform 0.2s ease-in-out;
+}
+
+/* Metric styling */
+.metric {
+    background: #ffffff;
+    border-radius: 8px;
+    padding: 1rem;
+    text-align: center;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+    margin: 0.5rem;
+}
+
+/* Ensure charts have a light background */
+.vega-embed {
+    background-color: #ffffff !important;
+}

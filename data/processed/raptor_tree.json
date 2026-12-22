@@ -1,0 +1,1024 @@
+{
+  "method": "Recursive RAPTOR-style hierarchical retrieval",
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "llm_model": "openai/gpt-oss-120b",
+  "source_chunk_count": 79,
+  "max_tree_depth": 5,
+  "root_node_ids": [
+    "summary_l2_00088",
+    "summary_l2_00089",
+    "summary_l2_00090"
+  ],
+  "nodes": [
+    {
+      "node_id": "leaf_00000",
+      "node_type": "leaf",
+      "level": 0,
+      "parent_id": "summary_l1_00081",
+      "child_ids": [],
+      "chunk_id": "POLICY-CHUNK-0001",
+      "section_title": "INTRODUCTION",
+      "text": "GOOGLE PRIVACY POLICY\nWhen you use our services, you’re trusting us\nwith your information. We understand this is a big\nresponsibility and work hard to protect your\ninformation and put you in control.\nThis Privacy Policy is meant to help you understand what information we collect, why we\ncollect it, and how you can update, manage, export, and delete your information.\nPrivacy Checkup\nLooking to change your privacy settings?\nTake the Privacy Checkup\nEffective October 16, 2026\nArchived versions\nWe build a range of services that help millions of people daily to explore and interact with\nthe world in new ways. Our services include:\nGoogle apps, sites, and devices, like Search, YouTube, and Google Home\nPlatforms like the Chrome browser and Android operating system\nProducts that are integrated into third-party apps and sites, like ads, analytics, and\nembedded Google Maps"
+    },
+    {
+      "node_id": "leaf_00001",
+      "node_type": "leaf",
+      "level": 0,
+      "parent_id": "summary_l1_00081",
+      "child_ids": [],
+      "chunk_id": "POLICY-CHUNK-0002",
+      "section_title": "INTRODUCTION",
+      "text": "You can use our services in a variety of ways to manage your privacy. For example, you\ncan sign up for a Google Account if you want to create and manage content like emails\nand photos, or see more relevant search results. And you can use many Google services\nwhen you’re signed out or without creating an account at all, like searching on Google or\nwatching YouTube videos. You can also choose to browse the web in a private mode, like\nChrome Incognito mode, which helps keep your browsing private from other people who\nuse your device. And across our services, you can adjust your privacy settings (like\nhistory and personalization controls) to make choices about whether we save some\ntypes of data to your Google account and how we use it.\nTo help explain things as clearly as possible, we’ve added examples, explanatory videos,\nand definitions for key terms. And if you have any questions about this Privacy Policy,\nyou can contact us."
+    },
+    {
+      "node_id": "leaf_00002",
+      "node_type": "leaf",
+      "level": 0,
+      "parent_id": "summary_l1_00081",
+      "child_ids": [],
+      "chunk_id": "POLICY-CHUNK-0003",
+      "section_title": "INFORMATION GOOGLE COLLECTS",
+      "text": "We want you to understand the types of\ninformation we collect as you use our services\nWe collect information to provide better services to all our users — from figuring out\nbasic stuff like which language you speak, to more complex things like which ads you’ll\nfind most useful, the people who matter most to you online, or which YouTube videos you\nmight like. The information Google collects, and how that information is used, depends\non how you use our services and how you manage your privacy controls.\nGoogle also collects and uses data that is not associated with your account. For\nexample, when you’re not signed in to a Google Account, we store the information we\ncollect with unique identifiers tied to the browser, application, or device you’re using. This\nallows us to do things like maintain your preferences across browsing sessions, such as\nyour preferred language or whether to show you more relevant search results or ads\nbased on your activity across devices."
+    },
+    {
+      "node_id": "leaf_00003",
+      "node_type": "leaf",
+      "level": 0,
+      "parent_id": "summary_l1_00081",
+      "child_ids": [],
+      "chunk_id": "POLICY-CHUNK-0004",
+      "section_title": "INFORMATION GOOGLE COLLECTS",
+      "text": "your preferred language or whether to show you more relevant search results or ads\nbased on your activity across devices.\nWhen you’re signed in, we also collect information that we store with your Google\nAccount, which we treat as personal information."
+    },
+    {
+      "node_id": "leaf_00004",
+      "node_type": "leaf",
+      "level": 0,
+      "parent_id": "summary_l1_00081",
+      "child_ids": [],
+      "chunk_id": "POLICY-CHUNK-0005",
+      "section_title": "INFORMATION GOOGLE COLLECTS",
+      "text": "Things you create or provide to us\nWhen you create a Google Account, you provide us with personal information that\nincludes your name and a password. You can also choose to add a phone number or\npayment information to your account. Even if you aren’t signed in to a Google Account,\nyou might choose to provide us with information — like an email address to\ncommunicate with Google or receive updates about our services.\nWe also collect the content you create, upload, or receive from others when using our\nservices. This includes things like email you write and receive, photos and videos you\nsave, docs and spreadsheets you create, and comments you make on YouTube videos.\nInformation we collect as you use our services\nYour apps, browsers & devices\nWe collect information about the apps, browsers, and devices you use to access Google\nservices, which helps us provide features like automatic product updates and dimming\nyour screen if your battery runs low."
+    },
+    {
+      "node_id": "leaf_00005",
+      "node_type": "leaf",
+      "level": 0,
+      "parent_id": "summary_l1_00081",
+      "child_ids": [],
+      "chunk_id": "POLICY-CHUNK-0006",
+      "section_title": "INFORMATION GOOGLE COLLECTS",
+      "text": "services, which helps us provide features like automatic product updates and dimming\nyour screen if your battery runs low.\nThe information we collect includes unique identifiers, browser type and settings, device\ntype and settings, operating system, mobile network information including carrier name\nand phone number, and application version number. We also collect information about\nthe interaction of your apps, browsers, and devices with our services, including IP\naddress, crash reports, system activity, and the date, time, and referrer URL of your\nrequest.\nWe collect this information when a Google service on your device contacts our servers —\nfor example, when you install an app from the Play Store or when a service checks for\nautomatic updates. If you’re using an Android device with Google apps, your device\nperiodically contacts Google servers to provide information about your device and\nconnection to our services. This information includes things like your device type and"
+    },
+    {
+      "node_id": "leaf_00006",
+      "node_type": "leaf",
+      "level": 0,
+      "parent_id": "summary_l1_00081",
+      "child_ids": [],
+      "chunk_id": "POLICY-CHUNK-0007",
+      "section_title": "INFORMATION GOOGLE COLLECTS",
+      "text": "periodically contacts Google servers to provide information about your device and\nconnection to our services. This information includes things like your device type and\ncarrier name, crash reports, which apps you've installed, and, depending on your device\nsettings, other information about how you’re using your Android device."
+    },
+    {
+      "node_id": "leaf_00007",
+      "node_type": "leaf",
+      "level": 0,
+      "parent_id": "summary_l1_00081",
+      "child_ids": [],
+      "chunk_id": "POLICY-CHUNK-0008",
+      "section_title": "INFORMATION GOOGLE COLLECTS",
+      "text": "Your activity\nWe collect information about your activity in our services, which we use to do things like\nrecommend a YouTube video you might like. The activity information we collect may\ninclude:\nTerms you search for\nVideos you watch\nViews and interactions with content and ads\nMedia (like images, files, audio and video) from your interactions\nPurchase activity\nPeople with whom you communicate or share content\nActivity on third-party sites and apps that use our services\nChrome browsing history you’ve synced with your Google Account\nIf you use our services to make and receive calls or send and receive messages, we may\ncollect call and message log information like your phone number, calling-party number,\nreceiving-party number, forwarding numbers, sender and recipient email address, time\nand date of calls and messages, duration of calls, routing information, and types and\nvolumes of calls and messages."
+    },
+    {
+      "node_id": "leaf_00008",
+      "node_type": "leaf",
+      "level": 0,
+      "parent_id": "summary_l1_00081",
+      "child_ids": [],
+      "chunk_id": "POLICY-CHUNK-0009",
+      "section_title": "INFORMATION GOOGLE COLLECTS",
+      "text": "and date of calls and messages, duration of calls, routing information, and types and\nvolumes of calls and messages.\nYou can visit your Google Account to find and manage activity information that’s saved in\nyour history.\nGo to Google Account\nYour location information"
+    },
+    {
+      "node_id": "leaf_00009",
+      "node_type": "leaf",
+      "level": 0,
+      "parent_id": "summary_l1_00081",
+      "child_ids": [],
+      "chunk_id": "POLICY-CHUNK-0010",
+      "section_title": "INFORMATION GOOGLE COLLECTS",
+      "text": "We collect location information when you use our services, which helps us offer features\nlike driving directions, search results for things near you, and ads based on your location.\nDepending on the products you’re using and settings you choose, Google may use\ndifferent types of location information to help make some services and products you use\nmore helpful. These include:\nGPS and other sensor data from your device\nIP address\nActivity on Google services, such as from your searches or places you label like\nhome or work\nInformation about things near your device, such as Wi-Fi access points, cell towers,\nand Bluetooth-enabled devices\nThe types of location data we collect and how long we store it depend in part on your\ndevice and account settings. For example, you can turn your Android device’s location on\nor off using the device’s settings app. You can also turn on Timeline if you want to create\na private map of where you go with your signed-in devices. Depending on your settings,"
+    },
+    {
+      "node_id": "leaf_00010",
+      "node_type": "leaf",
+      "level": 0,
+      "parent_id": "summary_l1_00081",
+      "child_ids": [],
+      "chunk_id": "POLICY-CHUNK-0011",
+      "section_title": "INFORMATION GOOGLE COLLECTS",
+      "text": "or off using the device’s settings app. You can also turn on Timeline if you want to create\na private map of where you go with your signed-in devices. Depending on your settings,\nyour searches and other activity from Google services, which may also include location\ninformation, are saved as history to your Google Account. For example, activity from\nservices like Search, Maps, and Shopping is saved to Search Services History, and your\nactivity on some other Google sites and apps is saved to Web & App Activity. Learn more\nabout how we use location information.\nIn some circumstances, Google also collects information about you from publicly\naccessible sources. For example, if your name appears in your local newspaper, Google’s\nSearch engine may index that article and display it to other people if they search for your\nname. We may also collect information about you from trusted partners, such as\ndirectory services who provide us with business information to be displayed on Google’s"
+    },
+    {
+      "node_id": "leaf_00011",
+      "node_type": "leaf",
+      "level": 0,
+      "parent_id": "summary_l1_00081",
+      "child_ids": [],
+      "chunk_id": "POLICY-CHUNK-0012",
+      "section_title": "INFORMATION GOOGLE COLLECTS",
+      "text": "name. We may also collect information about you from trusted partners, such as\ndirectory services who provide us with business information to be displayed on Google’s\nservices, marketing partners who provide us with information about potential customers\nof our business services, and security partners who provide us with information to\nprotect against abuse. We also receive information from partners to provide advertising\nand research services on their behalf.\nWe use various technologies to collect and store information, including cookies, pixel\ntags, local storage, such as browser web storage or application data caches, databases,"
+    },
+    {
+      "node_id": "leaf_00012",
+      "node_type": "leaf",
+      "level": 0,
+      "parent_id": "summary_l1_00086",
+      "child_ids": [],
+      "chunk_id": "POLICY-CHUNK-0013",
+      "section_title": "INFORMATION GOOGLE COLLECTS",
+      "text": "and server logs."
+    },
+    {
+      "node_id": "leaf_00013",
+      "node_type": "leaf",
+      "level": 0,
+      "parent_id": "summary_l1_00081",
+      "child_ids": [],
+      "chunk_id": "POLICY-CHUNK-0014",
+      "section_title": "WHY GOOGLE COLLECTS DATA",
+      "text": "We use data to build better services\nWe use the information we collect from all our services for the following purposes:\nProvide our services\nWe use your information to deliver our services, like processing the terms you search for\nin order to return results or helping you share content by suggesting recipients from your\ncontacts.\nMaintain & improve our services\nWe also use your information to ensure our services are working as intended, such as\ntracking outages or troubleshooting issues that you report to us. And we use your\ninformation to make improvements to our services — for example, understanding which\nsearch terms are most frequently misspelled helps us improve spell-check features used\nacross our services.\nDevelop new services\nWe use the information we collect in existing services to help us develop new ones. For\nexample, understanding how people organized their photos in Picasa, Google’s first\nphotos app, helped us design and launch Google Photos."
+    },
+    {
+      "node_id": "leaf_00014",
+      "node_type": "leaf",
+      "level": 0,
+      "parent_id": "summary_l1_00081",
+      "child_ids": [],
+      "chunk_id": "POLICY-CHUNK-0015",
+      "section_title": "WHY GOOGLE COLLECTS DATA",
+      "text": "Provide personalized services, including content and ads\nWe use the information we collect to tailor our services for you, including providing\ncustomized and personalized experiences and recommendations, including things like\ncontent, and search results. For example, Security Checkup provides security tips\nadapted to how you use Google products. And, depending on your available settings,\nGoogle Play could use information like apps you’ve already installed and videos you’ve\nwatched on YouTube to suggest new apps you might like. You may choose to allow\ncertain Google services, including services like Search or Gemini Apps, to access data\nfrom other Google services you use, such as Google Photos and Workspace apps like\nGmail and Drive, in order to provide you with a more personalized experience, subject to\nthe policies and settings of the accessing service. For example, Search may process\nsome of the data that you allow Search to access to personalize content, including ads."
+    },
+    {
+      "node_id": "leaf_00015",
+      "node_type": "leaf",
+      "level": 0,
+      "parent_id": "summary_l1_00081",
+      "child_ids": [],
+      "chunk_id": "POLICY-CHUNK-0016",
+      "section_title": "WHY GOOGLE COLLECTS DATA",
+      "text": "the policies and settings of the accessing service. For example, Search may process\nsome of the data that you allow Search to access to personalize content, including ads.\nDepending on your settings, we may also show you personalized ads based on your\ninterests, activity, or personalized content from Google services. For example, if you\nsearch for “mountain bikes,” in Search you may see ads for sports equipment on\nYouTube. You can control what information we use to show you ads by visiting your ad\nsettings in My Ad Center.\nWe don’t show you personalized ads based on sensitive categories, such as race,\nreligion, sexual orientation, or health.\nWe don’t show you personalized ads based on your content from Drive, Gmail, or\nGoogle Photos, unless you choose to make data from these services available to\nother Google services that support personalized ads.\nWe don’t share information that personally identifies you with advertisers, such as"
+    },
+    {
+      "node_id": "leaf_00016",
+      "node_type": "leaf",
+      "level": 0,
+      "parent_id": "summary_l1_00080",
+      "child_ids": [],
+      "chunk_id": "POLICY-CHUNK-0017",
+      "section_title": "WHY GOOGLE COLLECTS DATA",
+      "text": "other Google services that support personalized ads.\nWe don’t share information that personally identifies you with advertisers, such as\nyour name or email, unless you ask us to. For example, if you see an ad for a nearby\nflower shop and select the “tap to call” button, we’ll connect your call and may share\nyour phone number with the flower shop.\nGo to My Ad Center\nMeasure performance"
+    },
+    {
+      "node_id": "leaf_00017",
+      "node_type": "leaf",
+      "level": 0,
+      "parent_id": "summary_l1_00081",
+      "child_ids": [],
+      "chunk_id": "POLICY-CHUNK-0018",
+      "section_title": "WHY GOOGLE COLLECTS DATA",
+      "text": "We use data for analytics and measurement to understand how our services are used.\nFor example, we analyze data about your visits to our sites to do things like optimize\nproduct design. And we also use data about the ads you interact with, including your\nrelated Google Search activity, to help advertisers understand the performance of their\nad campaigns. We use a variety of tools to do this, including ad and analytics services.\nWhen you visit sites or use apps that use Google’s ad or analytics services, those\nservices may link information about your activity from that site or app with activity from\nother sites or apps that use our services.\nCommunicate with you\nWe use information we collect, like your email address, to interact with you directly. For\nexample, we may send you a notification if we detect suspicious activity, like an attempt\nto sign in to your Google Account from an unusual location. Or we may let you know"
+    },
+    {
+      "node_id": "leaf_00018",
+      "node_type": "leaf",
+      "level": 0,
+      "parent_id": "summary_l1_00081",
+      "child_ids": [],
+      "chunk_id": "POLICY-CHUNK-0019",
+      "section_title": "WHY GOOGLE COLLECTS DATA",
+      "text": "example, we may send you a notification if we detect suspicious activity, like an attempt\nto sign in to your Google Account from an unusual location. Or we may let you know\nabout upcoming changes or improvements to our services. And if you contact Google,\nwe’ll keep a record of your request in order to help solve any issues you might be facing.\nProtect Google, our users, and the public\nWe use information to help improve the safety and reliability of our services. This\nincludes detecting, preventing, and responding to fraud, abuse, security risks, and\ntechnical issues that could harm Google, our users, or the public.\nWe use different technologies to process your information for these purposes. We use\nautomated systems that analyze your content to provide you with things like tailored\nsearch results, personalized ads, or other features tailored to how you use our services.\nAnd we analyze your content to help us detect abuse such as spam, malware, and illegal"
+    },
+    {
+      "node_id": "leaf_00019",
+      "node_type": "leaf",
+      "level": 0,
+      "parent_id": "summary_l1_00081",
+      "child_ids": [],
+      "chunk_id": "POLICY-CHUNK-0020",
+      "section_title": "WHY GOOGLE COLLECTS DATA",
+      "text": "search results, personalized ads, or other features tailored to how you use our services.\nAnd we analyze your content to help us detect abuse such as spam, malware, and illegal\ncontent. We also use algorithms to recognize patterns in data. For example, Google\nTranslate helps people communicate across languages by detecting common language\npatterns in phrases you ask it to translate.\nWe may use the information we collect across our services and across your devices for\nthe purposes described above. For example, depending on your available settings, if you\nwatch videos of guitar players on YouTube, you might see an ad for guitar lessons on a\nsite that uses our ad products. Depending on your account settings, your activity on other"
+    },
+    {
+      "node_id": "leaf_00020",
+      "node_type": "leaf",
+      "level": 0,
+      "parent_id": "summary_l1_00081",
+      "child_ids": [],
+      "chunk_id": "POLICY-CHUNK-0021",
+      "section_title": "WHY GOOGLE COLLECTS DATA",
+      "text": "sites and apps may be associated with your personal information in order to improve\nGoogle’s services and the ads delivered by Google.\nIf other users already have your email address or other information that identifies you, we\nmay show them your publicly visible Google Account information, such as your name\nand photo. This helps people identify an email coming from you, for example.\nWe’ll ask for your consent before using your information for a purpose that isn’t covered\nin this Privacy Policy."
+    },
+    {
+      "node_id": "leaf_00021",
+      "node_type": "leaf",
+      "level": 0,
+      "parent_id": "summary_l1_00081",
+      "child_ids": [],
+      "chunk_id": "POLICY-CHUNK-0022",
+      "section_title": "YOUR PRIVACY CONTROLS",
+      "text": "You have choices regarding the information we\ncollect and how it's used\nThis section describes key controls for managing your privacy across our services. You\ncan also visit the Privacy Checkup, which provides an opportunity to review and adjust\nimportant privacy settings. In addition to these tools, we also offer specific privacy\nsettings in our products — you can learn more in our Product Privacy Guide.\nGo to Privacy Checkup\nManaging, reviewing, and updating your\ninformation\nWhen you’re signed in, you can always review and update information by visiting the\nservices you use. For example, Google Photos and Drive are both designed to help you\nmanage specific types of content you’ve saved with Google."
+    },
+    {
+      "node_id": "leaf_00022",
+      "node_type": "leaf",
+      "level": 0,
+      "parent_id": "summary_l1_00081",
+      "child_ids": [],
+      "chunk_id": "POLICY-CHUNK-0023",
+      "section_title": "YOUR PRIVACY CONTROLS",
+      "text": "We also built a place for you to review and control information saved in your Google\nAccount. Your Google Account includes:\nPrivacy controls\nPersonalization and Activity Controls\nAcross many of our services, you can adjust history and personalization\ncontrols to make choices about whether we save some types of data in your\nGoogle Account and how we use it to personalize your experience. For\nexample, if you have YouTube History turned on, the videos you watch and\nthe things you search for are saved in your account so you can get better\nrecommendations and remember where you left off. Saving activity from\nservices like Search, Maps, and Shopping to your Search Services History\nlets you do things like resume an AI Mode interaction where you left off or\nsee past searches as Autocomplete suggestions. When Personalized\nRecommendations in Search services is on, these services can provide\nresults, curated feeds, and AI responses that are personalized to you based"
+    },
+    {
+      "node_id": "leaf_00023",
+      "node_type": "leaf",
+      "level": 0,
+      "parent_id": "summary_l1_00081",
+      "child_ids": [],
+      "chunk_id": "POLICY-CHUNK-0024",
+      "section_title": "YOUR PRIVACY CONTROLS",
+      "text": "Recommendations in Search services is on, these services can provide\nresults, curated feeds, and AI responses that are personalized to you based\non info in your Google Account, including Search Services History. And if\nyou have Web & App Activity turned on, your activity from some other\nGoogle services are saved in your account so you can get more\npersonalized experiences. Web & App Activity also has a subsetting that\nlets you control whether some information about your activity on other sites,\napps, and devices that use Google services is saved with Web & App\nActivity in your Google Account and used to improve Google services.\nGo to My Activity and Personalization Settings\nAd settings\nManage your preferences about the ads shown to you on Google and on\nsites and apps that partner with Google to show ads. You can modify your\ninterests, choose whether your personal information is used to make ads\nmore relevant to you, and turn on or off certain advertising services.\nGo to My Ad Center"
+    },
+    {
+      "node_id": "leaf_00024",
+      "node_type": "leaf",
+      "level": 0,
+      "parent_id": "summary_l1_00081",
+      "child_ids": [],
+      "chunk_id": "POLICY-CHUNK-0025",
+      "section_title": "YOUR PRIVACY CONTROLS",
+      "text": "interests, choose whether your personal information is used to make ads\nmore relevant to you, and turn on or off certain advertising services.\nGo to My Ad Center\nAbout you\nManage personal info in your Google Account and control who can see it\nacross Google services."
+    },
+    {
+      "node_id": "leaf_00025",
+      "node_type": "leaf",
+      "level": 0,
+      "parent_id": "summary_l1_00081",
+      "child_ids": [],
+      "chunk_id": "POLICY-CHUNK-0026",
+      "section_title": "YOUR PRIVACY CONTROLS",
+      "text": "Go to About You\nShared endorsements\nChoose whether your name and photo appear next to your activity, like\nreviews and recommendations, that appear in ads.\nGo to Shared Endorsements\nSites and apps that use Google services\nManage information that websites and apps using Google services, like\nGoogle Analytics, may share with Google when you visit or interact with\ntheir services.\nGo to How Google uses information from sites or apps that use our\nservices\nWays to review & update your information\nMy Activity\nMy Activity allows you to review and control data that’s saved to your\nGoogle Account when you’re signed in and using Google services, like\nsearches you’ve done or your visits to Google Play. You can browse by date\nand by topic, and delete part or all of your activity.\nGo to My Activity\nGoogle Dashboard\nGoogle Dashboard allows you to manage information associated with\nspecific products.\nGo to Dashboard\nYour personal information"
+    },
+    {
+      "node_id": "leaf_00026",
+      "node_type": "leaf",
+      "level": 0,
+      "parent_id": "summary_l1_00080",
+      "child_ids": [],
+      "chunk_id": "POLICY-CHUNK-0027",
+      "section_title": "YOUR PRIVACY CONTROLS",
+      "text": "Go to My Activity\nGoogle Dashboard\nGoogle Dashboard allows you to manage information associated with\nspecific products.\nGo to Dashboard\nYour personal information\nManage your contact information, such as your name, email, and phone\nnumber."
+    },
+    {
+      "node_id": "leaf_00027",
+      "node_type": "leaf",
+      "level": 0,
+      "parent_id": "summary_l1_00081",
+      "child_ids": [],
+      "chunk_id": "POLICY-CHUNK-0028",
+      "section_title": "YOUR PRIVACY CONTROLS",
+      "text": "Go to Personal Info\nWhen you’re signed out, you can manage information associated with your browser or\ndevice, including:\nSigned-out search customization: Choose whether your search activity is used to\noffer you more relevant results and recommendations.\nYouTube settings: Pause and delete your YouTube Search History and your YouTube\nWatch History.\nAd Settings: Manage your preferences about the ads shown to you on Google and\non sites and apps that partner with Google to show ads.\nExporting, removing & deleting your information\nYou can export a copy of content in your Google Account if you want to back it up or use\nit with a service outside of Google.\nExport your data\nTo delete your information, you can:\nDelete your content from specific Google services\nSearch for and then delete specific items from your account using My Activity\nDelete specific Google products, including your information associated with those\nproducts\nDelete your entire Google Account\nDelete your information"
+    },
+    {
+      "node_id": "leaf_00028",
+      "node_type": "leaf",
+      "level": 0,
+      "parent_id": "summary_l1_00081",
+      "child_ids": [],
+      "chunk_id": "POLICY-CHUNK-0029",
+      "section_title": "YOUR PRIVACY CONTROLS",
+      "text": "Inactive Account Manager allows you to give someone else access to parts of your\nGoogle Account in case you’re unexpectedly unable to use your account.\nAnd finally, you can also request to remove content from specific Google services based\non applicable law and our policies.\nThere are other ways to control the information Google collects whether or not you’re\nsigned in to a Google Account, including:\nBrowser settings: For example, you can configure your browser to indicate when\nGoogle has set a cookie in your browser. You can also configure your browser to\nblock all cookies from a specific domain or all domains. But remember that our\nservices rely on cookies to function properly, for things like remembering your\nlanguage preferences.\nDevice-level settings: Your device may have controls that determine what\ninformation we collect. For example, you can modify location settings on your\nAndroid device."
+    },
+    {
+      "node_id": "leaf_00029",
+      "node_type": "leaf",
+      "level": 0,
+      "parent_id": "summary_l1_00081",
+      "child_ids": [],
+      "chunk_id": "POLICY-CHUNK-0030",
+      "section_title": "SHARING YOUR INFORMATION",
+      "text": "When you share your information\nMany of our services let you share information with other people, and you have control\nover how you share. For example, you can share videos on YouTube publicly or you can\ndecide to keep your videos private. Remember, when you share information publicly, your\ncontent may become accessible through search engines, including Google Search.\nWhen you’re signed in and interact with some Google services, like leaving comments on\na YouTube video or reviewing an app in Play, your name and photo appear next to your\nactivity. We may also display this information in ads depending on your Shared\nendorsements setting."
+    },
+    {
+      "node_id": "leaf_00030",
+      "node_type": "leaf",
+      "level": 0,
+      "parent_id": "summary_l1_00081",
+      "child_ids": [],
+      "chunk_id": "POLICY-CHUNK-0031",
+      "section_title": "SHARING YOUR INFORMATION",
+      "text": "When Google shares your information\nWe do not share your personal information with companies, organizations, or individuals\noutside of Google except in the following cases:\nWith your consent\nWe’ll share personal information outside of Google when we have your consent. For\nexample, if you use Google Home to make a reservation through a booking service, we’ll\nget your permission before sharing your name or phone number with the restaurant. We\nalso provide you with controls to review and manage third party apps and sites you have\ngiven access to data in your Google Account. We’ll ask for your explicit consent to share\nany sensitive personal information.\nWith domain administrators\nIf you’re a student or work for an organization that uses Google services, your domain\nadministrator and resellers who manage your account will have access to your Google\nAccount. They may be able to:\nAccess and retain information stored in your account, like your email"
+    },
+    {
+      "node_id": "leaf_00031",
+      "node_type": "leaf",
+      "level": 0,
+      "parent_id": "summary_l1_00081",
+      "child_ids": [],
+      "chunk_id": "POLICY-CHUNK-0032",
+      "section_title": "SHARING YOUR INFORMATION",
+      "text": "administrator and resellers who manage your account will have access to your Google\nAccount. They may be able to:\nAccess and retain information stored in your account, like your email\nView statistics regarding your account, like how many apps you install\nChange your account password\nSuspend or terminate your account access\nReceive your account information in order to satisfy applicable law, regulation, legal\nprocess, or enforceable governmental request\nRestrict your ability to delete or edit your information or your privacy settings\nFor external processing"
+    },
+    {
+      "node_id": "leaf_00032",
+      "node_type": "leaf",
+      "level": 0,
+      "parent_id": "summary_l1_00081",
+      "child_ids": [],
+      "chunk_id": "POLICY-CHUNK-0033",
+      "section_title": "SHARING YOUR INFORMATION",
+      "text": "We provide personal information to our affiliates and other trusted businesses or\npersons to process it for us, based on our instructions and in compliance with our\nPrivacy Policy and any other appropriate confidentiality and security measures. For\nexample, we use service providers to help operate our data centers, deliver our products\nand services, improve our internal business processes, and offer additional support to\ncustomers and users. We also use service providers to help review YouTube video\ncontent for public safety and analyze and listen to samples of saved user audio to help\nimprove Google’s audio recognition technologies.\nFor legal reasons\nWe will share personal information outside of Google if we have a good-faith belief that\ndisclosure of the information is reasonably necessary to:\nRespond to any applicable law, regulation,legal process, or enforceable\ngovernmental request. We share information about the number and type of"
+    },
+    {
+      "node_id": "leaf_00033",
+      "node_type": "leaf",
+      "level": 0,
+      "parent_id": "summary_l1_00081",
+      "child_ids": [],
+      "chunk_id": "POLICY-CHUNK-0034",
+      "section_title": "SHARING YOUR INFORMATION",
+      "text": "Respond to any applicable law, regulation,legal process, or enforceable\ngovernmental request. We share information about the number and type of\nrequests we receive from governments in our Transparency Report.\nEnforce applicable Terms of Service, including investigation of potential violations.\nDetect, prevent, or otherwise address fraud, security, or technical issues.\nProtect against harm to the rights, property or safety of Google, our users, or the\npublic.\nWe may share non-personally identifiable information publicly and with our partners —\nlike publishers, advertisers, developers, or rights holders. For example, we share\ninformation publicly to show trends about the general use of our services. We also allow\nspecific partners to collect information from your browser or device for advertising and\nmeasurement purposes using their own cookies or similar technologies.\nIf Google is involved in a merger, acquisition, or sale of assets, we’ll continue to ensure"
+    },
+    {
+      "node_id": "leaf_00034",
+      "node_type": "leaf",
+      "level": 0,
+      "parent_id": "summary_l1_00081",
+      "child_ids": [],
+      "chunk_id": "POLICY-CHUNK-0035",
+      "section_title": "SHARING YOUR INFORMATION",
+      "text": "measurement purposes using their own cookies or similar technologies.\nIf Google is involved in a merger, acquisition, or sale of assets, we’ll continue to ensure\nthe confidentiality of your personal information and give affected users notice before\npersonal information is transferred or becomes subject to a different privacy policy."
+    },
+    {
+      "node_id": "leaf_00035",
+      "node_type": "leaf",
+      "level": 0,
+      "parent_id": "summary_l1_00081",
+      "child_ids": [],
+      "chunk_id": "POLICY-CHUNK-0036",
+      "section_title": "KEEPING YOUR INFORMATION SECURE",
+      "text": "We build security into our services to protect\nyour information\nAll Google products are built with strong security features that continuously protect your\ninformation. The insights we gain from maintaining our services help us detect and\nautomatically block security threats from ever reaching you. And if we do detect\nsomething risky that we think you should know about, we’ll notify you and help guide you\nthrough steps to stay better protected.\nWe work hard to protect you and Google from unauthorized access, alteration,\ndisclosure, or destruction of information we hold, including:\nWe use encryption to keep your data private while in transit\nWe offer a range of security features, like Safe Browsing, Security Checkup, and 2\nStep Verification to help you protect your account\nWe review our information collection, storage, and processing practices, including\nphysical security measures, to prevent unauthorized access to our systems"
+    },
+    {
+      "node_id": "leaf_00036",
+      "node_type": "leaf",
+      "level": 0,
+      "parent_id": "summary_l1_00081",
+      "child_ids": [],
+      "chunk_id": "POLICY-CHUNK-0037",
+      "section_title": "KEEPING YOUR INFORMATION SECURE",
+      "text": "We review our information collection, storage, and processing practices, including\nphysical security measures, to prevent unauthorized access to our systems\nWe restrict access to personal information to Google employees, contractors, and\nagents who need that information in order to process it. Anyone with this access is\nsubject to strict contractual confidentiality obligations and may be disciplined or\nterminated if they fail to meet these obligations."
+    },
+    {
+      "node_id": "leaf_00037",
+      "node_type": "leaf",
+      "level": 0,
+      "parent_id": "summary_l1_00081",
+      "child_ids": [],
+      "chunk_id": "POLICY-CHUNK-0038",
+      "section_title": "EXPORTING & DELETING YOUR INFORMATION",
+      "text": "You can export a copy of your information or\ndelete it from your Google Account at any time\n\n\n\n\nYou can export a copy of content in your Google Account if you want to back it up or use\nit with a service outside of Google.\nExport your data\nTo delete your information, you can:\nDelete your content from specific Google services\nSearch for and then delete specific items from your account using My Activity\nDelete specific Google products, including your information associated with those\nproducts\nDelete your entire Google Account\nDelete your information"
+    },
+    {
+      "node_id": "leaf_00038",
+      "node_type": "leaf",
+      "level": 0,
+      "parent_id": "summary_l1_00081",
+      "child_ids": [],
+      "chunk_id": "POLICY-CHUNK-0039",
+      "section_title": "RETAINING YOUR INFORMATION",
+      "text": "We retain the data we collect for different periods of time depending on what it is, how\nwe use it, and how you configure your settings:\nSome data you can delete whenever you like, such as your personal info or the\ncontent you create or upload, like photos and documents. You can also delete\nactivity information saved in your account, or choose to have it deleted\nautomatically after a set period of time. We’ll keep this data in your Google Account\nuntil you remove it or choose to have it removed."
+    },
+    {
+      "node_id": "leaf_00039",
+      "node_type": "leaf",
+      "level": 0,
+      "parent_id": "summary_l1_00081",
+      "child_ids": [],
+      "chunk_id": "POLICY-CHUNK-0040",
+      "section_title": "RETAINING YOUR INFORMATION",
+      "text": "Other data is deleted or anonymized automatically after a set period of time, such\nas advertising data in server logs.\nWe keep some data until you delete your Google Account, such as information\nabout how often you use our services.\nAnd some data we retain for longer periods of time when necessary for legitimate\nbusiness or legal purposes, such as security, fraud and abuse prevention, or\nfinancial record-keeping.\nWhen you delete data, we follow a deletion process to make sure that your data is safely\nand completely removed from our servers or retained only in anonymized form. We try to\nensure that our services protect information from accidental or malicious deletion.\nBecause of this, there may be delays between when you delete something and when\ncopies are deleted from our active and backup systems.\nYou can read more about Google’s data retention periods, including how long it takes us\nto delete your information."
+    },
+    {
+      "node_id": "leaf_00040",
+      "node_type": "leaf",
+      "level": 0,
+      "parent_id": "summary_l1_00085",
+      "child_ids": [],
+      "chunk_id": "POLICY-CHUNK-0041",
+      "section_title": "COMPLIANCE & COOPERATION WITH REGULATORS",
+      "text": "We regularly review this Privacy Policy and make sure that we process your information\nin ways that comply with it.\nData transfers\nWe maintain servers around the world and your information may be processed on\nservers located outside of the country where you live. Data protection laws vary among\ncountries, with some providing more protection than others. Regardless of where your\ninformation is processed, we apply the same protections described in this policy. We\nalso comply with certain legal frameworks relating to the transfer of data.\n\n\n\n\nWhen we receive formal written complaints, we respond by contacting the person who\nmade the complaint. We work with the appropriate regulatory authorities, including local\ndata protection authorities, to resolve any complaints regarding the transfer of your data\nthat we cannot resolve with you directly."
+    },
+    {
+      "node_id": "leaf_00041",
+      "node_type": "leaf",
+      "level": 0,
+      "parent_id": "summary_l1_00082",
+      "child_ids": [],
+      "chunk_id": "POLICY-CHUNK-0042",
+      "section_title": "ABOUT THIS POLICY",
+      "text": "When this policy applies\nThis Privacy Policy applies to all of the services offered by Google LLC and its affiliates,\nincluding YouTube, Android, and services offered on third-party sites, such as advertising\nservices. This Privacy Policy doesn’t apply to services that have separate privacy policies\nthat do not incorporate this Privacy Policy.\nThis Privacy Policy doesn’t apply to:\nThe information practices of other companies and organizations that advertise our\nservices\nServices offered by other companies or individuals, including products or sites they\noffer that may include Google services to which the policy applies, or products or\nsites displayed to you in search results, or linked from our services\nChanges to this policy\nWe change this Privacy Policy from time to time. We will not reduce your rights under this\nPrivacy Policy without your explicit consent. We always indicate the date the last\nchanges were published and we offer access to archived versions for your review. If"
+    },
+    {
+      "node_id": "leaf_00042",
+      "node_type": "leaf",
+      "level": 0,
+      "parent_id": "summary_l1_00082",
+      "child_ids": [],
+      "chunk_id": "POLICY-CHUNK-0043",
+      "section_title": "ABOUT THIS POLICY",
+      "text": "Privacy Policy without your explicit consent. We always indicate the date the last\nchanges were published and we offer access to archived versions for your review. If\nchanges are significant, we’ll provide a more prominent notice (including, for certain\nservices, email notification of Privacy Policy changes)."
+    },
+    {
+      "node_id": "leaf_00043",
+      "node_type": "leaf",
+      "level": 0,
+      "parent_id": "summary_l1_00081",
+      "child_ids": [],
+      "chunk_id": "POLICY-CHUNK-0044",
+      "section_title": "RELATED PRIVACY PRACTICES",
+      "text": "Specific Google services\nThe following privacy notices provide additional information about some Google\nservices:\nPayments\nFiber\nGemini Apps\nGoogle Fi\nGoogle Workspace for Education\nRead Along\nYouTube Kids\nGoogle Accounts Managed with Family Link, for Children under 13 (or applicable\nage in your country)\nFamily Link privacy guide for children & teens\nVoice and Audio Collection from Children’s Features on the Google Assistant\nIf you’re a member of an organization that uses Google Workspace or Google Cloud\nPlatform, learn how these services collect and use your personal information in the\nGoogle Cloud Privacy Notice.\nOther useful resources\nThe following links highlight useful resources for you to learn more about our practices\nand privacy settings."
+    },
+    {
+      "node_id": "leaf_00044",
+      "node_type": "leaf",
+      "level": 0,
+      "parent_id": "summary_l1_00081",
+      "child_ids": [],
+      "chunk_id": "POLICY-CHUNK-0045",
+      "section_title": "RELATED PRIVACY PRACTICES",
+      "text": "Your Google Account is home to many of the settings you can use to manage your\naccount\nPrivacy Checkup guides you through key privacy settings for your Google Account\nGoogle’s safety center helps you learn more about our built-in security, privacy\ncontrols, and tools to help set digital ground rules for your family online\nGoogle’s Teen Privacy Guide provides answers to some of the top questions we get\nasked about privacy\nPrivacy & Terms provides more context regarding this Privacy Policy and our Terms\nof Service\nTechnologies includes more information about:\nHow Google uses cookies\nTechnologies used for Advertising\nHow Google uses information from sites or apps that use our services\nKey terms\nAffiliates\nAn affiliate is an entity that belongs to the Google group of companies, including the\nfollowing companies that provide consumer services in the EU: Google Ireland Limited,\nGoogle Commerce Ltd, Google Payment Corp, and Google Dialer Inc. Learn more about"
+    },
+    {
+      "node_id": "leaf_00045",
+      "node_type": "leaf",
+      "level": 0,
+      "parent_id": "summary_l1_00084",
+      "child_ids": [],
+      "chunk_id": "POLICY-CHUNK-0046",
+      "section_title": "RELATED PRIVACY PRACTICES",
+      "text": "following companies that provide consumer services in the EU: Google Ireland Limited,\nGoogle Commerce Ltd, Google Payment Corp, and Google Dialer Inc. Learn more about\nthe companies providing business services in the EU.\nAlgorithm"
+    },
+    {
+      "node_id": "leaf_00046",
+      "node_type": "leaf",
+      "level": 0,
+      "parent_id": "summary_l1_00079",
+      "child_ids": [],
+      "chunk_id": "POLICY-CHUNK-0047",
+      "section_title": "RELATED PRIVACY PRACTICES",
+      "text": "A process or set of rules followed by a computer in performing problem-solving\noperations.\nApplication data cache\nAn application data cache is a data repository on a device. It can, for example, enable a\nweb application to run without an internet connection and improve the performance of\nthe application by enabling faster loading of content.\nBrowser web storage\nBrowser web storage enables websites to store data in a browser on a device. When\nused in \"local storage\" mode, it enables data to be stored across sessions. This makes\ndata retrievable even after a browser has been closed and reopened. One technology that\nfacilitates web storage is HTML 5.\nCookies\nA cookie is a small file containing a string of characters that is sent to your computer\nwhen you visit a website. When you visit the site again, the cookie allows that site to\nrecognize your browser. Cookies may store user preferences and other information. You"
+    },
+    {
+      "node_id": "leaf_00047",
+      "node_type": "leaf",
+      "level": 0,
+      "parent_id": "summary_l1_00079",
+      "child_ids": [],
+      "chunk_id": "POLICY-CHUNK-0048",
+      "section_title": "RELATED PRIVACY PRACTICES",
+      "text": "when you visit a website. When you visit the site again, the cookie allows that site to\nrecognize your browser. Cookies may store user preferences and other information. You\ncan configure your browser to refuse all cookies or to indicate when a cookie is being\nsent. However, some website features or services may not function properly without\ncookies. Learn more about how Google uses cookies and how Google uses data,\nincluding cookies, when you use our partners' sites or apps.\nDevice\nA device is a computer that can be used to access Google services. For example,\ndesktop computers, tablets, smart speakers, and smartphones are all considered\ndevices.\nGoogle Account"
+    },
+    {
+      "node_id": "leaf_00048",
+      "node_type": "leaf",
+      "level": 0,
+      "parent_id": "summary_l1_00081",
+      "child_ids": [],
+      "chunk_id": "POLICY-CHUNK-0049",
+      "section_title": "RELATED PRIVACY PRACTICES",
+      "text": "You may access some of our services by signing up for a Google Account and providing\nus with some personal information (typically your name, email address, and a password).\nThis account information is used to authenticate you when you access Google services\nand protect your account from unauthorized access by others. You can edit or delete\nyour account at any time through your Google Account settings.\nIP address\nEvery device connected to the Internet is assigned a number known as an Internet\nprotocol (IP) address. These numbers are usually assigned in geographic blocks. An IP\naddress can often be used to identify the location from which a device is connecting to\nthe Internet. Learn more about how we use location information.\nNon-personally identifiable information\nThis is information that is recorded about users so that it no longer reflects or references\nan individually-identifiable user.\nPersonal information"
+    },
+    {
+      "node_id": "leaf_00049",
+      "node_type": "leaf",
+      "level": 0,
+      "parent_id": "summary_l1_00079",
+      "child_ids": [],
+      "chunk_id": "POLICY-CHUNK-0050",
+      "section_title": "RELATED PRIVACY PRACTICES",
+      "text": "Non-personally identifiable information\nThis is information that is recorded about users so that it no longer reflects or references\nan individually-identifiable user.\nPersonal information\nThis is information that you provide to us which personally identifies you, such as your\nname, email address, or billing information, or other data that can be reasonably linked to\nsuch information by Google, such as information we associate with your Google\nAccount.\nPixel tag\nA pixel tag is a type of technology placed on a website or within the body of an email for\nthe purpose of tracking certain activity, such as views of a website or when an email is\nopened. Pixel tags are often used in combination with cookies.\nReferrer URL\nA Referrer URL (Uniform Resource Locator) is information transmitted to a destination\nwebpage by a web browser, typically when you click a link to that page. The Referrer URL"
+    },
+    {
+      "node_id": "leaf_00050",
+      "node_type": "leaf",
+      "level": 0,
+      "parent_id": "summary_l1_00079",
+      "child_ids": [],
+      "chunk_id": "POLICY-CHUNK-0051",
+      "section_title": "RELATED PRIVACY PRACTICES",
+      "text": "contains the URL of the last webpage the browser visited.\nSensitive personal information\nThis is a particular category of personal information relating to topics such as\nconfidential medical facts, racial or ethnic origins, political or religious beliefs, or\nsexuality.\nServer logs\nLike most websites, our servers automatically record the page requests made when you\nvisit our sites. These “server logs” typically include your web request, Internet Protocol\naddress, browser type, browser language, the date and time of your request, and one or\nmore cookies that may uniquely identify your browser.\nA typical log entry for a search for “cars” looks like this:\n123.45.67.89 - 25/Mar/2003 10:15:32 -\nhttp://www.google.com/search?q=cars -\nChrome 112; OS X 10.15.7 -\n740674ce2123e969\n123.45.67.89 is the Internet Protocol address assigned to the user by the user’s\nISP. Depending on the user’s service, a different address may be assigned to the"
+    },
+    {
+      "node_id": "leaf_00051",
+      "node_type": "leaf",
+      "level": 0,
+      "parent_id": "summary_l1_00079",
+      "child_ids": [],
+      "chunk_id": "POLICY-CHUNK-0052",
+      "section_title": "RELATED PRIVACY PRACTICES",
+      "text": "740674ce2123e969\n123.45.67.89 is the Internet Protocol address assigned to the user by the user’s\nISP. Depending on the user’s service, a different address may be assigned to the\nuser by their service provider each time they connect to the Internet.\n25/Mar/2003 10:15:32 is the date and time of the query.\nhttp://www.google.com/search?q=cars is the requested URL, including the\nsearch query.\nChrome 112; OS X 10.15.7 is the browser and operating system being used.\n740674ce2123a969 is the unique cookie ID assigned to this particular computer\nthe first time it visited Google. (Cookies can be deleted by users. If the user has\ndeleted the cookie from the computer since the last time they’ve visited Google,\nthen it will be the unique cookie ID assigned to their device the next time they visit\nGoogle from that particular device)."
+    },
+    {
+      "node_id": "leaf_00052",
+      "node_type": "leaf",
+      "level": 0,
+      "parent_id": "summary_l1_00079",
+      "child_ids": [],
+      "chunk_id": "POLICY-CHUNK-0053",
+      "section_title": "RELATED PRIVACY PRACTICES",
+      "text": "Unique identifiers\nA unique identifier is a string of characters that can be used to uniquely identify a\nbrowser, app, or device. Different identifiers vary in how permanent they are, whether they\ncan be reset by users, and how they can be accessed.\nUnique identifiers can be used for various purposes, including security and fraud\ndetection, syncing services such as your email inbox, remembering your preferences, and\nproviding personalized advertising. For example, unique identifiers stored in cookies help\nsites display content in your browser in your preferred language. You can configure your\nbrowser to refuse all cookies or to indicate when a cookie is being sent. Learn more\nabout how Google uses cookies.\nOn other platforms besides browsers, unique identifiers are used to recognize a specific\ndevice or app on that device. For example, a unique identifier such as the Advertising ID\nis used to provide relevant advertising on Android devices, and can be managed in your"
+    },
+    {
+      "node_id": "leaf_00053",
+      "node_type": "leaf",
+      "level": 0,
+      "parent_id": "summary_l1_00081",
+      "child_ids": [],
+      "chunk_id": "POLICY-CHUNK-0054",
+      "section_title": "RELATED PRIVACY PRACTICES",
+      "text": "device or app on that device. For example, a unique identifier such as the Advertising ID\nis used to provide relevant advertising on Android devices, and can be managed in your\ndevice’s settings. Unique identifiers may also be incorporated into a device by its\nmanufacturer (sometimes called a universally unique ID or UUID), such as the IMEI-\nnumber of a mobile phone. For example, a device’s unique identifier can be used to\ncustomize our service to your device or analyze device issues related to our services.\nAdditional Context\nActivity on Google Services\nFor example, if you’re signed in to your Google Account and have Search Services History\nor Web & App Activity turned on, your activity data on Google sites, apps, and services\nthat use those settings may be saved as history in your Google Account. Some activity\nmay include information about the general area you were in when using the Google\nservice. When you search for something using a general area, your search will use an"
+    },
+    {
+      "node_id": "leaf_00054",
+      "node_type": "leaf",
+      "level": 0,
+      "parent_id": "summary_l1_00087",
+      "child_ids": [],
+      "chunk_id": "POLICY-CHUNK-0055",
+      "section_title": "RELATED PRIVACY PRACTICES",
+      "text": "may include information about the general area you were in when using the Google\nservice. When you search for something using a general area, your search will use an\narea of at least 3 sq km, or expand until the area represents the locations of at least\n1,000 people. This helps protect your privacy.\nIn some cases, depending on your personalization settings like Personalized\nRecommendations in Search services, areas that you have searched from in the past\nmay be used to estimate a relevant location for your search. For example, if you search\nfor coffee shops while in Chelsea, Google might show results for Chelsea in future\nsearches."
+    },
+    {
+      "node_id": "leaf_00055",
+      "node_type": "leaf",
+      "level": 0,
+      "parent_id": "summary_l1_00081",
+      "child_ids": [],
+      "chunk_id": "POLICY-CHUNK-0056",
+      "section_title": "RELATED PRIVACY PRACTICES",
+      "text": "You can view and control your Search Services History and Web & App Activity at My\nActivity.\nactivity on third-party sites and apps that use our services\nWebsites and apps that integrate Google services like ads and analytics share\ninformation with us.\nThis information is shared regardless of which browser or browser mode you use. For\nexample, although Incognito mode in Chrome can help keep your browsing private from\nother people who use your device, third party sites and apps that integrate our services\nstill share information with Google when you visit them.\nYou can learn more about some of the ways you can control the information that is\nshared when you visit or interact with sites and apps that use Google services.\nads you’ll find most useful\nFor example, if you watch videos about baking on YouTube, you may see more ads that\nrelate to baking as you browse the web. We also may use your IP address to determine"
+    },
+    {
+      "node_id": "leaf_00056",
+      "node_type": "leaf",
+      "level": 0,
+      "parent_id": "summary_l1_00081",
+      "child_ids": [],
+      "chunk_id": "POLICY-CHUNK-0057",
+      "section_title": "RELATED PRIVACY PRACTICES",
+      "text": "ads you’ll find most useful\nFor example, if you watch videos about baking on YouTube, you may see more ads that\nrelate to baking as you browse the web. We also may use your IP address to determine\nyour approximate location, so that we can serve you ads for a nearby pizza delivery\nservice if you search for “pizza.” Learn more about Google ads and why you may see\nparticular ads.\nadvertising and research services on their behalf\nFor example, merchants may upload data from their loyalty-card programs so that they\ncan include loyalty information in search or shopping results, or better understand the\nperformance of their ad campaigns. We only provide aggregated reports to advertisers\nthat don’t reveal information about individual people.\nAndroid device with Google apps\nAndroid devices with Google apps include devices sold by Google or one of our partners\nand include phones, cameras, vehicles, wearables, and televisions. These devices use"
+    },
+    {
+      "node_id": "leaf_00057",
+      "node_type": "leaf",
+      "level": 0,
+      "parent_id": "summary_l1_00081",
+      "child_ids": [],
+      "chunk_id": "POLICY-CHUNK-0058",
+      "section_title": "RELATED PRIVACY PRACTICES",
+      "text": "Android devices with Google apps include devices sold by Google or one of our partners\nand include phones, cameras, vehicles, wearables, and televisions. These devices use\nGoogle Play Services and other pre-installed apps that include services like Gmail, Maps,"
+    },
+    {
+      "node_id": "leaf_00058",
+      "node_type": "leaf",
+      "level": 0,
+      "parent_id": "summary_l1_00081",
+      "child_ids": [],
+      "chunk_id": "POLICY-CHUNK-0059",
+      "section_title": "RELATED PRIVACY PRACTICES",
+      "text": "your phone’s camera and phone dialer, text-to-speech conversion, keyboard input, and\nsecurity features. Learn more about Google Play Services.\ndeliver our services\nExamples of how we use your information to deliver our services include:\nWe use the IP address assigned to your device to send you the data you requested,\nsuch as loading a YouTube video\nWe use unique identifiers stored in cookies on your device to help us authenticate\nyou as the person who should have access to your Google Account\nPhotos and videos you upload to Google Photos are used to help you create\nalbums, collages, and other creations that you can share.\nA flight confirmation email you receive may be used to create a “check-in” button\nthat appears in your Gmail\nWhen you purchase services or physical goods from us, you may provide us\ninformation like your shipping address or delivery instructions. We use this\ninformation for things like processing, fulfilling, and delivering your order, and to"
+    },
+    {
+      "node_id": "leaf_00059",
+      "node_type": "leaf",
+      "level": 0,
+      "parent_id": "summary_l1_00081",
+      "child_ids": [],
+      "chunk_id": "POLICY-CHUNK-0060",
+      "section_title": "RELATED PRIVACY PRACTICES",
+      "text": "information like your shipping address or delivery instructions. We use this\ninformation for things like processing, fulfilling, and delivering your order, and to\nprovide support in connection with the product or service you purchase.\ndetect abuse\nWhen we detect spam, malware, illegal content (including child sexual abuse and\nexploitation material), and other forms of abuse on our systems in violation of our\npolicies, we may disable your account or take other appropriate action. In certain\ncircumstances, we may also report the violation to appropriate authorities.\ndevices\nFor example, we can use information from your devices to help you decide which device\nyou’d like to use to install an app or view a movie you buy from Google Play. We also use\nthis information to help protect your account."
+    },
+    {
+      "node_id": "leaf_00060",
+      "node_type": "leaf",
+      "level": 0,
+      "parent_id": "summary_l1_00081",
+      "child_ids": [],
+      "chunk_id": "POLICY-CHUNK-0061",
+      "section_title": "RELATED PRIVACY PRACTICES",
+      "text": "ensure and improve\nFor example, we analyze how people interact with advertising to improve the\nperformance of our ads.\nensure our services are working as intended\nFor example, we continuously monitor our systems to look for problems. And if we find\nsomething wrong with a specific feature, reviewing activity information collected before\nthe problem started allows us to fix things more quickly.\nInformation about things near your device\nIf you use Google’s Location services on Android, we can improve the performance of\napps that rely on your location, like Google Maps. If you use Google’s Location services,\nyour device sends information to Google about its location, sensors (like accelerometer),\nand nearby cell towers and Wi-Fi access points (like MAC address and signal strength).\nAll these things help to determine your location. You can use your device settings to\nenable Google Location services. Learn more\nlegal process, or enforceable governmental request"
+    },
+    {
+      "node_id": "leaf_00061",
+      "node_type": "leaf",
+      "level": 0,
+      "parent_id": "summary_l1_00081",
+      "child_ids": [],
+      "chunk_id": "POLICY-CHUNK-0062",
+      "section_title": "RELATED PRIVACY PRACTICES",
+      "text": "All these things help to determine your location. You can use your device settings to\nenable Google Location services. Learn more\nlegal process, or enforceable governmental request\nLike other technology and communications companies, Google regularly receives\nrequests from governments and courts around the world to disclose user data. Respect\nfor the privacy and security of data you store with Google underpins our approach to\ncomplying with these legal requests. Our legal team reviews each and every request,\nregardless of type, and we frequently push back when a request appears to be overly\nbroad or doesn’t follow the correct process. Learn more in our Transparency Report.\nmake improvements\nFor example, we use cookies to analyze how people interact with our services. And that\nanalysis can help us build better products. For example, it may help us discover that it’s\ntaking people too long to complete a certain task or that they have trouble finishing steps"
+    },
+    {
+      "node_id": "leaf_00062",
+      "node_type": "leaf",
+      "level": 0,
+      "parent_id": "summary_l1_00083",
+      "child_ids": [],
+      "chunk_id": "POLICY-CHUNK-0063",
+      "section_title": "RELATED PRIVACY PRACTICES",
+      "text": "analysis can help us build better products. For example, it may help us discover that it’s\ntaking people too long to complete a certain task or that they have trouble finishing steps\nat all. We can then redesign that feature and improve the product for everyone."
+    },
+    {
+      "node_id": "leaf_00063",
+      "node_type": "leaf",
+      "level": 0,
+      "parent_id": "summary_l1_00081",
+      "child_ids": [],
+      "chunk_id": "POLICY-CHUNK-0064",
+      "section_title": "RELATED PRIVACY PRACTICES",
+      "text": "may link information\nFor example, a customer may want to use its Google Analytics data to create more\nrelevant ads, or to further analyze its traffic. Using our systems, data generated through\nGoogle Analytics can be linked by the Google Analytics customer and by Google to\ncookies and other technologies that are related to visits to other websites and apps.\nLearn more\nMedia (like images, files, audio and video) from your interactions\nFor example, you can interact with many Google services using your device’s microphone\nor camera, or by uploading multimedia like files, images, screenshots, audio, and video.\nWhen your device detects an audio activation command, like “Hey Google,” Google\nrecords your voice and audio plus a few seconds before the activation.\nour users\nFor example, to prevent abuse and increase transparency and accountability over our\nonline content moderation practices, Google shares data about requests for removal of"
+    },
+    {
+      "node_id": "leaf_00064",
+      "node_type": "leaf",
+      "level": 0,
+      "parent_id": "summary_l1_00081",
+      "child_ids": [],
+      "chunk_id": "POLICY-CHUNK-0065",
+      "section_title": "RELATED PRIVACY PRACTICES",
+      "text": "our users\nFor example, to prevent abuse and increase transparency and accountability over our\nonline content moderation practices, Google shares data about requests for removal of\ncontent from our services with Lumen, which collects and analyzes these requests to\nfacilitate research to help Internet users understand their rights. Learn more.\npartner with Google\nThere are over 2 million non-Google websites and apps that partner with Google to show\nads. Learn more\npayment information\nFor example, if you add a credit card or other payment method to your Google Account,\nyou can use it to buy things across our services, like apps in the Play Store. We may also\nask for other information, like a business tax ID, to help process your payment. In some\ncases, we may also need to verify your identity and may ask you for information to do\nthis."
+    },
+    {
+      "node_id": "leaf_00065",
+      "node_type": "leaf",
+      "level": 0,
+      "parent_id": "summary_l1_00081",
+      "child_ids": [],
+      "chunk_id": "POLICY-CHUNK-0066",
+      "section_title": "RELATED PRIVACY PRACTICES",
+      "text": "We may also use payment information to verify that you meet age requirements, if, for\nexample, you enter an incorrect birthday indicating you’re not old enough to have a\nGoogle Account. Learn more\nPerformance of their ad campaigns.\nLearn more about the technologies used for advertising.\npersonalize content\nIf you choose to allow certain services to process data from other services, including for\nfeatures such as Personal Intelligence, the same data may be used to personalize your\nexperience. For example, if you ask Search a question about a recent hotel booking,\nSearch may use information about booking details from an email to help suggest things\nto do near your hotel. Learn more about Personal Intelligence.\npersonalized ads\nYou may also see personalized ads based on information from the advertiser. If you\nshopped on an advertiser's website, for example, they can use that visit information to\nshow you ads. Learn more\nphone number"
+    },
+    {
+      "node_id": "leaf_00066",
+      "node_type": "leaf",
+      "level": 0,
+      "parent_id": "summary_l1_00081",
+      "child_ids": [],
+      "chunk_id": "POLICY-CHUNK-0067",
+      "section_title": "RELATED PRIVACY PRACTICES",
+      "text": "shopped on an advertiser's website, for example, they can use that visit information to\nshow you ads. Learn more\nphone number\nIf you add your phone number to your account, it can be used for different purposes\nacross Google services, depending on your settings. For example, your phone number\ncan be used to help you access your account if you forget your password, help people\nfind and connect with you, and make the ads you see more relevant to you. Learn more\nPlaces you label like home and work\nYou might choose to save places to your Google Account that are important to you, such\nas your home or your work. If you set your home or work addresses, they can be used to\nhelp you do things more easily, such as getting directions or finding results closer to your\nhome or work, and for ads."
+    },
+    {
+      "node_id": "leaf_00067",
+      "node_type": "leaf",
+      "level": 0,
+      "parent_id": "summary_l1_00081",
+      "child_ids": [],
+      "chunk_id": "POLICY-CHUNK-0068",
+      "section_title": "RELATED PRIVACY PRACTICES",
+      "text": "You can edit or delete your home or work addresses anytime in your Google Account.\nprotect against abuse\nFor example, information about security threats can help us notify you if we think your\naccount has been compromised (at which point we can help you take steps to protect\nyour account).\npublicly accessible sources\nFor example, we may collect information that’s publicly available online or from other\npublic sources to help train Google’s AI models and build products and features like\nGoogle Translate, Gemini Apps, and Cloud AI capabilities. Or, if your business’s\ninformation appears on a website, we may index and display it on Google services.\nrely on cookies to function properly\nFor example, we use a cookie called ‘lbcs’ that makes it possible for you to open many\nGoogle Docs in one browser. Blocking this cookie would prevent Google Docs from\nworking as expected. Learn more\nsafety and reliability\nSome examples of how we use your information to help keep our services safe and"
+    },
+    {
+      "node_id": "leaf_00068",
+      "node_type": "leaf",
+      "level": 0,
+      "parent_id": "summary_l1_00081",
+      "child_ids": [],
+      "chunk_id": "POLICY-CHUNK-0069",
+      "section_title": "RELATED PRIVACY PRACTICES",
+      "text": "working as expected. Learn more\nsafety and reliability\nSome examples of how we use your information to help keep our services safe and\nreliable include:\nCollecting and analyzing IP addresses and cookie data to protect against\nautomated abuse. This abuse takes many forms, such as sending spam to Gmail\nusers, stealing money from advertisers by fraudulently clicking on ads, or censoring\ncontent by launching a Distributed Denial of Service (DDoS) attack.\nThe “last account activity” feature in Gmail can help you find out if and when\nsomeone accessed your email without your knowledge. This feature shows you\ninformation about recent activity in Gmail, such as the IP addresses that accessed\nyour mail, the associated location, and the date and time of access. Learn more"
+    },
+    {
+      "node_id": "leaf_00069",
+      "node_type": "leaf",
+      "level": 0,
+      "parent_id": "summary_l1_00081",
+      "child_ids": [],
+      "chunk_id": "POLICY-CHUNK-0070",
+      "section_title": "RELATED PRIVACY PRACTICES",
+      "text": "search results\nFor example, when you’re signed in to your Google Account and have the Personalized\nRecommendations in Search services control enabled, you can get more relevant search\nresults that are based on your previous searches and activity from other Google services.\nLearn more about Personalized Recommendations in Search services. You may also get\ncustomized search results even when you’re signed out. If you don’t want this level of\nsearch customization, you can search and browse privately or turn off signed-out search\ncustomization.\nsensitive categories\nWhen showing you personalized ads, we use topics that we think might be of interest to\nyou based on your activity. For example, you may see ads for things like \"Cooking and\nRecipes\" or \"Air Travel.” We don’t use topics or show personalized ads based on sensitive\ncategories like race, religion, sexual orientation, or health. And we require the same from\nadvertisers that use our services.\nSensor data from your device"
+    },
+    {
+      "node_id": "leaf_00070",
+      "node_type": "leaf",
+      "level": 0,
+      "parent_id": "summary_l1_00081",
+      "child_ids": [],
+      "chunk_id": "POLICY-CHUNK-0071",
+      "section_title": "RELATED PRIVACY PRACTICES",
+      "text": "categories like race, religion, sexual orientation, or health. And we require the same from\nadvertisers that use our services.\nSensor data from your device\nYour device may have sensors that can be used to better understand your location and\nmovement. For example, an accelerometer can be used to determine your speed and a\ngyroscope to figure out your direction of travel. Learn more about how we use location\ninformation.\nservers around the world\nFor example, we operate data centers located around the world to help keep our\nproducts continuously available for users.\nservices to make and receive calls or send and receive messages\nExamples of these services include:"
+    },
+    {
+      "node_id": "leaf_00071",
+      "node_type": "leaf",
+      "level": 0,
+      "parent_id": "summary_l1_00081",
+      "child_ids": [],
+      "chunk_id": "POLICY-CHUNK-0072",
+      "section_title": "RELATED PRIVACY PRACTICES",
+      "text": "Google Voice, for making and receiving calls, sending text messages, and managing\nvoicemail\nGoogle Meet, for making and receiving video calls\nGmail, for sending and receiving emails\nGoogle Chat, for sending and receiving messages\nGoogle Duo, for making and receiving video calls and sending and receiving\nmessages\nGoogle Fi, for a phone plan\nshow trends\nWhen lots of people start searching for something, it can provide useful information\nabout particular trends at that time. Google Trends samples Google web searches to\nestimate the popularity of searches over a certain period of time and shares those\nresults publicly in aggregated terms.\nsimilar information related to your physical or mental health\nIf you use fitness products and apps we offer, such as Fitbit, Pixel Watch, Nest or Google\nFit, we collect data you provide, like your height and weight. We also collect information\nfrom these apps and devices, such as your sleep patterns, heart rate, skin temperature,"
+    },
+    {
+      "node_id": "leaf_00072",
+      "node_type": "leaf",
+      "level": 0,
+      "parent_id": "summary_l1_00081",
+      "child_ids": [],
+      "chunk_id": "POLICY-CHUNK-0073",
+      "section_title": "RELATED PRIVACY PRACTICES",
+      "text": "Fit, we collect data you provide, like your height and weight. We also collect information\nfrom these apps and devices, such as your sleep patterns, heart rate, skin temperature,\ncalories burned, and steps taken.\nspecific Google services\nFor example, you can delete your blog from Blogger or a Google Site you own from\nGoogle Sites. You can also delete reviews you’ve left on apps, games, and other content\nin the Play Store.\nspecific partners\nFor example, we allow YouTube creators and advertisers to work with measurement\ncompanies to learn about the audience of their YouTube videos or ads, using cookies or"
+    },
+    {
+      "node_id": "leaf_00073",
+      "node_type": "leaf",
+      "level": 0,
+      "parent_id": "summary_l1_00081",
+      "child_ids": [],
+      "chunk_id": "POLICY-CHUNK-0074",
+      "section_title": "RELATED PRIVACY PRACTICES",
+      "text": "similar technologies. Another example is merchants on our shopping pages, who use\ncookies to understand how many different people see their product listings. Learn more\nabout these partners and how they use your information.\nsynced with your Google Account\nYour Chrome browsing history is only saved to your account if you’ve enabled Chrome\nsynchronization with your Google Account. Learn more\nthe people who matter most to you online\nFor example, when you type an address in the To, Cc, or Bcc field of an email you're\ncomposing, Gmail will suggest addresses based on the people you contact most\nfrequently.\nthe public\nFor example, we process information about requests to remove content from our\nservices under Google's content removal policies or applicable law to assess the request,\nand to ensure transparency, improve accountability and prevent abuse and fraud in these\npractices.\nthird parties\nFor example, we process your information to report use statistics to rights holders about"
+    },
+    {
+      "node_id": "leaf_00074",
+      "node_type": "leaf",
+      "level": 0,
+      "parent_id": "summary_l1_00081",
+      "child_ids": [],
+      "chunk_id": "POLICY-CHUNK-0075",
+      "section_title": "RELATED PRIVACY PRACTICES",
+      "text": "practices.\nthird parties\nFor example, we process your information to report use statistics to rights holders about\nhow their content was used in our services. We may also process your information if\npeople search for your name and we display search results for sites containing publicly\navailable information about you.\nuse the information we collect across our services\nDepending on your available settings, some examples of how we use the information we\ncollect across our services include:"
+    },
+    {
+      "node_id": "leaf_00075",
+      "node_type": "leaf",
+      "level": 0,
+      "parent_id": "summary_l1_00081",
+      "child_ids": [],
+      "chunk_id": "POLICY-CHUNK-0076",
+      "section_title": "RELATED PRIVACY PRACTICES",
+      "text": "When you’re signed in to your Google Account and search on Google, you can see\nsearch results from the public web, along with relevant information from the\ncontent you have in other Google products, like Gmail or Google Calendar. This can\ninclude things like the status of your upcoming flights, restaurant, and hotel\nreservations, or your photos.\nIf you have communicated with someone via Gmail and want to add them to a\nGoogle Doc or an event in Google Calendar, Google makes it easy to do so by\nautocompleting their email address when you start to type in their name. This\nfeature makes it easier to share things with people you know. Learn more\nThe Google app can use data that you have stored in other Google products to\nshow you personalized content, depending on your settings. For example, if you\nhave searches stored in your Search Services History and have turned on your\nPersonalized Recommendations in Search services setting, the Google app can"
+    },
+    {
+      "node_id": "leaf_00076",
+      "node_type": "leaf",
+      "level": 0,
+      "parent_id": "summary_l1_00081",
+      "child_ids": [],
+      "chunk_id": "POLICY-CHUNK-0077",
+      "section_title": "RELATED PRIVACY PRACTICES",
+      "text": "have searches stored in your Search Services History and have turned on your\nPersonalized Recommendations in Search services setting, the Google app can\nshow you news articles and other information about your interests, like sports\nscores, based on your activity.\nIf you connect your Google Account to your Google Home, you can manage your\ninformation and get things done through the Google Assistant. For example, you\ncan add events to your Google Calendar or get your schedule for the day, ask for\nstatus updates on your upcoming flight, or send information like driving directions\nto your phone. Learn more\nIf you’re a user in the EU, the decisions you make on linking services will affect how\ncertain Google services can use the data across our services.\nViews and interactions with content and ads\nFor example, we collect information about views and interactions with ads so we can\nprovide aggregated reports to advertisers, like telling them whether we served their ad on"
+    },
+    {
+      "node_id": "leaf_00077",
+      "node_type": "leaf",
+      "level": 0,
+      "parent_id": "summary_l1_00081",
+      "child_ids": [],
+      "chunk_id": "POLICY-CHUNK-0078",
+      "section_title": "RELATED PRIVACY PRACTICES",
+      "text": "For example, we collect information about views and interactions with ads so we can\nprovide aggregated reports to advertisers, like telling them whether we served their ad on\na page and whether the ad was likely seen by a viewer. We may also measure other\ninteractions, such as how you move your mouse over an ad or if you interact with the\npage on which the ad appears.\nyour activity on other sites and apps\nThis activity might come from your use of Google services, like from syncing your\naccount with Chrome or your visits to sites and apps that partner with Google. Many"
+    },
+    {
+      "node_id": "leaf_00078",
+      "node_type": "leaf",
+      "level": 0,
+      "parent_id": "summary_l1_00081",
+      "child_ids": [],
+      "chunk_id": "POLICY-CHUNK-0079",
+      "section_title": "RELATED PRIVACY PRACTICES",
+      "text": "websites and apps partner with Google to improve their content and services. For\nexample, a website might use our advertising services (like AdSense) or analytics tools\n(like Google Analytics), or it might embed other content (such as videos from YouTube).\nThese services may share information about your activity with Google and, depending on\nyour account settings and the products in use (for instance, when a partner uses Google\nAnalytics in conjunction with our advertising services), this data may be associated with\nyour personal information.\nLearn more about how Google uses data when you use our partners' sites or apps."
+    },
+    {
+      "node_id": "summary_l1_00079",
+      "node_type": "summary",
+      "level": 1,
+      "parent_id": "summary_l2_00088",
+      "child_ids": [
+        "leaf_00046",
+        "leaf_00047",
+        "leaf_00049",
+        "leaf_00050",
+        "leaf_00051",
+        "leaf_00052"
+      ],
+      "chunk_id": null,
+      "section_title": "RELATED PRIVACY PRACTICES",
+      "text": "**Google Privacy Policy – “Related Privacy Practices” (retrieval node)**  \n\n**Scope of the excerpt** – Definitions and technical descriptions of data‑handling mechanisms that Google mentions in its privacy notice. The material is relevant for answering questions about the information‑provision obligations of GDPR Articles 13 and 14 (what data is collected, how it is used, and what rights the data subject has to control it).\n\n---\n\n### 1. Key Terms & Categories of Data  \n\n| Term | What it means (as defined by Google) | Typical content / examples | Relevance to GDPR Art. 13‑14 |\n|------|--------------------------------------|----------------------------|-----------------------------|\n| **Application data cache** | A data repository on a device that stores app data locally. | Enables offline operation; speeds up content loading. | Describes a technical means of processing personal data stored on the device. |\n| **Browser web storage** | Storage in a browser that persists across sessions (e.g., HTML 5 local storage). | Data remains after the browser is closed and reopened. | Indicates a storage location that may contain personal data. |\n| **Cookies** | Small files of characters sent to a computer when a website is visited; used to recognise the browser on return visits. | May store user preferences, identifiers, session info. | Primary source of personal identifiers; subject to consent and transparency rules. |\n| **Device** | Any computer used to access Google services (desktop, tablet, smart speaker, smartphone, etc.). | Physical hardware that can generate or receive data. | Basis for device‑level identifiers and location data. |\n| **Google Account** | (Mentioned only as a heading; no definition in this excerpt.) | Account that can link various data points. | Central identifier for many processing activities. |\n| **Non‑personally identifiable information (non‑PII)** | Information recorded about users that no longer reflects or references an individually‑identifiable user. | Aggregated or anonymised logs, statistical data. | May be exempt from certain GDPR provisions if truly anonymised. |\n| **Personal information** | Data you provide that personally identifies you (name, email, billing) **or** data that can be reasonably linked to you by Google (e.g., data associated with your Google Account). | Name, email address, billing details, usage data tied to an account. | Core definition of “personal data” under GDPR Art. 4(1). |\n| **Sensitive personal information** | A special category of personal data covering medical facts, racial/ethnic origin, political or religious beliefs, sexuality, etc. | Health records, race, political affiliation, religious practice. | Triggers higher protection under GDPR Art. 9. |\n| **Pixel tag** | A technology placed on a website or inside an email to track activity (e.g., page views, email opens); often used together with cookies. | 1×1 transparent image, tracking scripts. | Means of collecting behavioural data; subject to transparency. |\n| **Referrer URL** | The URL of the last webpage the browser visited, transmitted to the destination page when a link is clicked. | “http://example.com/previous‑page”. | Can reveal browsing history; personal data if combined with identifiers. |\n| **Server logs** | Automatic records of page requests made to Google servers. Typical fields: web request, IP address, browser type & language, date‑time, cookies. Example entry shown for a search query “cars”. | IP address (e.g., 123.45.67.89), timestamp, requested URL, browser/OS, unique cookie ID. | Provides a concrete illustration of data collected at the network layer. |\n| **Unique identifiers** | Strings of characters that can uniquely identify a browser, app, or device. Vary in permanence, reset‑ability, and accessibility. | Cookie‑based IDs, Advertising ID on Android, device IDs. | Used for security, fraud detection, syncing, preferences, personalised advertising. |\n\n---\n\n### 2. Technical Details & Examples  \n\n- **Server‑log example (search for “cars”)**  \n  ```\n  123.45.67.89 - 25/Mar/2003 10:15:32 -\n  http://www.google.com/search?q=cars -\n  Chrome 112; OS X 10.15.7 -\n  740674ce2123e969\n  ```\n  *Interpretation*:  \n  - **IP address** (assigned by ISP; may change per connection).  \n  - **Date & time** of the request.  \n  - **Requested URL** (including query).  \n  - **Browser & OS** details.  \n  - **Unique cookie ID** (first‑time visitor ID; can be deleted, after which a new ID is issued).  \n\n- **Unique identifier uses** – security/fraud detection, syncing services (e.g., email), remembering preferences, delivering personalised ads.  \n\n- **Cookie management** – Users can configure browsers to refuse all cookies or be notified when a cookie is sent, but some Google services may not function properly without them.  \n\n- **Pixel tag usage** – Tracks website views or email opens; often combined with cookies to link activity to a user profile.  \n\n---\n\n### 3. User Controls Mentioned  \n\n- **Browser settings** – Ability to block or be alerted about cookies.  \n- **Cookie deletion** – Users can delete cookies; a new unique identifier will be generated on the next visit.  \n\n*(The excerpt does not detail other controls such as ad‑ID reset, opt‑out mechanisms, or data‑subject rights; those are covered elsewhere in Google’s full policy.)*\n\n---\n\n### 4. Points Relevant to GDPR Articles 13 & 14  \n\n| GDPR Requirement | Corresponding Information in the excerpt |\n|------------------|-------------------------------------------|\n| **Identity of the controller & contact details** | Not provided in this excerpt (appears elsewhere). |\n| **Purpose of processing** | Implicitly indicated: security, fraud detection, syncing, preferences, personalised advertising, service functionality. |\n| **Legal basis** | Not stated in this excerpt. |\n| **Categories of personal data** | Detailed list: cookies, device identifiers, IP address, browser/OS info, Referrer URL, pixel‑tag data, application cache, web storage, server logs, sensitive personal data (if collected). |\n| **Recipients / transfers** | Not covered in this excerpt. |\n| **Retention periods** | Not covered in this excerpt. |\n| **Data subject rights** | Not covered in this excerpt (but user‑control statements about cookies are present). |\n| **International transfers** | Not covered in this excerpt. |\n| **Automated decision‑making / profiling** | Mention of personalised advertising suggests profiling, but no explicit statement. |\n| **Information about non‑PII** | Definition provided (data that no longer identifies an individual). |\n\n---\n\n### 5. Limitations of the Extract  \n\n- The passage is **purely definitional**; it does not contain the full set of disclosures required by GDPR (e.g., legal bases, retention periods, data‑subject rights, contact details, third‑party recipients).  \n- No explicit statement that the policy **complies** with GDPR; the summary therefore **does not assert compliance**.  \n- Some sections (e.g., “Google Account”) are mentioned only as headings without definition in this excerpt.  \n\n---\n\n**Use this node** to locate precise definitions of the technical mechanisms Google describes, the categories of data they may collect, and the limited user‑control options mentioned. This information can be combined with other sections of the Google Privacy Policy to answer full GDPR Art. 13/14 queries about transparency, purpose, data categories, and user rights."
+    },
+    {
+      "node_id": "summary_l1_00080",
+      "node_type": "summary",
+      "level": 1,
+      "parent_id": "summary_l2_00090",
+      "child_ids": [
+        "leaf_00016",
+        "leaf_00026"
+      ],
+      "chunk_id": null,
+      "section_title": "WHY GOOGLE COLLECTS DATA, YOUR PRIVACY CONTROLS",
+      "text": "**Retrieval Node – Google Privacy Policy (Sections “Why Google Collects Data” & “Your Privacy Controls”)**\n\n---\n\n### 1. Why Google Collects Data  \n\n| Aspect | Details from the policy |\n|--------|--------------------------|\n| **Purpose of collection** | • To support **personalized advertising** across Google services. <br>• To **measure ad performance** (e.g., click‑through, conversion). |\n| **Data sharing with advertisers** | • Google **does not share personally identifying information** (PII) such as your name or email **unless you explicitly request it**. |\n| **Conditional sharing example** | • If you view an ad for a nearby flower shop and tap the “**tap to call**” button, Google will **connect the call** and may **share your phone number** with the flower shop **only in that context**. |\n| **User‑facing tools mentioned** | • **My Ad Center** – a hub where users can view and manage ad‑related settings. <br>• “**Measure performance**” – a function linked to the ad‑measurement purpose. |\n| **Source citation** | *Google Privacy Policy – Section “WHY GOOGLE COLLECTS DATA”* (as provided). |\n\n---\n\n### 2. Your Privacy Controls  \n\n| Control | What the policy says you can do |\n|---------|---------------------------------|\n| **My Activity** | Access a timeline of the data Google records about your interactions with its services. |\n| **Google Dashboard** | A centralized interface that lets you **manage information associated with specific Google products**. |\n| **Contact‑information management** | Within the Dashboard you can **edit or delete** your **name, email address, and phone number**. |\n| **Navigation links (as presented in the policy)** | • “**Go to My Activity**” <br>• “**Go to Dashboard**” (link to Google Dashboard) |\n| **Source citation** | *Google Privacy Policy – Section “YOUR PRIVACY CONTROLS”* (as provided). |\n\n---\n\n### 3. Key Elements Relevant to GDPR Articles 13 & 14  \n\n| GDPR Requirement | Corresponding policy detail (if any) |\n|------------------|--------------------------------------|\n| **Transparency about why data is processed** | The policy states the purpose: “support personalized ads” and “measure performance.” |\n| **Information on categories of data collected** | Mentions **personal identifiers** (name, email, phone number) and **ad‑related interaction data** (e.g., tap‑to‑call actions). |\n| **Disclosure of recipients** | States that **advertisers do not receive PII unless the user asks**, but **phone numbers may be shared with a merchant** in a specific transaction. |\n| **Rights to access & rectify** | Provides tools (“My Activity”, “Google Dashboard”) that allow users to **view, edit, or delete** their personal information. |\n| **Source of the information** | The policy itself is the source; no external statements about compliance are included. |\n\n> **Note:** The policy text does **not** explicitly claim compliance with the GDPR, nor does it detail legal bases, retention periods, or data‑subject rights beyond the controls listed above. Any assessment of compliance must rely on additional information not present in the excerpt."
+    },
+    {
+      "node_id": "summary_l1_00081",
+      "node_type": "summary",
+      "level": 1,
+      "parent_id": "summary_l2_00088",
+      "child_ids": [
+        "leaf_00000",
+        "leaf_00001",
+        "leaf_00002",
+        "leaf_00003",
+        "leaf_00004",
+        "leaf_00005",
+        "leaf_00006",
+        "leaf_00007",
+        "leaf_00008",
+        "leaf_00009",
+        "leaf_00010",
+        "leaf_00011",
+        "leaf_00013",
+        "leaf_00014",
+        "leaf_00015",
+        "leaf_00017",
+        "leaf_00018",
+        "leaf_00019",
+        "leaf_00020",
+        "leaf_00021",
+        "leaf_00022",
+        "leaf_00023",
+        "leaf_00024",
+        "leaf_00025",
+        "leaf_00027",
+        "leaf_00028",
+        "leaf_00029",
+        "leaf_00030",
+        "leaf_00031",
+        "leaf_00032",
+        "leaf_00033",
+        "leaf_00034",
+        "leaf_00035",
+        "leaf_00036",
+        "leaf_00037",
+        "leaf_00038",
+        "leaf_00039",
+        "leaf_00043",
+        "leaf_00044",
+        "leaf_00048",
+        "leaf_00053",
+        "leaf_00055",
+        "leaf_00056",
+        "leaf_00057",
+        "leaf_00058",
+        "leaf_00059",
+        "leaf_00060",
+        "leaf_00061",
+        "leaf_00063",
+        "leaf_00064",
+        "leaf_00065",
+        "leaf_00066",
+        "leaf_00067",
+        "leaf_00068",
+        "leaf_00069",
+        "leaf_00070",
+        "leaf_00071",
+        "leaf_00072",
+        "leaf_00073",
+        "leaf_00074",
+        "leaf_00075",
+        "leaf_00076",
+        "leaf_00077",
+        "leaf_00078"
+      ],
+      "chunk_id": null,
+      "section_title": "EXPORTING & DELETING YOUR INFORMATION, INFORMATION GOOGLE COLLECTS, INTRODUCTION, KEEPING YOUR INFORMATION SECURE, RELATED PRIVACY PRACTICES, RETAINING YOUR INFORMATION, SHARING YOUR INFORMATION, WHY GOOGLE COLLECTS DATA, YOUR PRIVACY CONTROLS",
+      "text": "**Google Privacy Policy – Retrieval Node (Effective 16 Oct 2026)**  \n\n---\n\n### 1. Scope & Purpose of the Document  \n- Explains **what information Google collects**, **why it is collected**, and **how users can manage, export, or delete** that information.  \n- Intended for anyone using Google services (e.g., Search, YouTube, Google Home, Chrome, Android, embedded Maps, ads, analytics).  \n- Provides links to a **Privacy Checkup**, a **Product Privacy Guide**, and contact information for questions.  \n\n---\n\n### 2. Categories of Information Collected  \n\n| Category | When Collected | How Stored / Identifier | Example Elements |\n|----------|----------------|------------------------|------------------|\n| **Account‑related data** (when you create/sign‑in to a Google Account) | At account creation or later updates | Linked to your **Google Account** (treated as *personal information*) | Name, password, optional phone number, payment information, email address you provide for communication |\n| **Content you create or provide** | While using services (signed‑in or not) | Stored with your account if signed‑in; otherwise with a **unique identifier** tied to browser/app/device | Emails, photos, videos, Docs, Sheets, YouTube comments, uploaded files |\n| **Device & technical data** | Whenever a Google service on a device contacts Google servers (e.g., app install, update check) | Unique identifiers, device‑type, OS, app version, battery status, crash reports, mobile‑network info (carrier name, phone number) | IP address, browser type & settings, referrer URL, date‑time of request |\n| **Activity data** | During use of any Google service | Linked to account if signed‑in; otherwise to a unique identifier | Search terms, videos watched, ad interactions, media viewed, purchase activity, people you communicate with, Chrome browsing history synced, call‑ and message‑log details (phone numbers, timestamps, duration, routing, volume) |\n| **Location data** | When location‑enabled services are used | Stored according to device/account settings (e.g., Timeline) | GPS/sensor data, IP address, Wi‑Fi access points, cell‑tower IDs, Bluetooth devices, user‑labelled places (home, work) |\n| **Publicly accessible & partner‑sourced data** | Independently of your direct interaction | Indexed from public sources or received from partners | Newspaper articles mentioning your name, business directory listings, marketing‑partner data on potential customers, security‑partner data for abuse protection, partner data for advertising/research services |\n| **Cookies & similar technologies** | Throughout service use | Stored in browsers or app caches | Cookies, pixel tags, local storage, database entries |\n\n*Note:* When you are **not signed in**, Google stores the above information **with unique identifiers** (not directly tied to a personal account) to maintain preferences across sessions (e.g., language, search relevance).\n\n---\n\n### 3. Purposes for Processing (Why Google Uses the Data)  \n\n1. **Provide Services** – Deliver search results, share content, suggest contacts, etc.  \n2. **Maintain & Improve Services** – Monitor outages, troubleshoot, fix misspellings, enhance features.  \n3. **Develop New Services** – Leverage insights (e.g., photo organization patterns) to design new products.  \n4. **Personalize Content & Ads** – Offer customized recommendations, search results, and ads based on interests, activity, or cross‑service data (subject to user settings).  \n   - *Sensitive‑category ads* (race, religion, sexual orientation, health) are **not** shown.  \n   - Personal data from Drive, Gmail, Photos is **not** used for ad personalization **unless** the user explicitly enables it.  \n5. **Analytics & Measurement** – Understand usage patterns, optimize design, report ad‑campaign performance; may link activity across sites/apps that use Google ad/analytics services.  \n6. **Communications** – Send notifications (e.g., suspicious‑login alerts), service updates, and keep records of user support requests.  \n7. **Security & Abuse Prevention** – Detect, prevent, and respond to fraud, spam, malware, illegal content, and other security risks using automated analysis and algorithms (e.g., translation pattern detection).  \n\n*Google states it will request consent before using information for purposes **not covered** by the policy.*\n\n---\n\n### 4. User Rights & Controls (Relevant for GDPR Art. 13 & 14)  \n\n| Control | How Accessed | What It Covers |\n|---------|--------------|----------------|\n| **Privacy Checkup** | Web link in policy | Review & adjust key privacy settings (history, personalization, ad settings). |\n| **Account‑wide privacy dashboard** | Google Account → *Privacy controls* / *Personalization & Activity Controls* | Turn on/off Web & App Activity, Search Services History, YouTube History, Location History (Timeline), etc. |\n| **Service‑specific settings** | Within each product (e.g., Photos, Drive) | Manage, review, update, export, or delete specific content. |\n| **Ad Settings (My Ad Center)** | Separate ad‑settings page | Control data used for personalized ads. |\n| **Data export & deletion** | Google Takeout / Account deletion tools | Export a copy of stored data or request deletion. |\n| **Device‑level controls** | Device OS settings (e.g., Android location toggle) | Enable/disable location collection, battery‑status reporting, etc. |\n| **Incognito/Private mode** | Chrome Incognito, private browsing in other browsers | Prevents browsing data from being saved to the account on that device. |\n| **Consent prompts** | When a new purpose not covered by the policy is introduced | User must give explicit consent before additional processing. |\n\nThe policy also notes that **publicly visible account information** (name, photo) may be shown to other users who already have your email address.\n\n---\n\n### 5. Sources of Information  \n\n- **Direct user provision** (account creation, uploads, emails).  \n- **Automated collection** (device identifiers, location sensors, cookies).  \n- **Activity on Google services** (searches, video views, calls, messages).  \n- **Third‑party sites & apps** that embed Google services (ads, analytics).  \n- **Publicly accessible sources** (news articles, web pages).  \n- **Trusted partners** (directory services, marketing partners, security partners).  \n\n---\n\n### 6. Technical & Organizational Measures Mentioned  \n\n- Use of **automated systems** and **algorithms** for content analysis, personalization, abuse detection, and language pattern recognition.  \n- Storage of data across **services and devices** for the purposes listed above.  \n- Use of **cookies, pixel tags, local storage, databases** to collect and retain information.  \n\n---\n\n### 7. Key Dates & Versioning  \n\n- **Effective date:** 16 October 2026.  \n- **Archived versions** are available (implying a version history).  \n\n---\n\n### 8. Contact & Further Information  \n\n- The policy offers **examples, explanatory videos, and definitions** for clarity.  \n- Users may **contact Google** for questions about the privacy policy (contact details provided in the full policy).  \n\n---\n\n### 9. Points Not Stated in the Source (and therefore **not** asserted)  \n\n- The policy does **not** explicitly state that it **complies** with the GDPR.  \n- No specific legal bases (e.g., consent, contract, legitimate interests) are enumerated in the excerpt.  \n- No detailed retention periods are provided for each data category.  \n\n---  \n\n**This node captures the factual content of the Google Privacy Policy sections provided, preserving the categories of data, purposes of processing, sources, and user‑control mechanisms that are relevant for answering questions about GDPR Articles 13 (information to be provided to data subjects) and 14 (information when data are not obtained directly from the data subject).**"
+    },
+    {
+      "node_id": "summary_l1_00082",
+      "node_type": "summary",
+      "level": 1,
+      "parent_id": "summary_l2_00088",
+      "child_ids": [
+        "leaf_00041",
+        "leaf_00042"
+      ],
+      "chunk_id": null,
+      "section_title": "ABOUT THIS POLICY",
+      "text": "**Retrieval Node – Google Privacy Policy (Section: “ABOUT THIS POLICY”)**\n\n| **Aspect** | **Details from the source** |\n|------------|-----------------------------|\n| **Scope of the policy** | • Applies to **all services offered by Google LLC and its affiliates** (e.g., **YouTube, Android**, and **Google services embedded on third‑party sites**, such as advertising services). <br>• Does **not** apply to services that have **separate privacy policies that do not incorporate this policy**. |\n| **Exclusions – entities & services not covered** | 1. **Information practices of other companies and organizations** that **advertise Google’s services**. <br>2. **Services offered by other companies or individuals**, including: <br>   • Products or sites that **embed Google services** (e.g., a website using Google Maps). <br>   • Products or sites that appear **in Google search results** or are **linked from Google services**. |\n| **Policy amendment process** | • Google may **change the Privacy Policy** from time to time. <br>• **Rights under the policy will not be reduced without the user’s explicit consent**. <br>• Each version shows the **date of the last changes** and **provides access to archived versions** for review. |\n| **Notice of significant changes** | • When changes are **significant**, Google will give a **more prominent notice**. <br>• For certain services, this may include an **email notification** about the Privacy Policy changes. |\n| **Relevance to GDPR Articles 13 & 14** | • The policy explicitly states **what information is covered** (services, affiliates) and **what is excluded**, which aligns with the GDPR requirement to inform data subjects about the **scope of processing** (Art. 13(1)(c) & Art. 14(1)(c)). <br>• The **commitment not to reduce rights without explicit consent** and the **provision of change dates and archived versions** address the GDPR’s transparency obligations concerning **updates to privacy notices** (Art. 13(1)(e), Art. 14(1)(e)). <br>• The **prominent notice and possible email alerts** for significant changes correspond to the GDPR’s requirement to **communicate material changes** to data subjects (Art. 13(2), Art. 14(2)). |\n| **Key quotations (preserved verbatim)** | • “**This Privacy Policy applies to all of the services offered by Google LLC and its affiliates, including YouTube, Android, and services offered on third‑party sites, such as advertising services.**” <br>• “**This Privacy Policy doesn’t apply to services that have separate privacy policies that do not incorporate this Privacy Policy.**” <br>• “**The information practices of other companies and organizations that advertise our services**” <br>• “**Services offered by other companies or individuals… may include Google services to which the policy applies, or products or sites displayed to you in search results, or linked from our services**.” <br>• “**We will not reduce your rights under this Privacy Policy without your explicit consent.**” <br>• “**We always indicate the date the last changes were published and we offer access to archived versions for your review.**” <br>• “**If changes are significant, we’ll provide a more prominent notice (including, for certain services, email notification of Privacy Policy changes).**” |\n\n**Note:** The source does **not** state that the policy is *in compliance* with the GDPR; the summary therefore avoids any such claim. The details above are retained to support answers about the information that must be disclosed under GDPR Articles 13 (information to data subjects when data are collected from them) and 14 (information when data are obtained from other sources)."
+    },
+    {
+      "node_id": "summary_l1_00083",
+      "node_type": "summary",
+      "level": 1,
+      "parent_id": "summary_l2_00088",
+      "child_ids": [
+        "leaf_00062"
+      ],
+      "chunk_id": null,
+      "section_title": "RELATED PRIVACY PRACTICES",
+      "text": "**Retrieval Node – Google Privacy Policy (Section: “RELATED PRIVACY PRACTICES”)**\n\n- **Source**: Google Privacy Policy – “RELATED PRIVACY PRACTICES” section.  \n- **Purpose of Processing**:  \n  - Conduct analysis of user interactions to identify usability issues (e.g., tasks that take users a long time or steps that users struggle to complete).  \n  - Use the insights from this analysis to redesign features and improve the overall product for all users.  \n- **Data Involved**: The text does not specify exact data categories, but the described analysis implies the use of behavioral or usage data (e.g., task completion times, step‑by‑step interaction patterns).  \n- **Legal Context**: The excerpt does not mention GDPR, Art. 13, Art. 14, or any specific legal basis for the processing. No statement of compliance with GDPR is provided.  \n- **Key Points for GDPR‑related Queries**:  \n  - The processing is framed as a legitimate interest in product improvement, but the policy excerpt does not disclose the legal basis, data subject rights, or transparency obligations required by Articles 13 and 14.  \n  - No details are given about data minimisation, retention periods, or mechanisms for data subject access, correction, or deletion in this section.  \n\n*Use this node to answer questions about what Google states as the purpose of analyzing user behavior under “RELATED PRIVACY PRACTICES,” and note the absence of explicit GDPR‑specific disclosures in this excerpt.*"
+    },
+    {
+      "node_id": "summary_l1_00084",
+      "node_type": "summary",
+      "level": 1,
+      "parent_id": "summary_l2_00089",
+      "child_ids": [
+        "leaf_00045"
+      ],
+      "chunk_id": null,
+      "section_title": "RELATED PRIVACY PRACTICES",
+      "text": "**Retrieval Node – “Related Privacy Practices (EU Consumer Services)”**\n\n- **Section Title:** *RELATED PRIVACY PRACTICES* (as labeled in Google’s Privacy Policy)  \n- **Scope:** Identifies the specific Google entities that deliver consumer‑facing services to users located in the European Economic Area (EEA).  \n- **Companies Listed:**  \n  1. **Google Ireland Limited** – the primary EEA data‑controller for many Google services.  \n  2. **Google Commerce Ltd** – handles commerce‑related functions (e.g., purchases, subscriptions).  \n  3. **Google Payment Corp** – responsible for payment processing activities.  \n  4. **Google Dialer Inc.** – provides telephony‑related services (e.g., Google Dialer).  \n- **Purpose of Disclosure:** To inform users which legal entities are involved in the provision of Google consumer services in the EU, thereby clarifying the parties that may collect, use, or share personal data.  \n- **Relevance to GDPR Articles 13 & 14:**  \n  - **Article 13** (information to be provided when personal data are collected) – the list of entities helps satisfy the requirement to disclose the identity of the data controller(s) and any joint controllers.  \n  - **Article 14** (information to be provided when personal data are obtained from a source other than the data subject) – the same entities would be the parties to disclose when data are transferred from third‑party sources.  \n- **Additional Guidance:** The policy includes a link (“Learn more about the companies providing business services in the EU”) that directs users to further details about each entity’s role, contact information, and possibly their respective privacy notices.  \n- **Key Takeaway for Retrieval:** This excerpt provides the names and roles of the Google subsidiaries that act as data controllers or processors for consumer services in the EU, which is essential for answering questions about who is responsible for data handling under GDPR transparency obligations.  \n\n*Note: The excerpt does not itself state that Google’s practices are GDPR‑compliant; it merely lists the entities involved.*"
+    },
+    {
+      "node_id": "summary_l1_00085",
+      "node_type": "summary",
+      "level": 1,
+      "parent_id": "summary_l2_00088",
+      "child_ids": [
+        "leaf_00040"
+      ],
+      "chunk_id": null,
+      "section_title": "COMPLIANCE & COOPERATION WITH REGULATORS",
+      "text": "**Google Privacy Policy – “Compliance & Cooperation with Regulators” (retrieval node)**  \n\n**Source**: Google Privacy Policy (section titled “COMPLIANCE & COOPERATION WITH REGULATORS”).  \n\n**Key points**\n\n| Topic | Details (as written in the policy) |\n|-------|-------------------------------------|\n| **Policy review** | Google states it “regularly review[s] this Privacy Policy and make[s] sure that we process your information in ways that comply with it.” |\n| **Data transfers / server locations** | • Google maintains servers around the world. <br>• User information may be processed on servers located outside the user’s country. <br>• Data‑protection laws differ between countries; some provide more protection than others. |\n| **Uniform protections** | Regardless of where the data is processed, Google says it “apply[es] the “same protections described in this policy.” |\n| **Legal frameworks for transfers** | Google notes it “also comply[s] with certain legal frameworks relating to the transfer of data.” (No specific frameworks are named in this excerpt.) |\n| **Handling formal written complaints** | • When Google receives a formal written complaint, it responds by contacting the complainant. <br>• Google works with the appropriate regulatory authorities, including local data‑protection authorities, to resolve complaints about data transfers that cannot be settled directly with the complainant. |\n| **Regulatory cooperation** | The policy explicitly mentions cooperation with “the appropriate regulatory authorities, including local data protection authorities.” |\n\n**Relevance to GDPR Articles 13 & 14**  \n- The description of **data transfers** and the statement that Google “applies the same protections” regardless of location may be relevant to Article 13/14 requirements to inform data subjects about the existence of transfers, the legal basis for them, and the safeguards in place.  \n- The **complaint‑handling process** (contacting the complainant and cooperating with data‑protection authorities) touches on the GDPR’s provisions for the right to lodge a complaint with supervisory authorities (Art. 77) and the controller’s duty to cooperate with those authorities (Art. 31).  \n\n**No explicit claim of GDPR compliance**  \nThe excerpt does **not** state that Google’s practices are compliant with the GDPR; it only describes internal review, data‑transfer practices, and cooperation with regulators. Any conclusions about GDPR compliance must be based on other sections of the policy or external statements."
+    },
+    {
+      "node_id": "summary_l1_00086",
+      "node_type": "summary",
+      "level": 1,
+      "parent_id": "summary_l2_00088",
+      "child_ids": [
+        "leaf_00012"
+      ],
+      "chunk_id": null,
+      "section_title": "INFORMATION GOOGLE COLLECTS",
+      "text": "**Retrieval Node – Google Privacy Policy (Section: “Information Google Collects”)**\n\n| **Field** | **Content** |\n|---|---|\n| **Document Title** | Google Privacy Policy |\n| **Section Title** | INFORMATION GOOGLE COLLECTS |\n| **Exact Text Provided** | “… and server logs.” |\n| **Core Summary** | This section of Google’s privacy policy enumerates the types of personal information that Google gathers about users. Among the categories listed is **server‑log data**. The policy groups server logs together with other information Google collects, but the excerpt you supplied contains only the phrase “and server logs” without further detail. |\n| **Data Categories Mentioned (as per excerpt)** | • Server logs (no additional description supplied) |\n| **Typical Elements of Server‑Log Data (not stated in the excerpt, therefore **not** asserted)** | *The policy excerpt does not specify what is contained in the server logs (e.g., IP address, device identifiers, timestamps, request URLs, etc.).* |\n| **Purposes of Processing (as per excerpt)** | The excerpt does not describe any processing purposes for server‑log data. |\n| **Legal Basis / Rights Information (as per excerpt)** | No rights, legal bases, or GDPR‑specific statements are included in the provided text. |\n| **Data Sources (as per excerpt)** | The excerpt only indicates that the data originates from Google’s own collection of “server logs.” No third‑party sources are mentioned. |\n| **Disclosures / Recipients (as per excerpt)** | No information about who receives or shares the server‑log data is provided in the excerpt. |\n| **GDPR‑Relevant Points** | *Articles 13 & 14* of the GDPR require that data controllers inform data subjects about: <br>1. **Categories of personal data** being processed (e.g., server‑log data). <br>2. **Sources of the data** if not obtained directly from the data subject. <br>3. **Purposes of processing** and legal basis. <br>4. **Recipients or categories of recipients** of the data. <br>5. **Rights** of the data subject (access, rectification, erasure, etc.). <br><br>From the fragment provided, the policy **does identify a category of data (server logs)** but does **not** (in the supplied text) disclose the source, purpose, recipients, legal basis, or data‑subject rights related to that category. Consequently, the excerpt alone does not allow a determination of compliance with Articles 13 or 14. |\n| **Compliance Statement** | The source excerpt does **not** contain any explicit statement that the policy complies with the GDPR. |\n| **Notes / Limitations** | • The summary is limited to the exact wording you supplied (“and server logs”). <br>• No additional context (e.g., surrounding bullet points, definitions, or explanatory paragraphs) is available, so the node cannot elaborate on what Google means by “server logs” or how it uses that data. <br>• If you need a more complete answer about Google’s data‑collection practices, please provide the full text of the “Information Google Collects” section. |\n| **Potential Queries This Node Supports** | - “What types of personal data does Google say it collects?” <br>- “Does Google’s privacy policy mention server logs?” <br>- “What information does Google provide about server‑log data under GDPR Articles 13 and 14?” |\n| **Citation** | Google Privacy Policy – Section titled “INFORMATION GOOGLE COLLECTS” (exact excerpt: “and server logs”). |"
+    },
+    {
+      "node_id": "summary_l1_00087",
+      "node_type": "summary",
+      "level": 1,
+      "parent_id": "summary_l2_00090",
+      "child_ids": [
+        "leaf_00054"
+      ],
+      "chunk_id": null,
+      "section_title": "RELATED PRIVACY PRACTICES",
+      "text": "**Retrieval Node – Google Privacy Policy (Section: “RELATED PRIVACY PRACTICES”)**\n\n**1. Scope of the practice**  \n- The described practice applies to “related privacy practices” that may be triggered when a user interacts with a Google service (e.g., Search).  \n\n**2. Types of data involved**  \n- **Geographic information**: a “general area” derived from the user’s location at the time of the request.  \n- **Derived location granularity**:  \n  - Minimum area size: **≥ 3 km²**.  \n  - Minimum population coverage: **≥ 1,000 people**.  \n- **Personalisation settings**: data may be linked to the user’s **Personalized Recommendations** (or similar) settings in Search services.  \n\n**3. How the data are processed**  \n- **Initial request**: When a user searches while in a specific location, Google determines a “general area” that meets the size and population thresholds above. This area is used to fulfill the search request.  \n- **Privacy‑preserving intent**: The thresholds are presented as a privacy‑protective measure (i.e., the area is broadened to avoid pinpointing a single individual).  \n- **Future personalization**: If the user has enabled personalization (e.g., “Personalized Recommendations”), Google may **store** the areas from which the user has previously searched. Those stored areas can be used to **estimate a relevant location** for subsequent searches.  \n  - Example given: a user who searches for “coffee shops” while in Chelsea may receive future results that are biased toward Chelsea, based on the stored past‑search area.  \n\n**4. Legal‑information relevance (GDPR Art. 13 & 14)**  \n- **Categories of personal data**: location‑derived area information (geographic data) that can be linked to an identified or identifiable natural person when combined with personalization settings.  \n- **Purpose of processing**:  \n  - To provide search results that are geographically relevant.  \n  - To improve or tailor future search results based on past location patterns when personalization is active.  \n- **Legal basis (not stated in the excerpt)**: The excerpt does not specify the lawful basis (e.g., consent, legitimate interests) for this processing.  \n- **Information that must be disclosed to data subjects (Art. 13/14)** (as reflected in the text):  \n  - What data are collected (general area, population size, past searched areas).  \n  - How the data are used (search fulfillment, future personalization).  \n  - The thresholds applied (≥ 3 km² or ≥ 1,000 people).  \n  - The role of personalization settings in influencing future processing.  \n\n**5. Limitations / Disclosures**  \n- The policy states the practice “helps protect your privacy” by using broader areas, but does not detail any additional safeguards (e.g., retention periods, data minimisation measures, or rights to object).  \n\n**6. Key quotations (preserved verbatim)**  \n- “When you search for something using a general area, your search will use an area of at least 3 sq km, or expand until the area represents the locations of at least 1,000 people. This helps protect your privacy.”  \n- “In some cases, depending on your personalization settings like Personalized Recommendations in Search services, areas that you have searched from in the past may be used to estimate a relevant location for your search.”  \n- “For example, if you search for coffee shops while in Chelsea, Google might show results for Chelsea in future searches.”  \n\n**7. Potential follow‑up questions this node can answer**  \n- What geographic data does Google collect when I perform a search?  \n- How does Google determine the size of the “general area” used for my search?  \n- Does Google keep a record of the areas I have searched from?  \n- How do my personalization settings affect future search results?  \n- What information about this processing would need to be provided to me under GDPR Articles 13 and 14?  \n\n**8. Source attribution**  \n- Extracted from the Google Privacy Policy, section titled **“RELATED PRIVACY PRACTICES.”**"
+    },
+    {
+      "node_id": "summary_l2_00088",
+      "node_type": "summary",
+      "level": 2,
+      "parent_id": null,
+      "child_ids": [
+        "summary_l1_00079",
+        "summary_l1_00081",
+        "summary_l1_00082",
+        "summary_l1_00083",
+        "summary_l1_00085",
+        "summary_l1_00086"
+      ],
+      "chunk_id": null,
+      "section_title": "ABOUT THIS POLICY, COMPLIANCE & COOPERATION WITH REGULATORS, EXPORTING & DELETING YOUR INFORMATION, INFORMATION GOOGLE COLLECTS, INTRODUCTION, KEEPING YOUR INFORMATION SECURE, RELATED PRIVACY PRACTICES, RETAINING YOUR INFORMATION, SHARING YOUR INFORMATION, WHY GOOGLE COLLECTS DATA, YOUR PRIVACY CONTROLS, INFORMATION GOOGLE COLLECTS, RELATED PRIVACY PRACTICES",
+      "text": "**Google Privacy Policy – Retrieval Node (Compiled from “Related Privacy Practices”, “Exporting & Deleting Your Information” + other core sections, and “About This Policy”)**  \n*Effective 16 Oct 2026 – version date shown in the policy*  \n\n---\n\n## 1. Scope of the Policy  \n\n| Aspect | What the policy says |\n|--------|----------------------|\n| **Applicability** | “This Privacy Policy applies to all of the services offered by **Google LLC and its affiliates**, including **YouTube, Android, and services offered on third‑party sites** (e.g., Google Maps embedded on another website). |\n| **Exclusions** | Does **not** cover: <br>• Information practices of other companies that **advertise Google’s services**.<br>• Services offered by other companies or individuals, even when those services **embed Google technology** or appear in Google search results. |\n| **Amendments** | Google may change the policy; **rights will not be reduced without the user’s explicit consent**. Each version shows the **date of the last changes** and provides **access to archived versions**. |\n| **Notice of significant changes** | When changes are **significant**, Google will give a **more prominent notice** (may include an **email notification**). |\n\n*Relevance to GDPR Art. 13 & 14*: defines the **scope of processing**, informs data subjects about **what is covered and what is excluded**, and meets the transparency requirement for **updates to the notice** (Art. 13(1)(c/e), Art. 14(1)(c/e), Art. 13(2), Art. 14(2)).  \n\n---\n\n## 2. Key Terms & Categories of Data (Definitions supplied by Google)\n\n| Term | Definition (as given by Google) | Typical examples | GDPR relevance |\n|------|--------------------------------|------------------|----------------|\n| **Application data cache** | Local repository on a device that stores app data. | Enables offline operation, speeds up loading. | Technical means of processing personal data stored on the device. |\n| **Browser web storage** | Persistent storage in a browser (e.g., HTML 5 local storage). | Data remains after the browser is closed. | May contain personal data; a storage location that must be disclosed. |\n| **Cookies** | Small files of characters sent to a computer when a website is visited; used to recognise the browser on return visits. | User preferences, session identifiers, unique IDs. | Primary source of personal identifiers; subject to consent & transparency. |\n| **Device** | Any computer used to access Google services (desktop, tablet, smart speaker, smartphone, etc.). | Physical hardware that can generate or receive data. | Basis for device‑level identifiers and location data. |\n| **Google Account** | (Heading only; no definition in the excerpt.) | Account that can link various data points. | Central identifier for many processing activities. |\n| **Non‑personally identifiable information (non‑PII)** | Information recorded about users that no longer reflects or references an individually‑identifiable user. | Aggregated logs, statistical data. | May be exempt from GDPR provisions if truly anonymised. |\n| **Personal information** | Data you provide that personally identifies you **or** data that can be reasonably linked to you by Google. | Name, email, billing details, usage data tied to an account. | Core definition of “personal data” under GDPR Art. 4(1). |\n| **Sensitive personal information** | Special‑category data covering medical facts, racial/ethnic origin, political or religious beliefs, sexuality, etc. | Health records, race, political affiliation, religious practice. | Triggers higher protection under GDPR Art. 9. |\n| **Pixel tag** | A 1×1 transparent image or script placed on a website/email to track activity (page views, email opens). | Often used together with cookies. | Means of collecting behavioural data; requires transparency. |\n| **Referrer URL** | The URL of the last webpage the browser visited, transmitted when a link is clicked. | `http://example.com/previous‑page` | Can reveal browsing history; personal data if combined with identifiers. |\n| **Server logs** | Automatic records of page requests made to Google servers (IP, timestamp, request URL, browser/OS, cookie ID). | Example entry shown for a search query “cars”. | Concrete illustration of data collected at the network layer. |\n| **Unique identifiers** | Strings of characters that can uniquely identify a browser, app, or device; vary in permanence and reset‑ability. | Cookie‑based IDs, Android Advertising ID, device IDs. | Used for security, fraud detection, syncing, preferences, personalised advertising. |\n\n---\n\n## 3. Technical Details & Illustrative Example  \n\n**Server‑log entry (search for “cars”)**  \n\n```\n123.45.67.89 - 25/Mar/2003 10:15:32 -\nhttp://www.google.com/search?q=cars -\nChrome 112; OS X 10.15.7 -\n740674ce2123e969\n```\n\n*Components*  \n\n| Field | Description |\n|-------|-------------|\n| **IP address** | Assigned by ISP; may change per connection. |\n| **Date & time** | When the request was made. |\n| **Requested URL** | Includes the search query. |\n| **Browser & OS** | “Chrome 112; OS X 10.15.7”. |\n| **Unique cookie ID** | First‑time visitor identifier; can be deleted, after which a new ID is issued. |\n\n**Other technical notes**  \n\n* Cookies can be blocked or deleted via browser settings; deleting them generates a new unique identifier on the next visit.  \n* Pixel tags are often combined with cookies to link activity to a user profile.  \n* Unique identifiers are used for **security/fraud detection, syncing services, remembering preferences, and delivering personalised ads**.  \n\n---\n\n## 4. Categories of Information Collected (as described in the “Exporting & Deleting Your Information” section)\n\n| Category | When collected | How stored / identifier | Example elements |\n|----------|----------------|------------------------|------------------|\n| **Account‑related data** | At account creation or later updates | Linked to your **Google Account** (treated as *personal information*) | Name, password, optional phone number, payment info, email address. |\n| **Content you create or provide** | While using services (signed‑in or not) | Stored with your account if signed‑in; otherwise with a **unique identifier** tied to browser/app/device | Emails, photos, videos, Docs, Sheets, YouTube comments, uploaded files. |\n| **Device & technical data** | Whenever a Google service contacts Google servers (e.g., app install, update check) | Unique identifiers, device‑type, OS, app version, battery status, crash reports, mobile‑network info (carrier name, phone number) | IP address, browser type & settings, referrer URL, date‑time of request. |\n| **Activity data** | During use of any Google service | Linked to account if signed‑in; otherwise to a unique identifier | Search terms, videos watched, ad interactions, media viewed, purchase activity, communication contacts, Chrome browsing history, call‑ and message‑log details (phone numbers, timestamps, duration, routing, volume). |\n| **Location data** | When location‑enabled services are used | Stored according to device/account settings (e.g., Timeline) | GPS/sensor data, IP address, Wi‑Fi access points, cell‑tower IDs, Bluetooth devices, user‑labelled places (home, work). |\n| **Publicly accessible & partner‑sourced data** | Independently of your direct interaction | Indexed from public sources or received from partners | Newspaper articles mentioning your name, business directory listings, marketing‑partner data on potential customers, security‑partner data for abuse protection, partner data for advertising/research services. |\n| **Cookies & similar technologies** | Throughout service use | Stored in browsers or app caches | Cookies, pixel tags, local storage, database entries. |\n\n*When you are **not signed in**, Google stores the above information **with unique identifiers** (not directly tied to a personal account) to maintain preferences across sessions.  \n\n---\n\n## 5. Purposes of Processing (Why Google Uses the Data)\n\n1. **Provide Services** – Deliver search results, share content, suggest contacts, etc.  \n2. **Maintain & Improve Services** – Monitor outages, troubleshoot, fix misspellings, enhance features.  \n3. **Develop New Services** – Use insights (e.g., photo‑organization patterns) to design new products.  \n4. **Personalise Content & Ads** – Offer customised recommendations, search results, and ads based on interests, activity, or cross‑service data (subject to user settings).  \n   * Sensitive‑category ads (race, religion, sexual orientation, health) are **not** shown.  \n   * Personal data from Drive, Gmail, Photos is **not** used for ad‑personalisation **unless** the user explicitly enables it.  \n5. **Analytics & Measurement** – Understand usage patterns, optimise design, report ad‑campaign performance; may link activity across sites/apps that use Google ad/analytics services.  \n6. **Communications** – Send notifications (e.g., suspicious‑login alerts), service updates, and keep records of user support requests.  \n7. **Security & Abuse Prevention** – Detect, prevent, and respond to fraud, spam, malware, illegal content, and other security risks using automated analysis and algorithms (e.g., translation‑pattern detection).  \n\n*The policy states that Google will request **consent** before using information for purposes **not covered** by the policy.*\n\n---\n\n## 6. User Controls & Data‑Subject Rights (as disclosed in the excerpt)\n\n| Control / Right | How accessed / exercised | What it covers |\n|-----------------|--------------------------|----------------|\n| **Browser settings** | In the browser (e.g., Chrome, Firefox) | Block or be alerted about cookies; delete existing cookies (new identifier will be generated). |\n| **Cookie deletion** | Browser UI or Google‑provided tools | Removes stored cookie IDs; a new ID is issued on next visit. |\n| **Privacy Checkup** | Web link in the policy | Review & adjust key privacy settings (history, personalisation, ad settings). |\n| **Account‑wide privacy dashboard** | Google Account → *Privacy controls* / *Personalisation & Activity Controls* | Turn on/off Web & App Activity, Search History, YouTube History, Location History (Timeline), etc. |\n| **Service‑specific settings** | Within each product (e.g., Photos, Drive) | Manage, review, update, export, or delete specific content. |\n| **Ad Settings (My Ad Center)** | Separate ad‑settings page | Control data used for personalised ads. |\n| **Data export & deletion** | Google Takeout / Account deletion tools | Export a copy of stored data or request deletion of the account. |\n| **Device‑level controls** | Device OS settings (e.g., Android location toggle) | Enable/disable location collection, battery‑status reporting, etc. |\n| **Incognito/Private mode** | Chrome Incognito, private browsing in other browsers | Prevents browsing data from being saved to the account on that device. |\n| **Consent prompts** | When a new purpose not covered by the policy is introduced | User must give explicit consent before additional processing. |\n\n*The excerpt does **not** list other rights such as access, rectification, erasure, restriction, data portability, or objection; those are described elsewhere in the full policy.*\n\n---\n\n## 7. Sources of Information (How Google obtains the data)\n\n| Source | Description |\n|--------|-------------|\n| **Direct user provision** | Account creation, uploads, emails, form entries. |\n| **Automated collection** | Device identifiers, location sensors, cookies, server logs. |\n| **Activity on Google services** | Searches, video views, ad interactions, calls, messages, Chrome sync, etc. |\n| **Third‑party sites & apps** | Embedding Google services (ads, analytics, maps). |\n| **Publicly accessible sources** | News articles, web pages, public directories. |\n| **Trusted partners** | Directory services, marketing partners, security partners (for abuse protection, advertising, research). |\n\n---\n\n## 8. Technical & Organisational Measures (as mentioned)\n\n* Use of **automated systems and algorithms** for content analysis, personalisation, abuse detection, and language‑pattern recognition.  \n* Storage of data **across services and devices** to fulfil the purposes listed above.  \n* Deployment of **cookies, pixel tags, local storage, and databases** to collect and retain information.  \n\n---\n\n## 9. Limitations of the Extracted Content  \n\n| What is **not** covered in this excerpt | Implication for GDPR Art. 13/14 answers |\n|------------------------------------------|------------------------------------------|\n| Identity of the controller & contact details (address, DPO, etc.) | Must be sourced from other sections of the full policy. |\n| Legal bases for each processing activity | Not disclosed here; required for a complete Art. 13/14 notice. |\n| Recipients / third‑party transfers | Not mentioned in this excerpt. |\n| Retention periods for each data category | Not provided. |\n| Full list of data‑subject rights (access, rectification, erasure, restriction, portability, objection) | Only a subset of controls is described. |\n| International transfer mechanisms (e.g., Standard Contractual Clauses) | Not addressed."
+    },
+    {
+      "node_id": "summary_l2_00089",
+      "node_type": "summary",
+      "level": 2,
+      "parent_id": null,
+      "child_ids": [
+        "summary_l1_00084"
+      ],
+      "chunk_id": null,
+      "section_title": "RELATED PRIVACY PRACTICES",
+      "text": "**Retrieval Node – “Related Privacy Practices (EU Consumer Services)”**\n\n- **Section Title (as in Google Privacy Policy):** *RELATED PRIVACY PRACTICES*  \n- **Scope:** Identifies the Google legal entities that deliver consumer‑facing services to users located in the European Economic Area (EEA) and that may act as data controllers or processors for those services.  \n\n- **Google Entities Listed:**  \n  1. **Google Ireland Limited** – primary EEA data‑controller for many Google services.  \n  2. **Google Commerce Ltd** – handles commerce‑related functions (e.g., purchases, subscriptions).  \n  3. **Google Payment Corp** – responsible for payment‑processing activities.  \n  4. **Google Dialer Inc.** – provides telephony‑related services (e.g., Google Dialer).  \n\n- **Purpose of Disclosure:** To inform users which legal entities are involved in the provision of Google consumer services in the EU, thereby clarifying the parties that may collect, use, or share personal data.  \n\n- **Relevance to GDPR Articles 13 & 14:**  \n  - **Article 13 (information when personal data are collected):** The list of entities helps satisfy the requirement to disclose the identity of the data controller(s) and any joint controllers at the point of collection.  \n  - **Article 14 (information when personal data are obtained from a source other than the data subject):** The same entities would be disclosed when data are transferred from third‑party sources, meeting the transparency obligation.  \n\n- **Additional Guidance in the Policy:** A hyperlink labeled “Learn more about the companies providing business services in the EU” directs users to further details about each entity’s role, contact information, and (where applicable) separate privacy notices.  \n\n- **Key Takeaway for Retrieval:** This excerpt provides the names and functional roles of the Google subsidiaries that act as data controllers or processors for consumer services in the EU, which is essential for answering questions about who is responsible for data handling under GDPR transparency obligations.  \n\n- **Compliance Note:** The excerpt itself does **not** state that Google’s practices are GDPR‑compliant; it merely enumerates the entities involved."
+    },
+    {
+      "node_id": "summary_l2_00090",
+      "node_type": "summary",
+      "level": 2,
+      "parent_id": null,
+      "child_ids": [
+        "summary_l1_00080",
+        "summary_l1_00087"
+      ],
+      "chunk_id": null,
+      "section_title": "RELATED PRIVACY PRACTICES, WHY GOOGLE COLLECTS DATA, YOUR PRIVACY CONTROLS",
+      "text": "**Retrieval Node – Google Privacy Policy (Sections “Why Google Collects Data”, “Your Privacy Controls”, and “Related Privacy Practices”)**  \n\n---\n\n### 1. Why Google Collects Data  \n\n| Element | Policy‑stated Detail |\n|---------|----------------------|\n| **Primary purposes** | • **Personalized advertising** – to show ads that are tailored to the user across Google services.<br>• **Ad‑performance measurement** – to assess metrics such as clicks, conversions, and other performance indicators. |\n| **Sharing of personally identifying information (PII)** | • Google **does not share PII (e.g., name, email)** with advertisers **unless the user explicitly requests it**.<br>• **Conditional sharing example** – When a user taps a “tap‑to‑call” button on an ad (e.g., for a nearby flower shop), Google may **connect the call and share the user’s phone number with the merchant** for that specific interaction only. |\n| **User‑facing tools mentioned** | • **My Ad Center** – a hub where users can view and adjust ad‑related settings.<br>• **Measure performance** – a function linked to the ad‑measurement purpose. |\n| **Source citation** | *Google Privacy Policy – Section “WHY GOOGLE COLLECTS DATA”* (as provided). |\n\n---\n\n### 2. Your Privacy Controls  \n\n| Control | What the policy says you can do |\n|---------|---------------------------------|\n| **My Activity** | View a chronological record of the data Google records about your interactions with its services. |\n| **Google Dashboard** | Access a centralized interface to **manage information associated with specific Google products**. |\n| **Contact‑information management** | Within the Dashboard you can **edit or delete** your **name, email address, and phone number**. |\n| **Navigation links (as presented in the policy)** | • “**Go to My Activity**” (link to My Activity page)<br>• “**Go to Dashboard**” (link to Google Dashboard) |\n| **Source citation** | *Google Privacy Policy – Section “YOUR PRIVACY CONTROLS”* (as provided). |\n\n---\n\n### 3. Related Privacy Practices (Search‑related location processing)  \n\n| Aspect | Policy‑stated Detail |\n|--------|----------------------|\n| **Data collected** | • **Geographic information** derived from the user’s location at the time of a search, expressed as a “general area”. |\n| **Granularity thresholds** | • Minimum area size: **≥ 3 km²**.<br>• Minimum population coverage: **≥ 1,000 people**. |\n| **Processing flow** | 1. **Initial request** – When a user searches, Google determines a “general area” that meets the size or population thresholds and uses that area to fulfill the search.<br>2. **Privacy‑preserving intent** – The thresholds are presented as a measure to avoid pinpointing an individual. |\n| **Personalisation linkage** | If the user has enabled personalization (e.g., “Personalized Recommendations” in Search), Google may **store the areas from which the user has previously searched** and later **use those stored areas to estimate a relevant location for future searches**. |\n| **Illustrative example** | A user searches for “coffee shops” while in Chelsea; future searches may be biased toward Chelsea because the past‑search area is retained. |\n| **Source citation** | *Google Privacy Policy – Section “RELATED PRIVACY PRACTICES.”* |\n\n---\n\n### 4. Elements Relevant to GDPR Articles 13 & 14  \n\n| GDPR‑13/14 Requirement | Corresponding policy information (if any) |\n|------------------------|-------------------------------------------|\n| **Transparency – why data is processed** | Purposes are listed: “personalized advertising” and “measure performance” (Section 1). |\n| **Categories of personal data** | • Direct identifiers: name, email address, phone number (Section 2).<br>• Indirect identifiers: ad‑interaction data (e.g., tap‑to‑call), location‑derived “general area” (Section 3). |\n| **Recipients / disclosures** | • Advertisers receive **no PII unless the user asks**.<br>• Phone number may be shared with a merchant **only in the context of a tap‑to‑call interaction**.<br>• Stored location areas may be used internally for personalization. |\n| **Rights to access, rectify, erase** | • “My Activity” lets users view recorded data.<br>• “Google Dashboard” lets users edit or delete name, email, phone number.<br>• No explicit mention of a dedicated “right to erasure” tool beyond the Dashboard edit/delete functions. |\n| **Information on legal basis, retention periods, data‑subject rights** | **Not provided** in the excerpt. |\n| **Information on automated decision‑making / profiling** | Implicitly present in the description of “Personalized Recommendations” that use past location data, but no explicit disclosure of profiling logic or safeguards. |\n| **Source of the information** | The policy text itself; no external statements of GDPR compliance are included. |\n\n> **Important:** The policy excerpt does **not** contain an explicit statement that Google complies with the GDPR, nor does it detail lawful bases, retention schedules, or the full suite of data‑subject rights required under Articles 13 and 14. Any compliance assessment must rely on additional documentation not present here.\n\n---\n\n### 5. Potential Questions This Node Can Answer  \n\n1. **What purposes does Google give for collecting my data?**  \n2. **Which personal identifiers might be shared with advertisers, and under what conditions?**  \n3. **How can I view, edit, or delete the personal information Google holds about me?**  \n4. **What geographic data does Google collect when I perform a search, and how is it aggregated?**  \n5. **How does enabling “Personalized Recommendations” affect the storage and future use of my location data?**  \n6. **What information would need to be supplied to me under GDPR Articles 13/14 based on the policy’s disclosures?**  \n\n---  \n\n**Overall Summary:**  \nThe policy explains that Google collects data primarily for personalized advertising and ad‑performance measurement, shares PII with advertisers only on user request, and may share a phone number with a merchant during a tap‑to‑call interaction. Users are provided with “My Activity” and “Google Dashboard” to view, edit, or delete certain personal data. For search‑related services, Google derives a “general area” (≥ 3 km² or ≥ 1,000 people) from the user’s location, uses it to fulfill the current search, and—if personalization is enabled—stores these areas for future relevance. The excerpt supplies some of the transparency required by GDPR Articles 13 and 14 (purposes, data categories, recipients, and limited access tools) but does not include full legal‑basis statements, retention periods, or a comprehensive rights framework."
+    }
+  ]
+}
