@@ -7,10 +7,19 @@ import os
 import requests
 from typing import Any, Dict
 
-BASE_URL = os.getenv(
-    "STREAMLIT_BACKEND_URL",
-    "http://localhost:8000",
-).rstrip("/")
+def _backend_url() -> str:
+    """Read the backend URL from environment or Streamlit Cloud secrets."""
+    value = os.getenv("STREAMLIT_BACKEND_URL", "")
+    if not value:
+        try:
+            import streamlit as st
+            value = st.secrets.get("STREAMLIT_BACKEND_URL", "")
+        except Exception:
+            value = ""
+    return (value or "http://localhost:8000").rstrip("/")
+
+
+BASE_URL = _backend_url()
 
 def _post(endpoint: str, payload: Dict[str, Any]) -> Dict[str, Any]:
     """POST JSON payload to FastAPI endpoint and return parsed JSON.

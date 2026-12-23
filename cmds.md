@@ -40,3 +40,10 @@ LIMIT 150;
 
 
 Use this to explore the complete graph, including structural relationships.
+
+
+
+-----
+
+streamlit run streamlit/app.py
+uvicorn api.main:app --host 0.0.0.0 --port 8000 --reload

@@ -1,290 +1,380 @@
-# RegGuard – Automated GDPR Compliance Analysis via Multi-Architecture RAG
 
-RegGuard is an end-to-end compliance auditing system that evaluates corporate privacy policies against European Union General Data Protection Regulation (**GDPR**) requirements (specifically Articles 13 & 14).
+# RegGuard
+### Comparative RAG Architectures for Automated Regulatory Compliance Analysis
 
-It benchmarks and deploys three distinct Retrieval-Augmented Generation (**RAG**) paradigms:
-1. **Flat RAG** – Semantic dense vector retrieval over localized document chunks.
-2. **RAPTOR** – Recursive Abstractive Processing for Tree-Organized Retrieval (hierarchical clustering and recursive summarization for multi-level granularity).
-3. **GraphRAG** – Knowledge graph-guided retrieval using Neo4j to enforce regulatory ontology paths (`GDPRArticle` → `Requirement` → `PolicyChunk` ← `PolicySection`).
+RegGuard is an AI-powered regulatory compliance analysis system that evaluates corporate privacy policies against GDPR requirements using three distinct Retrieval-Augmented Generation (RAG) architectures.
 
-The project provides a **FastAPI** backend serving inference and automated evaluation pipelines, an interactive multi-page **Streamlit** dashboard with interactive visualizers (Plotly Icicle, D3/SVG tree viewer, Mermaid query tracing), and an automated LLM-as-a-Judge comparison engine powered by Groq (`openai/gpt-oss-120b`).
+Instead of relying on a single retrieval strategy, RegGuard implements and benchmarks **Flat RAG, RAPTOR, and GraphRAG** to investigate how different retrieval architectures affect evidence retrieval and compliance classification.
 
----
-
-## 🌟 Key Highlights
-
-- **Ground Truth Benchmark**: 14 curated GDPR compliance requirements across Articles 13 and 14 with gold standard labels (`Covered`, `Partial`, `Absent`) evaluated against Google's Privacy Policy.
-- **Three RAG Architectures Evaluated**:
-  - Direct baseline vector search (ChromaDB)
-  - Recursive tree summarization with 91 nodes across 3 abstraction levels (RAPTOR)
-  - Neo4j labeled property graph with cosine-similarity semantic linking (GraphRAG)
-- **Evaluation Metrics**: Complete evaluation dataset reporting Per-class Precision, Recall, Macro F1, Accuracy, and Confusion Matrices.
-- **Production-grade API**: FastAPI service providing isolated Q&A endpoints for each architecture, metadata-rich citations, health checks, and a 3-way LLM-as-a-Judge comparison endpoint (`POST /compare/query-all`).
-- **Interactive Web Interface**: Streamlit application featuring live PDF document viewers, dynamic Mermaid flowcharts, interactive Plotly Icicle and SVG tree explorers, interactive query sandboxes, and head-to-head compliance judging.
+The system combines a FastAPI backend, Neo4j knowledge graph, ChromaDB vector stores, and an interactive Streamlit dashboard to generate evidence-backed compliance assessments and compare retrieval performance.
 
 ---
 
-## 📊 Dataset & Corpus Overview
+## The Problem
 
-| Dataset Element | Source Document / Specification | Statistics / Details |
-| :--- | :--- | :--- |
-| **Regulatory Benchmark** | Regulation (EU) 2016/679 (GDPR) | 88 pages, 99 formal Articles, 173 recitals |
-| **Target Policy** | Google Privacy Policy (`google_privacy_policy_en.pdf`) | 36 pages, 11 structural sections, ~14,000 words |
-| **Policy Chunks** | Sliding window with structural metadata | **79 chunks**, character offsets, section IDs, page numbers |
-| **Audited Requirements** | GDPR Articles 13 (Direct) & 14 (Indirect) | **14 formal requirements** with gold labels & scopes |
-| **Label Distribution** | Benchmark ground truth | **Covered**: 3, **Partial**: 8, **Absent**: 3 |
+Organizations need to ensure that their privacy policies address specific regulatory obligations. Manually mapping lengthy policy documents to individual regulatory requirements is time-consuming and makes consistent auditing difficult.
 
-### 14 Audited GDPR Requirements
+RegGuard explores how different RAG architectures can automate this process.
 
-1. **GDPR13-01**: Identity and contact details of data controller (`Partial`)
-2. **GDPR13-02**: Contact details of Data Protection Officer (DPO) (`Absent`)
-3. **GDPR13-03**: Purposes of processing and legal basis for each purpose (`Partial`)
-4. **GDPR13-04**: Legitimate interests pursued by controller or third party (`Absent`)
-5. **GDPR13-05**: Recipients or categories of recipients of personal data (`Covered`)
-6. **GDPR13-06**: International transfers outside EU and safeguards (`Partial`)
-7. **GDPR13-07**: Data retention periods or criteria (`Covered`)
-8. **GDPR13-08**: Data subject rights (access, erasure, objection, etc.) (`Partial`)
-9. **GDPR13-09**: Right to withdraw consent anytime (`Partial`)
-10. **GDPR13-10**: Right to lodge a complaint with a supervisory authority (`Partial`)
-11. **GDPR13-11**: Statutory/contractual requirement & failure consequences (`Absent`)
-12. **GDPR13-12**: Meaningful information on automated decision-making/profiling (`Partial`)
-13. **GDPR14-01**: Categories of personal data obtained from third parties (`Partial`)
-14. **GDPR14-02**: Sources from which indirect personal data originate (`Covered`)
+**Given a regulatory requirement and a corporate privacy policy, RegGuard:**
+
+1. Retrieves relevant policy evidence.
+2. Maps retrieved evidence to regulatory requirements.
+3. Classifies compliance coverage as `Covered`, `Partial`, or `Absent`.
+4. Provides traceable evidence supporting the assessment.
+5. Compares the results generated by three different RAG architectures.
+
+**Current scope:** GDPR Articles 13 and 14, evaluated against Google's Privacy Policy.
+
+> RegGuard is an experimental compliance analysis and architecture benchmarking system, not a legal certification or substitute for professional legal review.
 
 ---
 
-## 🏗️ Architecture Comparison
+## Application Overview
 
-```
-+--------------------------------------------------------------------------------------------------+
-|                                        RegGuard System                                           |
-+--------------------------------------------------------------------------------------------------+
-|                                                                                                  |
-|   1. Flat RAG                2. RAPTOR                     3. GraphRAG                           |
-|   +-------------------+      +-----------------------+     +-------------------------------+     |
-|   | 79 Raw Chunks     |      | 79 Leaf Chunks        |     | GDPR Articles (99)            |     |
-|   |         |         |      |         |             |     |       | (HAS_REQUIREMENT)     |     |
-|   |  all-MiniLM-L6-v2 |      |  Agglomerative        |     | 14 Requirements               |     |
-|   |         |         |      |  Clustering + Groq    |     |       | (MATCHES - Cosine)    |     |
-|   | ChromaDB Flat     |      |  Recursive Summaries  |     | 79 Policy Chunks              |     |
-|   | Collection        |      |  (91 Total Nodes)     |     |       ^ (CONTAINS)            |     |
-|   |         |         |      |         |             |     | 11 Policy Sections            |     |
-|   | Top-k Cosine Sim  |      | Hierarchical Search   |     | Neo4j Cypher Traversal        |     |
-|   +-------------------+      +-----------------------+     +-------------------------------+     |
-|             \                           |                           /                            |
-|              \                          |                          /                             |
-|               +-------------------------+-------------------------+                              |
-|                                         |                                                        |
-|                                         v                                                        |
-|                    FastAPI Backend + Groq LLM (gpt-oss-120b)                                     |
-|                                         |                                                        |
-|                   +---------------------+---------------------+                                  |
-|                   |                                           |                                  |
-|                   v                                           v                                  |
-|     Streamlit Interactive UI                    LLM-as-a-Judge 3-Way                             |
-|     (Icicle, Tree, Chat, Mermaids)              Evaluation Engine                                |
-+--------------------------------------------------------------------------------------------------+
+<!-- Replace with your actual dashboard screenshot -->
+![RegGuard Dashboard](docs/assets/regguard-dashboard.png)
+
+*RegGuard's interactive dashboard for exploring regulatory requirements, policy evidence, and retrieval results.*
+
+---
+
+## How It Works
+
+The system follows a document-to-compliance assessment workflow:
+
+```mermaid
+flowchart TD
+    A[GDPR Regulation] --> B[Requirement Extraction]
+    C[Corporate Privacy Policy] --> D[Document Processing]
+    D --> E[Chunking and Metadata Extraction]
+    B --> F[Three Retrieval Architectures]
+    E --> F
+
+    F --> G[Flat RAG]
+    F --> H[RAPTOR]
+    F --> I[GraphRAG]
+
+    G --> J[Evidence Retrieval]
+    H --> J
+    I --> J
+
+    J --> K[LLM-based Compliance Assessment]
+    K --> L[Covered / Partial / Absent]
+    L --> M[Evidence-backed Results]
+    M --> N[Benchmark and Architecture Comparison]
 ```
 
-### 1. Flat RAG
-- **Index**: 79 chunks embedded using `sentence-transformers/all-MiniLM-L6-v2` stored in ChromaDB (`google_policy_flat_rag`).
-- **Retrieval**: Standard Top-K cosine distance retrieval.
-- **Strengths**: Low latency, lightweight, highly effective for specific factual lookups (e.g., retention definitions, cookie types).
-- **Weaknesses**: Lacks thematic or cross-section context; can miss implicit obligations distributed across multiple policy sections.
+---
 
-### 2. RAPTOR (Recursive Abstractive Processing for Tree-Organized Retrieval)
-- **Index**: Multi-level hierarchical tree structure built using Agglomerative Clustering (cosine distance thresholding) and recursive summarization with `openai/gpt-oss-120b`.
-- **Tree Composition**:
-  - **Level 0 (Leaves)**: 79 raw policy chunks.
-  - **Level 1 (Clusters)**: 9 thematic summaries.
-  - **Level 2 (Roots)**: 3 high-level synthesized summaries.
-  - **Total Index Nodes**: 91 nodes stored in ChromaDB (`google_policy_raptor`).
-- **Retrieval**: Traverses across all tree levels, retrieving granular evidence alongside higher-level synthesized summaries.
-- **Strengths**: Best overall benchmark accuracy; excels at nuanced categories (e.g., "Partial" coverage determination).
+## Technical Architecture
 
-### 3. GraphRAG (Knowledge Graph RAG with Neo4j)
-- **Graph Schema**:
-  - Nodes: `(:GDPRArticle)`, `(:Requirement)`, `(:PolicyChunk)`, `(:PolicySection)`.
-  - Relationships:
-    - `(:GDPRArticle)-[:HAS_REQUIREMENT]->(:Requirement)`
-    - `(:Requirement)-[:MATCHES {similarity, rank}]->(:PolicyChunk)`
-    - `(:PolicySection)-[:CONTAINS]->(:PolicyChunk)`
-- **Retrieval Strategy**: Dual-stage graph traversal:
-  1. Semantic requirement resolution: Computes cosine similarity between user query and all 14 GDPR requirements.
-  2. Cypher traversal: Expands along `[:MATCHES]` edges to extract top policy chunks and trace parent policy sections.
-- **Strengths**: Strict provenance, zero hallucination of legal scope, explicit regulatory audit trail, and visual Mermaid path generation.
+RegGuard separates document processing, retrieval, compliance assessment, and presentation into independent components.
+
+```mermaid
+flowchart TB
+    subgraph UI["Presentation Layer"]
+        ST[Streamlit Dashboard]
+        PDF[Document Viewers]
+        VIS[Interactive Visualizations]
+        COMP[Architecture Comparison]
+    end
+
+    subgraph API["FastAPI Backend"]
+        ROUTER[API Routers]
+        FLAT[Flat RAG Engine]
+        RAPTOR[RAPTOR Engine]
+        GRAPH[GraphRAG Engine]
+        JUDGE[LLM-as-a-Judge]
+    end
+
+    subgraph STORAGE["Retrieval and Storage"]
+        CHROMA1[(ChromaDB - Flat)]
+        CHROMA2[(ChromaDB - RAPTOR)]
+        NEO[(Neo4j Knowledge Graph)]
+        DATA[(Structured JSON and Evaluation Data)]
+    end
+
+    subgraph MODELS["AI Components"]
+        EMB[Sentence Transformers]
+        GROQ[Groq - GPT OSS 120B]
+    end
+
+    ST --> ROUTER
+    PDF --> ROUTER
+    VIS --> ROUTER
+    COMP --> ROUTER
+
+    ROUTER --> FLAT
+    ROUTER --> RAPTOR
+    ROUTER --> GRAPH
+
+    FLAT <--> CHROMA1
+    RAPTOR <--> CHROMA2
+    GRAPH <--> NEO
+
+    FLAT --> EMB
+    RAPTOR --> EMB
+    GRAPH --> EMB
+
+    FLAT --> GROQ
+    RAPTOR --> GROQ
+    GRAPH --> GROQ
+
+    FLAT --> JUDGE
+    RAPTOR --> JUDGE
+    GRAPH --> JUDGE
+
+    JUDGE --> GROQ
+    ROUTER <--> DATA
+```
+
+### Core Components
+
+| Component | Technology | Responsibility |
+|---|---|---|
+| Frontend | Streamlit | Interactive compliance dashboard |
+| Backend | FastAPI | API orchestration and inference |
+| Vector Database | ChromaDB | Dense vector retrieval |
+| Graph Database | Neo4j | Regulatory knowledge graph and relationship traversal |
+| Embeddings | Sentence Transformers | Semantic representation of requirements and policy chunks |
+| LLM | Groq - GPT OSS 120B | Summarization, compliance assessment and evaluation |
+| Visualization | Plotly, D3.js, Mermaid | Retrieval paths, hierarchical trees and evaluation results |
 
 ---
 
-## 📈 Benchmark & Evaluation Results
+## Three RAG Architectures
 
-All pipelines were tested on the identical 14 GDPR Article 13 & 14 requirement ground-truth suite using `openai/gpt-oss-120b`:
+The central engineering objective of RegGuard is to compare how different retrieval strategies perform on the same regulatory compliance task.
 
-### Pipeline Performance Summary
+### 1. Flat RAG — Dense Vector Retrieval
+
+A baseline retrieval architecture using semantic similarity to retrieve relevant policy chunks.
+
+**Implementation:**
+
+- Extracted 79 policy chunks with structural metadata.
+- Generated embeddings using `sentence-transformers/all-MiniLM-L6-v2`.
+- Stored embeddings in a persistent ChromaDB collection.
+- Retrieved relevant chunks using Top-K cosine similarity.
+
+**Strengths:**
+- Simple architecture with low retrieval overhead.
+- Effective for specific factual lookups.
+- Provides a baseline for evaluating more complex retrieval strategies.
+
+**Limitations:**
+- Treats chunks independently.
+- Can miss information distributed across multiple policy sections.
+- Limited contextual understanding of broader themes.
+
+### 2. RAPTOR — Hierarchical Retrieval
+
+RAPTOR (Recursive Abstractive Processing for Tree-Organized Retrieval) introduces hierarchical document representations to retrieve information at multiple levels of abstraction.
+
+**Implementation:**
+
+- Started with 79 leaf-level policy chunks.
+- Applied agglomerative clustering using cosine distance.
+- Generated recursive thematic summaries using GPT OSS 120B.
+- Constructed a three-level retrieval hierarchy.
+
+**Tree Composition:**
+
+| Level | Representation | Nodes |
+|---|---|---:|
+| Level 0 | Original policy chunks | 79 |
+| Level 1 | Thematic cluster summaries | 9 |
+| Level 2 | High-level summaries | 3 |
+| **Total** | | **91** |
+
+**Strengths:**
+- Retrieves information at multiple levels of granularity.
+- Connects related information across policy sections.
+- Better suited to questions requiring broader contextual understanding.
+
+**Limitations:**
+- Requires additional summarization and indexing.
+- Introduces potential information loss during abstraction.
+- More expensive to construct than a flat vector index.
+
+### 3. GraphRAG — Knowledge Graph Retrieval
+
+GraphRAG uses a Neo4j knowledge graph to explicitly represent regulatory obligations, policy sections, and their relationships.
+
+Instead of relying exclusively on document similarity, retrieval follows structured regulatory relationships.
+
+**Graph Schema:**
+
+| Node | Description |
+|---|---|
+| `GDPRArticle` | Regulatory articles |
+| `Requirement` | Individual compliance obligations |
+| `PolicyChunk` | Extracted policy evidence |
+| `PolicySection` | Original policy sections |
+
+**Relationships:**
+
+```text
+(GDPRArticle)-[:HAS_REQUIREMENT]->(Requirement)
+
+(Requirement)-[:MATCHES {
+    similarity,
+    rank
+}]->(PolicyChunk)
+
+(PolicySection)-[:CONTAINS]->(PolicyChunk)
+```
+
+**Retrieval Strategy:**
+
+1. **Semantic requirement resolution:** Compute cosine similarity between the user query and the 14 predefined GDPR requirements.
+2. **Graph traversal:** Use Cypher queries to traverse semantic `MATCHES` relationships.
+3. **Evidence retrieval:** Retrieve relevant policy chunks and their parent policy sections.
+4. **Provenance:** Preserve the relationship between the regulatory requirement and retrieved evidence.
+
+**Strengths:**
+- Explicit representation of regulatory relationships.
+- Structured retrieval with traceable evidence paths.
+- Makes regulatory and document relationships inspectable.
+- Supports graph-based retrieval visualization.
+
+---
+
+## Benchmark and Evaluation
+
+All three architectures were evaluated against a curated ground-truth dataset containing 14 GDPR requirements from Articles 13 and 14.
+
+The target document was Google's Privacy Policy.
+
+### Evaluation Dataset
+
+| Dataset Element | Details |
+|---|---|
+| Regulatory Source | Regulation (EU) 2016/679 (GDPR) |
+| Regulatory Document | 88 pages |
+| Regulatory Articles | 99 |
+| Recitals | 173 |
+| Target Policy | Google Privacy Policy |
+| Policy Document | 36 pages |
+| Policy Sections | 11 |
+| Extracted Policy Chunks | 79 |
+| Evaluated Requirements | 14 |
+| Classification Labels | Covered, Partial, Absent |
+
+**Ground-truth label distribution:**
+
+| Classification | Requirements |
+|---|---:|
+| Covered | 3 |
+| Partial | 8 |
+| Absent | 3 |
+| **Total** | **14** |
+
+### Evaluation Metrics
+
+The pipelines were evaluated using classification metrics:
+
+- Accuracy
+- Macro Precision
+- Macro Recall
+- Macro F1-score
+- Per-class Precision, Recall and F1
+- Confusion Matrices
+
+### Architecture Comparison
 
 | Metric | Flat RAG | RAPTOR | GraphRAG |
-| :--- | :---: | :---: | :---: |
-| **Evaluated Requirements** | 14 | 14 (13 parsed in strict run) | 14 |
-| **Overall Accuracy** | **64.3% – 78.6%** | **71.4% – 76.9%** | **71.4%** |
-| **Macro F1-Score** | 0.6718 | **0.7389** | **0.7556** |
-| **Macro Precision** | 0.7429 | 0.8190 | **0.8095** |
-| **Macro Recall** | 0.7222 | 0.7500 | **0.8333** |
-| **Covered F1** | 0.8000 | 0.6667 | **1.0000** |
-| **Partial F1** | 0.6154 | **0.8000** | 0.6667 |
-| **Absent F1** | 0.6000 | **0.7500** | 0.6000 |
+|---|---:|---:|---:|
+| Macro F1 | 0.6718 | 0.7389 | **0.7556** |
+| Macro Precision | 0.7429 | **0.8190** | 0.8095 |
+| Macro Recall | 0.7222 | 0.7500 | **0.8333** |
+| Partial F1 | 0.6154 | **0.8000** | 0.6667 |
+| Absent F1 | 0.6000 | **0.7500** | 0.6000 |
+| Covered F1 | 0.8000 | 0.6667 | **1.0000** |
 
-> **Key Finding**: 
-> - **RAPTOR** achieves superior performance on difficult `Partial` compliance classifications (F1: 0.80) due to thematic summarization.
-> - **GraphRAG** achieves perfect precision and recall on explicitly `Covered` provisions (F1: 1.00) and the highest Macro Recall (83.3%) through structured relationship traversal.
-> - **Flat RAG** is fastest, but tends to misclassify partial compliance as `Absent` when statements are split across different sections.
+*Note: The recorded accuracy results varied between evaluation runs. RAPTOR also had a strict evaluation run with 13 parsed requirements. The figures above represent the reported Macro F1 and per-class results; accuracy is omitted until the evaluation runs are reconciled.*
 
----
+### Key Findings
 
-## 📂 Repository Directory Structure
+- **RAPTOR:** Achieved the highest Partial-class F1 (0.80), suggesting that hierarchical summaries helped retrieve evidence distributed across different policy sections.
+- **GraphRAG:** Achieved the highest Macro F1 (0.7556) and Macro Recall (0.8333), demonstrating the value of structured regulatory relationships.
+- **Flat RAG:** Provided a simpler baseline but was more limited when compliance evidence was distributed across multiple sections.
 
-```
-major_latest/
-├── api/                           # FastAPI backend application
-│   ├── main.py                    # App entrypoint, CORS, router mounts
-│   ├── schemas.py                 # Pydantic models (QueryRequest, AnswerResponse, etc.)
-│   ├── llm.py                     # Groq LLM integration & 2-way/3-way LLM-as-a-Judge
-│   ├── utils.py                   # ChromaDB persistent collection loaders
-│   ├── visualization.py           # Visualization endpoint utilities
-│   └── routers/
-│       ├── flat.py                # Flat RAG query endpoint & Mermaid diagram
-│       ├── raptor.py              # RAPTOR query endpoint & tree traversal
-│       ├── graph.py               # GraphRAG Neo4j query endpoint & schema traversal
-│       ├── compare.py             # Head-to-head 2-way & 3-way LLM comparison
-│       ├── dashboard.py / info.py # System statistics and dataset metadata
-│       ├── docs.py                # Document section listing & search
-│       ├── static.py              # Raw JSON dataset access
-│       └── visualize.py           # D3/SVG RAPTOR tree visualization endpoint
-├── streamlit/                     # Multi-page Streamlit web application
-│   ├── app.py                     # Streamlit navigation shell & page loader
-│   ├── style.css                  # Custom styling (badges, metrics, cards)
-│   ├── utils.py                   # API client bindings
-│   ├── raptor_tree_viewer.py      # D3/HTML interactive collapsible tree viewer
-│   ├── raptor_icicle_viewer.py    # Plotly interactive Icicle hierarchy explorer
-│   └── pages/
-│       ├── dashboard.py           # Health metrics, statistics, embedded PDF viewer
-│       ├── flat_rag.py            # Flat RAG chat sandbox, metrics & query flow
-│       ├── raptor.py              # RAPTOR chat, Icicle/Tree explorer & metrics
-│       ├── graph_rag.py           # GraphRAG chat, Neo4j schema & query flow
-│       ├── compare.py             # Head-to-head 3-pipeline side-by-side comparison
-│       └── results.py             # Comprehensive benchmark analytics & error breakdowns
-├── dataset_prep/                  # Document parsing and structuring
-│   ├── extract_pdfs.py            # PDF text extraction
-│   ├── structure_documents.py     # Regex parsing for GDPR articles & policy sections
-│   ├── prepare_dataset.py         # Ground truth dataset merger & validation
-│   └── review_evidence.py         # Evidence inspection utilities
-├── flatrag/                       # Flat RAG implementation
-│   ├── build_flat_index.py        # Generates ChromaDB flat vector index
-│   └── evaluate_flat_rag.py       # Flat RAG benchmark evaluator
-├── raptor/                        # RAPTOR implementation
-│   ├── build_raptor_index.py      # Recursive clustering, summarization & indexing
-│   └── evaluate_raptor.py         # RAPTOR benchmark evaluator
-├── scripts/                       # Graph & operational automation
-│   ├── build_graph.py             # Ingests GDPR & policy chunks into Neo4j
-│   ├── match_requirements.py      # Builds semantic [:MATCHES] edges in Neo4j
-│   ├── retrieve_graph.py          # Cypher evidence retrieval script
-│   ├── evaluate_graph.py          # GraphRAG benchmark evaluation script
-│   ├── compare_pipelines.py       # Multi-pipeline statistical evaluator
-│   ├── run_all.py                 # Full preprocessing and indexing pipeline
-│   ├── reindex_all.sh             # Shell script to wipe & rebuild all vector DBs
-│   └── verify_chunks.py           # Metadata and integrity verification
-├── data/                          # Data store
-│   ├── CELEX_32016R0679_EN_TXT.pdf# Official GDPR document
-│   ├── google_privacy_policy_en.pdf# Target policy document
-│   ├── structured/                # Structured JSON articles and sections
-│   ├── processed/                 # Chunks, evaluation dataset, raptor_tree.json
-│   ├── requirements/              # GDPR 14 requirements & gold labels
-│   ├── vector_db/                 # Local ChromaDB persistent stores
-│   ├── graph_retrieval/           # Retrieved graph evidence
-│   ├── graph_evaluation/          # Graph predictions and metric logs
-│   └── results/                   # Evaluation results & pipeline comparisons
-├── requirements.txt               # Python package dependencies
-├── cmds.md                        # Helpful Neo4j Cypher and script reference
-├── ppt.md                         # Presentation slide deck outline & content
-└── README.md                      # Project documentation
-```
+### Interactive Evaluation Dashboard
+
+The Streamlit application provides:
+
+- Side-by-side responses from all three architectures.
+- LLM-as-a-Judge comparison for relevance, evidence support and completeness.
+- Per-class classification metrics.
+- Confusion matrices and error analysis.
+- Individual pipeline query sandboxes.
+- Interactive RAPTOR tree and GraphRAG retrieval visualizations.
 
 ---
 
-## 🚀 Setup & Execution Guide
+## Tech Stack
 
-### 1. Prerequisites & Environment Setup
-Ensure you have Python 3.10+ installed and a running Neo4j instance (local or Neo4j Desktop/AuraDB).
-
-```bash
-# Clone the repository and navigate into it
-cd major_latest
-
-# Create and activate a virtual environment
-python3 -m venv .venv
-source .venv/bin/activate
-
-# Install required dependencies
-pip install -r requirements.txt
-```
-
-Create a `.env` file in the project root:
-```env
-GROQ_API_KEY=your_groq_api_key_here
-NEO4J_URI=bolt://127.0.0.1:7687
-NEO4J_USERNAME=neo4j
-NEO4J_PASSWORD=your_neo4j_password
-NEO4J_DATABASE=regguardgraph
-```
-
-### 2. Knowledge Indexing & Graph Construction
-
-#### A. Build Vector Stores (Flat RAG & RAPTOR)
-```bash
-# Build Flat RAG ChromaDB collection (79 chunks)
-python flatrag/build_flat_index.py
-
-# Build RAPTOR tree & ChromaDB collection (91 nodes)
-python raptor/build_raptor_index.py
-
-# Verify chunk metadata and storage
-python scripts/verify_chunks.py --pipeline flat
-```
-
-#### B. Build Neo4j Knowledge Graph (GraphRAG)
-```bash
-# Ingest GDPR articles, requirements, sections, and policy chunks into Neo4j
-python scripts/build_graph.py
-
-# Compute embeddings and create semantic [:MATCHES] edges between requirements & chunks
-python scripts/match_requirements.py
-```
-
-### 3. Launching the Backend API
-Start the FastAPI server via Uvicorn:
-```bash
-uvicorn api.main:app --host 0.0.0.0 --port 8000 --reload
-```
-- Interactive Swagger API docs: `http://localhost:8000/docs`
-- Redoc API docs: `http://localhost:8000/redoc`
-
-### 4. Launching the Streamlit Web Application
-In a separate terminal:
-```bash
-streamlit run streamlit/app.py
-```
-Access the application at `http://localhost:8501`.
+| Category | Technologies |
+|---|---|
+| Language | Python |
+| Backend | FastAPI, Pydantic |
+| Frontend | Streamlit |
+| LLM | Groq API, GPT OSS 120B |
+| Embeddings | Sentence Transformers, all-MiniLM-L6-v2 |
+| Vector Database | ChromaDB |
+| Graph Database | Neo4j |
+| Graph Queries | Cypher |
+| Clustering | Scikit-learn, Agglomerative Clustering |
+| Visualization | Plotly, D3.js, Mermaid |
+| Data Processing | Pandas, NumPy |
+| API Server | Uvicorn |
+| Deployment | Render, Streamlit Community Cloud |
 
 ---
 
-## 🔌 API Endpoints Reference
+## Demo
 
-### Core Q&A Endpoints
-- `POST /flat/query` – Run Q&A using Flat RAG vector retrieval.
-- `POST /raptor/query` – Run Q&A using RAPTOR hierarchical tree retrieval.
-- `POST /graph/query` – Run Q&A using Neo4j Graph traversal.
-- `POST /compare/query-all` – Run all three pipelines concurrently on the same query and perform a 3-way LLM-as-a-Judge evaluation with scoring and winner determination.
+<!-- Replace with your published YouTube walkthrough -->
+[Watch the RegGuard walkthrough](YOUTUBE_LINK_PLACEHOLDER)
 
-#### Sample Request (`POST /compare/query-all`):
+The walkthrough demonstrates:
+
+1. The compliance analysis workflow.
+2. Flat RAG, RAPTOR and GraphRAG retrieval.
+3. Knowledge graph structure and evidence traversal.
+4. Side-by-side architecture comparison.
+5. Evaluation metrics and benchmark results.
+
+---
+
+## API Reference
+
+RegGuard exposes independent endpoints for querying each retrieval architecture and comparing their outputs.
+
+### Core Query Endpoints
+
+| Method | Endpoint | Description |
+|---|---|---|
+| POST | `/flat/query` | Query using Flat RAG |
+| POST | `/raptor/query` | Query using RAPTOR |
+| POST | `/graph/query` | Query using GraphRAG |
+| POST | `/compare/query-all` | Run all three pipelines and compare results |
+
+### Utility Endpoints
+
+| Method | Endpoint | Description |
+|---|---|---|
+| GET | `/health` | Backend health check |
+| GET | `/info/stats` | Dataset and corpus statistics |
+| GET | `/docs/sections` | Retrieve structured policy sections |
+| GET | `/visualize/tree` | Generate RAPTOR tree visualization |
+
+### Example Request
+
+`POST /compare/query-all`
+
 ```json
 {
   "query": "What information does Google disclose about data retention periods?",
@@ -292,101 +382,300 @@ Access the application at `http://localhost:8501`.
 }
 ```
 
-#### Sample Response:
-```json
-{
-  "flat": {
-    "answer": "Google retains data for different periods depending on what it is...",
-    "retrieved_chunks": [...],
-    "model_used": "gpt-oss-120b",
-    "pipeline": "flat"
-  },
-  "raptor": {
-    "answer": "Google outlines retention policies based on purpose, legal obligations...",
-    "retrieved_chunks": [...],
-    "model_used": "gpt-oss-120b",
-    "pipeline": "raptor"
-  },
-  "graph": {
-    "answer": "Under Article 13(2)(a), retention periods must be specified...",
-    "retrieved_chunks": [...],
-    "model_used": "openai/gpt-oss-120b",
-    "pipeline": "graph",
-    "diagram_md": "graph TD\n..."
-  },
-  "judge": {
-    "winner": "RAPTOR",
-    "reasoning": "RAPTOR provides the most comprehensive explanation integrating section-level retention criteria with specific exceptions...",
-    "flat_relevance": 5,
-    "flat_evidence_support": 4,
-    "flat_completeness": 3,
-    "raptor_relevance": 5,
-    "raptor_evidence_support": 5,
-    "raptor_completeness": 5,
-    "graph_relevance": 4,
-    "graph_evidence_support": 5,
-    "graph_completeness": 4
-  }
-}
+The response contains the outputs of all three pipelines, retrieved evidence, model metadata, and LLM-as-a-Judge comparison results.
+
+Interactive API documentation is available at:
+
+- Swagger UI: `http://localhost:8000/docs`
+- ReDoc: `http://localhost:8000/redoc`
+
+---
+
+## Repository Structure
+
+```text
+RegGuard/
+│
+├── api/
+│   ├── main.py
+│   ├── schemas.py
+│   ├── llm.py
+│   ├── utils.py
+│   ├── visualization.py
+│   └── routers/
+│       ├── flat.py
+│       ├── raptor.py
+│       ├── graph.py
+│       ├── compare.py
+│       ├── dashboard.py
+│       ├── info.py
+│       ├── docs.py
+│       ├── static.py
+│       └── visualize.py
+│
+├── streamlit/
+│   ├── app.py
+│   ├── utils.py
+│   ├── style.css
+│   ├── raptor_tree_viewer.py
+│   ├── raptor_icicle_viewer.py
+│   └── pages/
+│       ├── dashboard.py
+│       ├── flat_rag.py
+│       ├── raptor.py
+│       ├── graph_rag.py
+│       ├── compare.py
+│       └── results.py
+│
+├── dataset_prep/
+│   ├── extract_pdfs.py
+│   ├── structure_documents.py
+│   ├── prepare_dataset.py
+│   └── review_evidence.py
+│
+├── flatrag/
+│   ├── build_flat_index.py
+│   └── evaluate_flat_rag.py
+│
+├── raptor/
+│   ├── build_raptor_index.py
+│   └── evaluate_raptor.py
+│
+├── scripts/
+│   ├── build_graph.py
+│   ├── match_requirements.py
+│   ├── retrieve_graph.py
+│   ├── evaluate_graph.py
+│   ├── compare_pipelines.py
+│   ├── run_all.py
+│   ├── reindex_all.sh
+│   └── verify_chunks.py
+│
+├── data/
+│   ├── structured/
+│   ├── processed/
+│   ├── requirements/
+│   ├── vector_db/
+│   ├── graph_retrieval/
+│   ├── graph_evaluation/
+│   └── results/
+│
+├── requirements.txt
+├── requirements-api.txt
+├── .env.example
+├── render.yaml
+└── README.md
 ```
 
-### Utility & Metadata Endpoints
-- `GET /health` – Service status check.
-- `GET /info/stats` – Corpus statistics, chunk counts, and requirement totals.
-- `GET /docs/sections` – List structured Google policy sections.
-- `GET /visualize/tree` – Generate hierarchical SVG/HTML for the RAPTOR tree.
-
 ---
 
-## 🖥️ Streamlit Frontend Walkthrough
+## Local Setup and Execution
 
-1. **Dashboard (`dashboard.py`)**:
-   - Backend health monitoring and dataset volume metrics.
-   - Dual PDF viewer with page navigation for both the GDPR Regulation and Google Privacy Policy.
-2. **Flat RAG Page (`flat_rag.py`)**:
-   - Interactive Q&A chat interface with expandable citation previews.
-   - Retrieval pipeline visualization (Mermaid flowchart) and standalone benchmark metrics.
-3. **RAPTOR Page (`raptor.py`)**:
-   - Multi-granularity chat query interface.
-   - Dual interactive visualizers: **Plotly Icicle Chart** and **D3 Hierarchical Tree Explorer** to inspect Level 0 leaves, Level 1 clusters, and Level 2 root summaries.
-4. **GraphRAG Page (`graph_rag.py`)**:
-   - Graph-driven compliance Q&A chat with provenance links.
-   - Dynamic Cypher query preview and interactive Neo4j schema graph.
-5. **Compare Page (`compare.py`)**:
-   - Side-by-side 3-column response grid (Flat vs. RAPTOR vs. GraphRAG).
-   - Automated LLM Judge card scoring relevance, evidence support, completeness, and declaring an overall winner.
-6. **Results Page (`results.py`)**:
-   - Interactive metric cards (Accuracy, Macro F1, Macro Precision, Recall).
-   - Side-by-side Seaborn confusion matrices.
-   - Per-requirement breakdown table with expandable error analysis.
+### Prerequisites
 
----
+- Python 3.10+
+- Neo4j instance (local, Neo4j Desktop or Aura)
+- Groq API key
+- Git
 
-## 🔬 Benchmark Replication & Scripts
-
-Run offline batch evaluation and reproduce all reported numbers:
+### 1. Clone the Repository
 
 ```bash
-# Evaluate Flat RAG over the 14 GDPR requirements
-python flatrag/evaluate_flat_rag.py
-
-# Evaluate RAPTOR over the 14 GDPR requirements
-python raptor/evaluate_raptor.py
-
-# Evaluate GraphRAG over the 14 GDPR requirements
-python scripts/evaluate_graph.py
-
-# Generate comparison metrics across all pipelines
-python scripts/compare_pipelines.py
+git clone <repository-url>
+cd RegGuard
 ```
-Output results are persisted under `data/results/` and `data/graph_evaluation/`.
+
+### 2. Create a Virtual Environment
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+
+python -m pip install --upgrade pip
+```
+
+### 3. Install Dependencies
+
+```bash
+pip install -r requirements-api.txt
+pip install -r requirements.txt
+```
+
+### 4. Configure Environment Variables
+
+Create a `.env` file in the repository root.
+
+```env
+GROQ_API_KEY=your_groq_api_key
+
+NEO4J_URI=bolt://127.0.0.1:7687
+NEO4J_USERNAME=neo4j
+NEO4J_PASSWORD=your_neo4j_password
+NEO4J_DATABASE=regguardgraph
+```
+
+Configure the appropriate Neo4j credentials for your instance.
+
+### 5. Build Retrieval Indexes
+
+**Flat RAG:**
+
+```bash
+python flatrag/build_flat_index.py
+```
+
+**RAPTOR:**
+
+```bash
+python raptor/build_raptor_index.py
+```
+
+**Verify indexed chunks:**
+
+```bash
+python scripts/verify_chunks.py --pipeline flat
+```
+
+### 6. Build the Knowledge Graph
+
+Run the following scripts to populate Neo4j with regulatory articles, requirements, policy sections and chunks.
+
+```bash
+python scripts/build_graph.py
+
+python scripts/match_requirements.py
+```
+
+### 7. Start the FastAPI Backend
+
+```bash
+uvicorn api.main:app --host 0.0.0.0 --port 8000 --reload
+```
+
+Backend:
+
+`http://localhost:8000`
+
+### 8. Start the Streamlit Dashboard
+
+Open another terminal, activate the virtual environment, and run:
+
+```bash
+streamlit run streamlit/app.py
+```
+
+Dashboard:
+
+`http://localhost:8501`
 
 ---
 
-## 📜 License & Acknowledgments
+## Reproducing Benchmark Results
 
-- **Model Engine**: Groq Cloud API (`openai/gpt-oss-120b`).
-- **Embeddings**: `sentence-transformers/all-MiniLM-L6-v2`.
-- **Vector DB**: ChromaDB.
-- **Graph DB**: Neo4j Community / Desktop.
-- **UI & Framework**: Streamlit & FastAPI.
+The evaluation scripts can be executed independently for each architecture.
+
+**Flat RAG:**
+
+```bash
+python flatrag/evaluate_flat_rag.py
+```
+
+**RAPTOR:**
+
+```bash
+python raptor/evaluate_raptor.py
+```
+
+**GraphRAG:**
+
+```bash
+python scripts/evaluate_graph.py
+```
+
+**Compare all pipelines:**
+
+```bash
+python scripts/compare_pipelines.py
+```
+
+Evaluation outputs are persisted under:
+
+- `data/results/`
+- `data/graph_evaluation/`
+
+---
+
+## Deployment
+
+RegGuard supports a two-service deployment architecture:
+
+| Service | Platform | Responsibility |
+|---|---|---|
+| Backend | Render | FastAPI inference and retrieval |
+| Frontend | Streamlit Community Cloud | Interactive dashboard |
+| Graph Database | Neo4j Aura | GraphRAG retrieval |
+
+### Deployment Steps
+
+1. Create a Neo4j Aura instance.
+2. Build and populate the graph using `scripts/build_graph.py` and `scripts/match_requirements.py`.
+3. Deploy the FastAPI backend on Render using the repository's `render.yaml`.
+4. Configure `GROQ_API_KEY` and the Neo4j environment variables.
+5. Deploy `streamlit/app.py` using Streamlit Community Cloud.
+6. Configure the Streamlit secret:
+
+```toml
+STREAMLIT_BACKEND_URL = "https://<render-service>.onrender.com"
+```
+
+7. Verify the backend using `/health` and test the retrieval pipelines.
+
+**Deployment considerations:**
+
+- Flat RAG and RAPTOR use the committed ChromaDB indexes and supporting data files.
+- GraphRAG requires a reachable Neo4j instance.
+- Render's free services may sleep when inactive.
+- The API currently does not implement authentication. A publicly accessible deployment can therefore be called by anyone who knows its URL and may consume the configured API quota.
+- Configure appropriate access controls and usage limits before exposing the service publicly.
+
+---
+
+## Limitations and Future Work
+
+Current implementation scope:
+
+- Benchmarking is limited to 14 curated requirements from GDPR Articles 13 and 14.
+- Evaluation uses a single corporate privacy policy.
+- Classification quality depends on retrieved evidence and LLM-generated assessments.
+- The benchmark is relatively small and does not establish generalization across different organizations or regulatory frameworks.
+- GraphRAG requires a separately configured Neo4j instance.
+- The system is an experimental decision-support tool, not an autonomous legal compliance authority.
+
+Potential extensions:
+
+- Expand regulatory coverage to additional GDPR articles and other regulatory frameworks.
+- Evaluate against multiple corporate privacy policies.
+- Increase the size and diversity of the ground-truth dataset.
+- Introduce retrieval and generation evaluation metrics beyond classification performance.
+- Investigate hybrid graph and vector retrieval.
+- Add authentication, audit logging and production access controls.
+
+---
+
+## License and Acknowledgments
+
+**Core technologies and models:**
+
+- [FastAPI](https://fastapi.tiangolo.com/)
+- [Streamlit](https://streamlit.io/)
+- [Neo4j](https://neo4j.com/)
+- [ChromaDB](https://www.trychroma.com/)
+- [Sentence Transformers](https://sbert.net/)
+- [Groq](https://groq.com/)
+- [Scikit-learn](https://scikit-learn.org/)
+
+The regulatory source used in the benchmark is Regulation (EU) 2016/679 (GDPR).
+
+---
+
+**RegGuard — Exploring retrieval architectures for evidence-backed regulatory compliance analysis.**

@@ -215,7 +215,7 @@ def render_chat() -> None:
             ):
                 history = st.session_state.get("graph_history", [])
                 response = requests.post(
-                    "http://127.0.0.1:8000/graph/query",
+                    f"{utils.BASE_URL}/graph/query",
                     json={
                         "query": query.strip(),
                         "top_k": top_k,
